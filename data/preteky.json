@@ -56,6 +56,20 @@
     }
   },
   {
+    "datum": "2027-08-21",
+    "url": "https://beh.sk/pretek/strba-vertical-400/",
+    "nazov": "Štrba Vertical 400",
+    "mesto": "Štrbské Pleso, Vysoké Tatry",
+    "info": {
+      "Dĺžka trate": "400 m",
+      "Povrch": "tráva",
+      "Štart": "12:45 hod. Hlavný pretek SV400, 13:00 hod. Detský pretek, 14:00 hod. Juniorský pretek, 15:30 hod. Rescue Challenge, 16:45 hod. Štafetové preteky 4×100 m",
+      "Miesto": "Štrbské Pleso, Vysoké Tatry, areál skokanských mostíkov",
+      "Organizátor": "Záchranári o.z. & organizačný tím Štrba Vertical 400",
+      "Informácie": "tel.: +421 940 281 000, e-mail: info@strbavertical400.sk"
+    }
+  },
+  {
     "datum": "2027-08-14",
     "url": "https://beh.sk/pretek/runica-nevolne-5/",
     "nazov": "Runica Nevoľné",
@@ -300,6 +314,20 @@
       "Miesto": "Majcichov, okr. Trnava, pred obecným úradom",
       "Organizátor": "Obec Majcichov, Základná škola Jána Palárika v Majcichove, Materská škola v Majcichove, Obecný futbalový klub Majcichov, Slovenský Červený kríž v Majcichove, Slovenský bežecký spolok",
       "Informácie": "Obecný úrad 606, 919 22 Majcichov, okres Trnava, tel.: 0907 407 804 e-mail:   starosta@majcichov.sk  Milan Kraic, tel.: 0903 243 206"
+    }
+  },
+  {
+    "datum": "2027-02-20",
+    "url": "https://beh.sk/pretek/charitativny-beh-hrubonovo/",
+    "nazov": "Charitatívny beh Hruboňovo",
+    "mesto": "Hruboňovo, okr. Nitra",
+    "info": {
+      "Dĺžka trate": "8 km, 2 km",
+      "Povrch": "asfalt",
+      "Štart": "10:00 hod. detské kategórie, 11:00 hod. hlavný 8 km beh, následne štart 2 km hobby kolečko",
+      "Miesto": "Hruboňovo, okr. Nitra, KD Hruboňovo 153 Suľany",
+      "Organizátor": "OZ pre Hruboňovo",
+      "Informácie": "Gubáň Adam, tel.: 0910 611 339"
     }
   },
   {
@@ -947,20 +975,6 @@
       "Miesto": "Dolné Obdokovce, Dolné Obdokovce",
       "Organizátor": "Kreatívny Bodok o. z.",
       "Informácie": "Ing. Vladimír Benedek, e-mail: vladimir.benedek@gmail.com"
-    }
-  },
-  {
-    "datum": "2026-11-25",
-    "url": "https://beh.sk/pretek/katarinsky-beneficny-beh-2/",
-    "nazov": "Katarínsky benefičný beh",
-    "mesto": "Nitra",
-    "info": {
-      "Dĺžka trate": "5 km",
-      "Povrch": "pevný (asfalt, zámková dlažba)",
-      "Štart": "18:00 hod.",
-      "Miesto": "Nitra, Fakulta ekonomiky a manažmentu Slovenskej poľnohospodárskej univerzity v Nitre",
-      "Organizátor": "HK Nitra",
-      "Informácie": "Bohdan Kabanov, tel.: 0950 327 091"
     }
   }
 ]
