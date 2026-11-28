@@ -28,6 +28,19 @@
     }
   },
   {
+    "datum": "2027-08-26",
+    "url": "https://beh.sk/pretek/subteranian-gemer-ultra-week/",
+    "nazov": "Subteranian Gemer Ultra Week",
+    "mesto": "Revúca",
+    "info": {
+      "Dĺžka trate": "260 km, 160 km (100 míľ), 100 km, 75 km, 50 km, 25 km",
+      "Povrch": "rôzny",
+      "Miesto": "Revúca, Námestie slobody / centrum mesta",
+      "Organizátor": "Subteranian Gemer",
+      "Informácie": "e-mail: romankovac557@gmail.com"
+    }
+  },
+  {
     "datum": "2027-08-22",
     "url": "https://beh.sk/pretek/minimaraton-bb-8/",
     "nazov": "twd Minimaratón",
@@ -457,6 +470,20 @@
     }
   },
   {
+    "datum": "2027-01-06",
+    "url": "https://beh.sk/pretek/trojkralovy-beh-obcou-krivan-3/",
+    "nazov": "Trojkráľový beh obcou Kriváň",
+    "mesto": "Kriváň",
+    "info": {
+      "Dĺžka trate": "8 200 m, 3 900 m",
+      "Povrch": "asfalt, lúka",
+      "Štart": "09:00 hod. detské, 10:00 hod.  Hlavné behy",
+      "Miesto": "Kriváň, Pred obecný úradom",
+      "Organizátor": "Športové kluby Kriváň, DHZ Kriváň a ŠK Detva v pohybe",
+      "Informácie": "e-mail: dhzkrivan@gmail.com"
+    }
+  },
+  {
     "datum": "2027-01-01",
     "url": "https://beh.sk/pretek/trnavsky-novorocny-beh-memorial-ladislava-kmeca-15/",
     "nazov": "Trnavský novoročný beh – Memoriál Ladislava Kmeča",
@@ -634,6 +661,20 @@
       "Miesto": "Trnava, Športový areál AŠK Slávia Trnava",
       "Organizátor": "Mesto Trnava, AK AŠK Slávia Trnava, Asociácia Stellantis Trnavské Rádio, Trnavský hlas",
       "Informácie": "e-mail: asktt@asktt.sk"
+    }
+  },
+  {
+    "datum": "2026-12-26",
+    "url": "https://beh.sk/pretek/stefansky-beh-11-2/",
+    "nazov": "Štefanský beh",
+    "mesto": "Ružomberok",
+    "info": {
+      "Dĺžka trate": "10 km, 5 km",
+      "Povrch": "asfalt",
+      "Štart": "13:00 hod.,",
+      "Miesto": "Ružomberok, pred hotelom Kultúra, ul.Mostová",
+      "Organizátor": "Mesto Ružomberok a o.z. Ružomberok v pohybe",
+      "Informácie": "Tomáš Gazdarica, tel.: +421 905 315 201, e-mail: tomas.gazdarica@gmail.com"
     }
   },
   {
@@ -909,6 +950,20 @@
     }
   },
   {
+    "datum": "2026-11-29",
+    "url": "https://beh.sk/pretek/polancanska-5-2/",
+    "nazov": "Poľančanska 5",
+    "mesto": "Sečovská Polianka (okres Vranov nad Topľou)",
+    "info": {
+      "Dĺžka trate": "5 km",
+      "Povrch": "asfalt",
+      "Štart": "14:00 hod.",
+      "Miesto": "Sečovská Polianka (okres Vranov nad Topľou), pred Kultúrnym domom",
+      "Organizátor": "MMA Running Team",
+      "Informácie": "Mária Anna Bačová, tel.: 0948 125 384, e-mail: majka.kocisova826@gmail.com  Michal Kočiš, tel.: 0918 423 077, e-mail: michal.kociss@gmail.com"
+    }
+  },
+  {
     "datum": "2026-11-28",
     "url": "https://beh.sk/pretek/paradny-nocny-beh-humenne-4/",
     "nazov": "Parádny nočný beh zima – Humenné",
@@ -975,6 +1030,18 @@
       "Miesto": "Dolné Obdokovce, Dolné Obdokovce",
       "Organizátor": "Kreatívny Bodok o. z.",
       "Informácie": "Ing. Vladimír Benedek, e-mail: vladimir.benedek@gmail.com"
+    }
+  },
+  {
+    "datum": "2026-11-28",
+    "url": "https://beh.sk/pretek/beh-maly-caesar-zimna-edicia/",
+    "nazov": "Beh malý Caesar zimná edícia",
+    "mesto": "Rajecké Teplice",
+    "info": {
+      "Dĺžka trate": "20 - 150 m",
+      "Povrch": "asfalt",
+      "Štart": "16:30 hod.",
+      "Miesto": "Rajecké Teplice, Námestie SNP"
     }
   }
 ]
