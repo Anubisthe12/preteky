@@ -2040,7 +2040,7 @@
     "kraj": "",
     "dlzka": "0,40 km",
     "povrch": "tráva",
-    "start_cas": "12:45 hod. Hlavný pretek SV400, 13:00 hod. Detský pretek, 14:00 hod. Juniorský pretek, 15:30 hod. Rescue Challenge, 16:45 hod. Štafetové preteky 4×100 m",
+    "start_cas": "8:15 hod. Hlavný pretek SV400, 12:45 hod. Detský pretek, 13:00 hod. Juniorský pretek, 14:00 hod. Rescue Challenge, 15:30 hod. Štafetové preteky 4×100 m",
     "organizator": "Záchranári o.z. & organizačný tím Štrba Vertical 400",
     "tagy": [
       "beh"
@@ -3279,24 +3279,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Žatec",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-zatec-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Žatec",
-    "kraj": "Ústecký kraj",
-    "dlzka": "6 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Louny",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-louny-dobromerice-2027/",
@@ -3306,6 +3288,24 @@
     "mesto": "Dobroměřice",
     "kraj": "Ústecký kraj",
     "dlzka": "4 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Žatec",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-zatec-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Žatec",
+    "kraj": "Ústecký kraj",
+    "dlzka": "6 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -5867,6 +5867,24 @@
     "popis": ""
   },
   {
+    "nazov": "Boskovické běhy",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/boskovicke-behy-boskovice-2027/",
+    "datum": "2027-05-01",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Boskovice",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "800 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Hornobludovická sedmička",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/hornobludovicka-sedmicka-horni-bludovice-2027/",
@@ -6372,24 +6390,6 @@
     "popis": ""
   },
   {
-    "nazov": "Jarní běh Dražovkou",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/jarni-beh-drazovkou-horovice-2027/",
-    "datum": "2027-04-17",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Hořovice",
-    "kraj": "Středočeský kraj",
-    "dlzka": "7.4 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Běhej lesy Karlštejn",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/behej-lesy-karlstejn-bubovice-2027/",
@@ -6405,6 +6405,24 @@
     "tagy": [
       "beh",
       "teren"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Jarní běh Dražovkou",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/jarni-beh-drazovkou-horovice-2027/",
+    "datum": "2027-04-17",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Hořovice",
+    "kraj": "Středočeský kraj",
+    "dlzka": "7.4 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
     ],
     "popis": ""
   },
@@ -11723,170 +11741,6 @@
     "popis": ""
   },
   {
-    "nazov": "5 a 10 km  VAŠÍ LIGY 2026 (12) - listopadový",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/5-a-10-km-branik-praha-2026-11/",
-    "datum": "2026-11-28",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Braník, Praha",
-    "kraj": "Praha a okolí",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Slánské běhy",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/slanske-behy-slany-2026/",
-    "datum": "2026-11-28",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Slaný",
-    "kraj": "Středočeský kraj",
-    "dlzka": "12 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Mikulášská dvacítka",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/mikulasska-dvacitka-stribro-2026/",
-    "datum": "2026-11-28",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Stříbro",
-    "kraj": "Plzeňský kraj",
-    "dlzka": "20 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Stupenská sedmička",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/stupenska-sedmicka-stupno-brasy-2026/",
-    "datum": "2026-11-28",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Stupno/Břasy",
-    "kraj": "Plzeňský kraj",
-    "dlzka": "7 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Výběh na Lovoš",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/vybeh-na-lovos-lovosice-2026/",
-    "datum": "2026-11-28",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Lovosice",
-    "kraj": "Ústecký kraj",
-    "dlzka": "3 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Půl/Maraton Liběchovským lesem",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/pul-maraton-libechovskym-straci-steti-2026/",
-    "datum": "2026-11-28",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Stračí, Štětí",
-    "kraj": "Ústecký kraj",
-    "dlzka": "42.5 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh",
-      "teren"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Čertovskej wintertrail",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/certovskej-wintertrail-hamr-na-jezere-2026/",
-    "datum": "2026-11-28",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Hamr na Jezeře",
-    "kraj": "Liberecký kraj",
-    "dlzka": "33.3 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "ultra",
-      "teren"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Běh Slavkov – Mohyla míru a zpět",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/beh-slavkov-mohyla-slavkov-u-brna-2026/",
-    "datum": "2026-11-28",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Slavkov u Brna",
-    "kraj": "Jihomoravský kraj",
-    "dlzka": "25 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Mikulášský běh Zlín",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/mikulassky-beh-zlin-louky-zlin-2026/",
-    "datum": "2026-11-28",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Louky, Zlín",
-    "kraj": "Zlínský kraj",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Dubnická hodinovka 2026",
     "zdroj": "hrdosport.sk",
     "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=6",
@@ -12567,6 +12421,24 @@
     "popis": ""
   },
   {
+    "nazov": "MARACANA 5/10 KM beh",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/5-rocnik-maracana-5-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Hankovce",
+    "kraj": "",
+    "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Nitrianska 24 hodinovka – Memoriál Alexandra Bögiho",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/nitrianska-24-hodinovka-memorial-alexandra-bogiho-2027",
@@ -12656,6 +12528,24 @@
     "organizator": "",
     "tagy": [
       "maraton"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Košice – Miskolc Ultramarathon",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/kosice-miskolc-ultramarathon-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Miskolc",
+    "kraj": "",
+    "dlzka": "42,2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "ultra"
     ],
     "popis": ""
   },
@@ -14129,7 +14019,7 @@
     "popis": ""
   },
   {
-    "nazov": "Račiansky polmaratón, Račianska desiatka",
+    "nazov": "Račiansky polmaratón a Račianska desiatka",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/raciansky-polmaraton-racianska-desiatka-2026",
     "datum": "",
