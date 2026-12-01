@@ -163,6 +163,24 @@
     "popis": ""
   },
   {
+    "nazov": "Velká kunratická",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/velka-kunraticka-praha-4-kunratice-2027/",
+    "datum": "2027-11-14",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Praha 4 - Kunratice",
+    "kraj": "Praha a okolí",
+    "dlzka": "3.1 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Hořický kros",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/horicky-kros-horice-2027/",
@@ -1101,6 +1119,24 @@
     "povrch": "",
     "start_cas": "",
     "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Rajec RunTour Žilina",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/rajec-runtour-zilina-2/",
+    "datum": "2027-09-25",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Žilina",
+    "kraj": "",
+    "dlzka": "10 km, 5 km, 3 km",
+    "povrch": "",
+    "start_cas": "10:00 hod. -deti, 12:00 hod. - 3 km, 13:00 hod. - 5 km, 14:30 hod. - 10 km",
+    "organizator": "Beh si ty, občianske združenie",
     "tagy": [
       "beh"
     ],
@@ -3064,24 +3100,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Praha - Satalice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-praha-cerny-most-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Černý Most",
-    "kraj": "Praha a okolí",
-    "dlzka": "5 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Praha - Letná",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-praha-2027-6/",
@@ -3091,6 +3109,24 @@
     "mesto": "Praha",
     "kraj": "Praha a okolí",
     "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Praha - Satalice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-praha-cerny-most-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Černý Most",
+    "kraj": "Praha a okolí",
+    "dlzka": "5 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -3172,24 +3208,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Horoměřice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-horomerice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Horoměřice",
-    "kraj": "Středočeský kraj",
-    "dlzka": "7 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Kunice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kunice-2027/",
@@ -3199,6 +3217,24 @@
     "mesto": "Kunice",
     "kraj": "Středočeský kraj",
     "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Horoměřice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-horomerice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Horoměřice",
+    "kraj": "Středočeský kraj",
+    "dlzka": "7 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -5356,6 +5392,24 @@
     "tagy": [
       "ultra",
       "teren"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Rajec RunTour Bratislava",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/rajec-runtour-bratislava-2/",
+    "datum": "2027-05-15",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Bratislava",
+    "kraj": "",
+    "dlzka": "10 km, 5 km, 3 km",
+    "povrch": "",
+    "start_cas": "10:00 hod. -deti, 12:00 hod. - 3 km, 13:00 hod. - 5 km, 14:30 hod. - 10 km, 8:45 hod. Nordic Wallking.",
+    "organizator": "Beh si ty, občianske združenie",
+    "tagy": [
+      "beh"
     ],
     "popis": ""
   },
@@ -11359,6 +11413,24 @@
     "popis": ""
   },
   {
+    "nazov": "Beh oslobodenia obce",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/beh-oslobodenia-obce-2/",
+    "datum": "2026-12-05",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Úpor ( Zemplínska Nová Ves )",
+    "kraj": "",
+    "dlzka": "3 km - počet okruhov je ľubovolný",
+    "povrch": "",
+    "start_cas": "14:00 hod.",
+    "organizator": "Obecný úrad",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Trail Running Cup - Maraton a 1/2maraton Praha-Dobříš",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/trail-running-cup--branik-praha-2026/",
@@ -11807,43 +11879,6 @@
     "povrch": "",
     "start_cas": "",
     "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Bathory Cross (Čachtický krvák)",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/bathory-cross-cachticky-krvak-11/",
-    "datum": "2026-11-29",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Čachtice, okres Nové Mesto nad Váhom",
-    "kraj": "",
-    "dlzka": "23 km, + 0,90 km prev; 12 km, + 0,45 km prev.",
-    "povrch": "75% lesné chodníky, 25% asfalt",
-    "start_cas": "10:00 hod.",
-    "organizator": "Občianske združenie Čachtické podzemie",
-    "tagy": [
-      "beh",
-      "teren"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Poľančanska 5",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/polancanska-5-2/",
-    "datum": "2026-11-29",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Sečovská Polianka (okres Vranov nad Topľou)",
-    "kraj": "",
-    "dlzka": "5 km",
-    "povrch": "asfalt",
-    "start_cas": "14:00 hod.",
-    "organizator": "MMA Running Team",
     "tagy": [
       "beh"
     ],

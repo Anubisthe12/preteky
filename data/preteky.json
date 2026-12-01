@@ -14,6 +14,19 @@
     }
   },
   {
+    "datum": "2027-09-25",
+    "url": "https://beh.sk/pretek/rajec-runtour-zilina-2/",
+    "nazov": "Rajec RunTour Žilina",
+    "mesto": "Žilina",
+    "info": {
+      "Dĺžka trate": "10 km, 5 km, 3 km",
+      "Štart": "10:00 hod. -deti, 12:00 hod. - 3 km, 13:00 hod. - 5 km, 14:30 hod. - 10 km",
+      "Miesto": "Žilina, Vodné dielo Žilina",
+      "Organizátor": "Beh si ty, občianske združenie",
+      "Informácie": "Petra Heřman, e-mail: info@run-tour.sk"
+    }
+  },
+  {
     "datum": "2027-09-04",
     "url": "https://beh.sk/pretek/beh-novoveskou-hutou-19/",
     "nazov": "Beh Novoveskou Hutou",
@@ -219,6 +232,19 @@
       "Štart": "10:24 hod.",
       "Miesto": "Belá – Dulice, Futbalové ihrisko",
       "Organizátor": "Občianske združenie PARASPORT24"
+    }
+  },
+  {
+    "datum": "2027-05-15",
+    "url": "https://beh.sk/pretek/rajec-runtour-bratislava-2/",
+    "nazov": "Rajec RunTour Bratislava",
+    "mesto": "Bratislava",
+    "info": {
+      "Dĺžka trate": "10 km, 5 km, 3 km",
+      "Štart": "10:00 hod. -deti, 12:00 hod. - 3 km, 13:00 hod. - 5 km, 14:30 hod. - 10 km, 8:45 hod. Nordic Wallking.",
+      "Miesto": "Bratislava, Sad Janka Kráľa",
+      "Organizátor": "Beh si ty, občianske združenie",
+      "Informácie": "Petra Heřman, e-mail: info@run-tour.sk"
     }
   },
   {
@@ -922,6 +948,19 @@
     }
   },
   {
+    "datum": "2026-12-05",
+    "url": "https://beh.sk/pretek/beh-oslobodenia-obce-2/",
+    "nazov": "Beh oslobodenia obce",
+    "mesto": "Úpor ( Zemplínska Nová Ves )",
+    "info": {
+      "Dĺžka trate": "3 km - počet okruhov je ľubovolný",
+      "Štart": "14:00 hod.",
+      "Miesto": "Úpor ( Zemplínska Nová Ves ), Kultúrny dom",
+      "Organizátor": "Obecný úrad",
+      "Informácie": "tel.: +421 911 223 794, e-mail: ouznves@gmail.com"
+    }
+  },
+  {
     "datum": "2026-12-02",
     "url": "https://beh.sk/pretek/zimna-bezecka-seria-2-kolo-7/",
     "nazov": "Zimná bežecká séria 2. kolo",
@@ -933,34 +972,6 @@
       "Miesto": "Nová Polianka, areál hotela Granit",
       "Organizátor": "Sport Tatry o.z. v spolupráci s OOCR Región Vysoké Tatry",
       "Informácie": "Viera Halásová, tel.: 0918 651 256, e-mail: sport@sporttatry.sk"
-    }
-  },
-  {
-    "datum": "2026-11-29",
-    "url": "https://beh.sk/pretek/bathory-cross-cachticky-krvak-11/",
-    "nazov": "Bathory Cross (Čachtický krvák)",
-    "mesto": "Čachtice, okres Nové Mesto nad Váhom",
-    "info": {
-      "Dĺžka trate": "23 km, + 900 m prev; 12 km, + 450 m prev.",
-      "Povrch": "75% lesné chodníky, 25% asfalt",
-      "Štart": "10:00 hod.",
-      "Miesto": "Čachtice, okres Nové Mesto nad Váhom, budova \"Expozície LEGENDARIA\"",
-      "Organizátor": "Občianske združenie Čachtické podzemie",
-      "Informácie": "Miroslav Bitarovský, tel.: +421 902 835 422   , mail: bathorycross@gmail.com"
-    }
-  },
-  {
-    "datum": "2026-11-29",
-    "url": "https://beh.sk/pretek/polancanska-5-2/",
-    "nazov": "Poľančanska 5",
-    "mesto": "Sečovská Polianka (okres Vranov nad Topľou)",
-    "info": {
-      "Dĺžka trate": "5 km",
-      "Povrch": "asfalt",
-      "Štart": "14:00 hod.",
-      "Miesto": "Sečovská Polianka (okres Vranov nad Topľou), pred Kultúrnym domom",
-      "Organizátor": "MMA Running Team",
-      "Informácie": "Mária Anna Bačová, tel.: 0948 125 384, e-mail: majka.kocisova826@gmail.com  Michal Kočiš, tel.: 0918 423 077, e-mail: michal.kociss@gmail.com"
     }
   }
 ]
