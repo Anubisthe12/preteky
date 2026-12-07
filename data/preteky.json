@@ -642,7 +642,7 @@
     "info": {
       "Dĺžka trate": "5,7 km",
       "Povrch": "asfalt",
-      "Štart": "10:00 hod. žiaci, 11:00 hod. dospelí",
+      "Štart": "10:00 hod. žiaci, 11:15 hod. dospelí",
       "Miesto": "Humenné, Mestský atletický štadión",
       "Organizátor": "1. Atletický klub Humenné, Mesto Humenné, ZŠ Hrnčiarska",
       "Informácie": "Marek Lučka, tel.: 0902 890 378, e-mail: mareklucka@centrum.sk"
@@ -958,7 +958,7 @@
     "mesto": "Lipany",
     "info": {
       "Dĺžka trate": "3 km, 1,5 km - pre juniorské kategórie",
-      "Štart": "19:00 hod.",
+      "Štart": "18:00 hod.",
       "Miesto": "Lipany, Základná škola Hviezdoslavova",
       "Organizátor": "PaedDr. Jozef Sobota, Ing. Ján Feltovič",
       "Informácie": "Dodo Sobota, tel.: 0917 887 778, e-mail jozefsobota99@gmail.com"
@@ -989,114 +989,6 @@
       "Štart": "14.10 hod. deti, 14:40 hod. dospeláci - 5 000 m, 15:24 hod. dospeláci 3 150 m",
       "Miesto": "Bratislava - časť Nové Mesto, Park Jama",
       "Informácie": "tel.: 0951 070 375"
-    }
-  },
-  {
-    "datum": "2026-12-05",
-    "url": "https://beh.sk/pretek/machulinska-dvadsiatka-17/",
-    "nazov": "Machulinská dvadsiatka",
-    "mesto": "Machulince, okr. Zlaté Moravce",
-    "info": {
-      "Dĺžka trate": "20 km, 6 km",
-      "Povrch": "asfalt",
-      "Štart": "13:00 hod. dospelí, 13:05 hod.  MŠ, 11:30 hod. žiactvo",
-      "Miesto": "Machulince, okr. Zlaté Moravce, stred obce",
-      "Organizátor": "ObÚ, Slovenský Orol",
-      "Informácie": "Peter Gašparík, tel.: 0908 755 887, e-mail: pgasparik@gmail.com  obec, tel.: 037 / 630 17 22"
-    }
-  },
-  {
-    "datum": "2026-12-05",
-    "url": "https://beh.sk/pretek/seria-adventnych-behov-1-kolo-4/",
-    "nazov": "Séria Adventných behov 1. kolo",
-    "mesto": "Dvorníky",
-    "info": {
-      "Dĺžka trate": "11,1 km, 5,5 km, 900 m",
-      "Povrch": "asfalt, šotolina, trail",
-      "Štart": "11:45 hod. štart nesúťažnej detskej kategórie a následne štarty súťažných kategórií, 12:00 hod. Predpokladaný štart HERO, následne cca o 2 minúty štart ACTIVE",
-      "Miesto": "Dvorníky, amfiteáter",
-      "Organizátor": "Samospráva obce Dvorníky, starosta obce Ing. Waldemar Vislay, Občianske združenie Time4fun, o.z.",
-      "Informácie": "e-mail: info@time4fun.sk"
-    }
-  },
-  {
-    "datum": "2026-12-05",
-    "url": "https://beh.sk/pretek/mikulassky-charitativny-beh-pre-zatulane-psiky-2/",
-    "nazov": "Mikulášsky charitatívny beh pre Zatúlané psíky",
-    "mesto": "Šaľa",
-    "info": {
-      "Dĺžka trate": "cca 4,5 km.",
-      "Povrch": "lesný terén",
-      "Štart": "11:00 hod.",
-      "Miesto": "Šaľa, Lesopark pri hrádzi",
-      "Organizátor": "Judita Mitalová Ml a Zatúlaní bežci Šaľa"
-    }
-  },
-  {
-    "datum": "2026-12-05",
-    "url": "https://beh.sk/pretek/mikulassky-beh-7/",
-    "nazov": "Mikulášsky beh",
-    "mesto": "Radošina",
-    "info": {
-      "Dĺžka trate": "10 km, 5 km",
-      "Povrch": "asfalt",
-      "Štart": "14:00 hod. - štart behu na 5km a 10km, 14:05 hod. - nesúťažný beh/chôdza 2,6 km",
-      "Miesto": "Radošina, novovybudované parkovisko pri pohostinstve u Gedeona oproti kultúrnemu domu",
-      "Organizátor": "Obec Radošina v spolupráci s organizátormi podujatia ,,Zlaté srdiečko\"",
-      "Informácie": "Martin Grznár,  tel. 0910 318 102, e-mail: zlatesrdiecko22@gmail.com"
-    }
-  },
-  {
-    "datum": "2026-12-05",
-    "url": "https://beh.sk/pretek/beh-oslobodenia-obce-2/",
-    "nazov": "Beh oslobodenia obce",
-    "mesto": "Úpor ( Zemplínska Nová Ves )",
-    "info": {
-      "Dĺžka trate": "3 km - počet okruhov je ľubovolný",
-      "Štart": "14:00 hod.",
-      "Miesto": "Úpor ( Zemplínska Nová Ves ), Kultúrny dom",
-      "Organizátor": "Obecný úrad",
-      "Informácie": "tel.: +421 911 223 794, e-mail: ouznves@gmail.com"
-    }
-  },
-  {
-    "datum": "2026-12-05",
-    "url": "https://beh.sk/pretek/csob-zimna-seria-2026-2027-1-kolo/",
-    "nazov": "ČSOB zimná séria 2026/2027 – 1. kolo – Mikulášska edícia",
-    "mesto": "Bratislava",
-    "info": {
-      "Dĺžka trate": "10 km, 5 km",
-      "Povrch": "asfalt, dlažba",
-      "Štart": "09:45 hod. – detské preteky,10:30 hod. – 10 km, 12:00 hod. - 5 km",
-      "Miesto": "Bratislava, Aupark / Sad Janka Kráľa",
-      "Organizátor": "BE COOL, s.r.o.",
-      "Informácie": "BE COOL, s.r.o., e-mail: info@becool.sk"
-    }
-  },
-  {
-    "datum": "2026-12-05",
-    "url": "https://beh.sk/pretek/mikulasskehy-beh-2/",
-    "nazov": "Mikulášsky beh",
-    "mesto": "Tekovská Breznica",
-    "info": {
-      "Dĺžka trate": "8 km, 3 km",
-      "Povrch": "asfalt",
-      "Štart": "13:00 hod. deti, 13:35 hod. 8 km, 13:45 hod. 3 km",
-      "Miesto": "Tekovská Breznica, pred Obecným úuradom",
-      "Organizátor": "Jana Lauková, Klaudia Holá"
-    }
-  },
-  {
-    "datum": "2026-12-05",
-    "url": "https://beh.sk/pretek/mikulassky-beh-okolo-hviezdoslavova/",
-    "nazov": "Mikulášsky Beh okolo Hviezdoslavova",
-    "mesto": "Hviezdoslavov",
-    "info": {
-      "Dĺžka trate": "10 km, 5 km",
-      "Povrch": "asfalt",
-      "Štart": "9:00 hod. deti, 9:30 hod. hlavné kategórie",
-      "Miesto": "Hviezdoslavov, Lipové námestie - pred Kultúrnym domom",
-      "Informácie": "Obec Hviezdoslavov - Komisia pre kultúru a šport, Hlavná ulica č. 8/10, 93041 Hviezdoslavov v spolupráci s MS SČK Hviezdoslavov – Veronika Kodayová a Kristína Pavlíková"
     }
   }
 ]
