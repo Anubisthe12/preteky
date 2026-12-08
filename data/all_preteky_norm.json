@@ -1523,24 +1523,6 @@
     "popis": ""
   },
   {
-    "nazov": "Fachman kros",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/fachman-kros-stepankovice-2027/",
-    "datum": "2027-09-18",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Štěpánkovice",
-    "kraj": "Moravskoslezský kraj",
-    "dlzka": "15 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "kros"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Běh rodným krajem Emila Zátopka",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/beh-rodnym-krajem-emila-koprivnice-2027/",
@@ -1555,6 +1537,24 @@
     "organizator": "",
     "tagy": [
       "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Fachman kros",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/fachman-kros-stepankovice-2027/",
+    "datum": "2027-09-18",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Štěpánkovice",
+    "kraj": "Moravskoslezský kraj",
+    "dlzka": "15 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "kros"
     ],
     "popis": ""
   },
@@ -4026,24 +4026,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Praha - Letná",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-praha-2027-6/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Praha",
-    "kraj": "Praha a okolí",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Praha - Satalice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-praha-cerny-most-2027/",
@@ -4053,6 +4035,24 @@
     "mesto": "Černý Most",
     "kraj": "Praha a okolí",
     "dlzka": "5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Praha - Letná",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-praha-2027-6/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Praha",
+    "kraj": "Praha a okolí",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4116,24 +4116,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Čelákovice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Čelákovice",
-    "kraj": "Středočeský kraj",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Horoměřice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-horomerice-2027/",
@@ -4152,13 +4134,13 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Kunice",
+    "nazov": "Olympijský běh – Čelákovice",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kunice-2027/",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
     "datum": "2027-06-23",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Kunice",
+    "mesto": "Čelákovice",
     "kraj": "Středočeský kraj",
     "dlzka": "10 km",
     "povrch": "",
@@ -4179,6 +4161,24 @@
     "mesto": "Kolín",
     "kraj": "Středočeský kraj",
     "dlzka": "3 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Kunice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kunice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Kunice",
+    "kraj": "Středočeský kraj",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4566,15 +4566,15 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Kadaň",
+    "nazov": "Olympijský běh – Most",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kadan-2027/",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-most-2027/",
     "datum": "2027-06-23",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Kadaň",
+    "mesto": "Most",
     "kraj": "Ústecký kraj",
-    "dlzka": "5 km",
+    "dlzka": "8 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4602,15 +4602,15 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Most",
+    "nazov": "Olympijský běh – Kadaň",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-most-2027/",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kadan-2027/",
     "datum": "2027-06-23",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Most",
+    "mesto": "Kadaň",
     "kraj": "Ústecký kraj",
-    "dlzka": "8 km",
+    "dlzka": "5 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4854,24 +4854,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Velké Bílovice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-velke-velke-bilovice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Velké Bílovice",
-    "kraj": "Jihomoravský kraj",
-    "dlzka": "6 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Bzenec",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-bzenec-2027/",
@@ -4881,6 +4863,24 @@
     "mesto": "Bzenec",
     "kraj": "Jihomoravský kraj",
     "dlzka": "8 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Velké Bílovice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-velke-velke-bilovice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Velké Bílovice",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "6 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -11726,6 +11726,24 @@
     "popis": ""
   },
   {
+    "nazov": "Beh troch kráľov",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/trojkralovy-beh-kozarovce-3/",
+    "datum": "2027-01-10",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kozárovce okr. Levice",
+    "kraj": "",
+    "dlzka": "štafeta: 3 x 4 km, chôdza 3 x 4 km",
+    "povrch": "asfalt",
+    "start_cas": "13:00 hod.",
+    "organizator": "Ing Michal Šusták",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Přívratský přespolák",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/privratsky-prespolak-2027/",
@@ -11834,7 +11852,7 @@
     "popis": ""
   },
   {
-    "nazov": "1. a 2. kolo TIPOS pohár v biatlone 2026/2027",
+    "nazov": "M-SR, 1. a 2. kolo TIPOS pohár v biatlone 2026/2027",
     "zdroj": "hrdosport.sk",
     "url": "https://www.hrdosport.sk/Events?SelectedYear=2027&SelectedMonth=1",
     "datum": "2027-01-09",
@@ -13718,6 +13736,25 @@
     "popis": ""
   },
   {
+    "nazov": "Tatranský pohár v behu na lyžiach - FIS Slavic Cup",
+    "zdroj": "pretekaj.sk",
+    "url": "https://pretekaj.sk/tatranskypohar",
+    "datum": "2026-12-12",
+    "datum_do": "2026-12-13",
+    "krajina": "Slovensko",
+    "mesto": "Štrbské Pleso",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": "Pozývame Vás na 53. ročník Tatranského pohára v behu na lyžiach. Víkendové preteky budú opäť zaradené do kontinentálneho pohára FIS Slavic Cup a v nedeľu po súťaži FIS sa uskutoční aj prvé kolo SPP Slovenského pohára v behu na lyžiach v kategóriách ž"
+  },
+  {
     "nazov": "Christmas Run Praha",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/christmas-run-praha-praha-1-2026/",
@@ -13936,109 +13973,20 @@
     "popis": ""
   },
   {
-    "nazov": "Podnuselák #62",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/podnuselak-62-praha-2026/",
-    "datum": "2026-12-07",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Praha",
-    "kraj": "Praha a okolí",
-    "dlzka": "5 km",
+    "nazov": "SPP Slovenský pohár v behu na lyžiach 2026/27",
+    "zdroj": "pretekaj.sk",
+    "url": "https://pretekaj.sk/zsl27bl",
+    "datum": "2026-12-01",
+    "datum_do": "2027-03-29",
+    "krajina": "Slovensko",
+    "mesto": "Slovensko",
+    "kraj": "",
+    "dlzka": "",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
     "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Běžecká série Berounka - Nižbor",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/bezecka-serie-berounka-nizbor-2026/",
-    "datum": "2026-12-07",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Nižbor",
-    "kraj": "Středočeský kraj",
-    "dlzka": "9.5 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Beh 2 míle Bratislava – 12. kolo",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-12-kolo-16/",
-    "datum": "2026-12-06",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Bratislava",
-    "kraj": "",
-    "dlzka": "2 míle (3.218 km), deti cca 0,20 km",
-    "povrch": "",
-    "start_cas": "10:00 hod.",
-    "organizator": "Sri Chinmoy Marathon Team",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Mikulášsky nočný výbeh na rozhľadňu na Balážke",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/mikulasssky-nocny-vybeh-na-rozhladnu-na-balazke-4/",
-    "datum": "2026-12-06",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Lipany",
-    "kraj": "",
-    "dlzka": "3 km, 1,5 km - pre juniorské kategórie",
-    "povrch": "",
-    "start_cas": "18:00 hod.",
-    "organizator": "PaedDr. Jozef Sobota, Ing. Ján Feltovič",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Nitrianska bežecká liga – 12. kolo",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/nitrianska-bezecka-liga-12-kolo-10/",
-    "datum": "2026-12-06",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Nitra",
-    "kraj": "",
-    "dlzka": "5 km",
-    "povrch": "asfalt",
-    "start_cas": "10:00 hod.",
-    "organizator": "Milan Furár, Miroslav Illéš",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Mikuláš behá v Jame",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/mikulas-beha-v-jame-2/",
-    "datum": "2026-12-06",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Bratislava - časť Nové Mesto",
-    "kraj": "",
-    "dlzka": "5 km",
-    "povrch": "príjemná, mäkká trať a čarovný výhľad..",
-    "start_cas": "14.10 hod. deti, 14:40 hod. dospeláci - 5 000 m, 15:24 hod. dospeláci 3 150 m",
-    "organizator": "",
-    "tagy": [
+      "neznama_dlzka",
       "beh"
     ],
     "popis": ""
@@ -31793,25 +31741,6 @@
     "popis": ""
   },
   {
-    "nazov": "Virtuálne preteky ČSOB zimnej série – december",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/virtual-csob-zimna-seria-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Menoriál Cyrila Sekerku – Zimný beh Rendezom",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/menorial-cyrila-sekerku-zimny-beh-rendezom-2026",
@@ -31869,6 +31798,44 @@
     "popis": ""
   },
   {
+    "nazov": "2. kolo – Séria Adventných behov™",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/seria-adventnych-behov-kechnec-2026",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kechnec",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Séria Adventných behov – 2. kolo",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/seria-adventnych-behov-kechnec-milhost-2026",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kechnec-Milhosť",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Krupanský Snow Run",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/krupansky-snow-run-2026",
@@ -31914,25 +31881,6 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Zlaté Moravce",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Séria Adventných behov – 2. kolo",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/seria-adventnych-behov-kechnec-milhost-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Kechnec-Milhosť",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
@@ -32689,6 +32637,25 @@
     "nazov": "ČSOB zimná séria – Trojkráľová edícia",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/csob-zimna-seria-trojkralova-edicia-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Bratislava",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Beh 2 míle Bratislava",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/beh-na-2-mile-bratislava-2027",
     "datum": "",
     "datum_do": "",
     "krajina": "Slovensko",
@@ -34380,6 +34347,25 @@
     "popis": ""
   },
   {
+    "nazov": "THE RUN SLOVAKIA",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/the-run-slovakia-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Bratislava",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Beh do neba",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/beh-do-neba-2027",
@@ -34597,25 +34583,6 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Vysoké Tatry",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "THE RUN SLOVAKIA",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/the-run-slovakia-2027",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Košice",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
@@ -35293,6 +35260,25 @@
     "popis": ""
   },
   {
+    "nazov": "Javornícka stovka",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/javornicka-stovka-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Čadca",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Tajovský beh",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/tajovsky-beh-2027",
@@ -35376,6 +35362,25 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Košice",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Beh od hradu k hradu",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/beh-od-hradu-k-hradu-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Trenčín",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
@@ -35482,13 +35487,13 @@
     "popis": ""
   },
   {
-    "nazov": "Beh 2 míle Bratislava",
+    "nazov": "Virtuálne preteky ČSOB zimnej série – december",
     "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/beh-2-mile-bratislava-12-kolo-2026",
+    "url": "https://vsetkybehy.sk/podujatie/virtual-csob-zimna-seria-2026",
     "datum": "",
     "datum_do": "",
     "krajina": "Slovensko",
-    "mesto": "Bratislava",
+    "mesto": "",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
@@ -37793,25 +37798,6 @@
     "popis": ""
   },
   {
-    "nazov": "Beh od hradu k hradu",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/beh-od-hradu-k-hradu-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Trenčín",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "BIOBEH Vinohradmi Veľký Krtíš",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/biobeh-vinohradmi-velky-krtis-2026",
@@ -38195,25 +38181,6 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Bratislava",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Javornícka stovka",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/javornicka-stovka-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Čadca",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
@@ -43297,25 +43264,6 @@
     "popis": ""
   },
   {
-    "nazov": "Spišských 333 EXTREME",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/spisskych-333-extreme-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Spišská Nová Ves",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Oravská tretra",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/oravska-tretra-2026",
@@ -43570,25 +43518,6 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Telgárt",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Oravaman XTRI SOLO POINT FIVE",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/oravaman-xtri-solo-point-five-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Zuberec",
     "kraj": "",
     "dlzka": "",
     "povrch": "",

@@ -1523,24 +1523,6 @@
     "popis": ""
   },
   {
-    "nazov": "Fachman kros",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/fachman-kros-stepankovice-2027/",
-    "datum": "2027-09-18",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Štěpánkovice",
-    "kraj": "Moravskoslezský kraj",
-    "dlzka": "15 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "kros"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Běh rodným krajem Emila Zátopka",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/beh-rodnym-krajem-emila-koprivnice-2027/",
@@ -1555,6 +1537,24 @@
     "organizator": "",
     "tagy": [
       "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Fachman kros",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/fachman-kros-stepankovice-2027/",
+    "datum": "2027-09-18",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Štěpánkovice",
+    "kraj": "Moravskoslezský kraj",
+    "dlzka": "15 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "kros"
     ],
     "popis": ""
   },
@@ -3967,24 +3967,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Praha - Letná",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-praha-2027-6/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Praha",
-    "kraj": "Praha a okolí",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Praha - Satalice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-praha-cerny-most-2027/",
@@ -3994,6 +3976,24 @@
     "mesto": "Černý Most",
     "kraj": "Praha a okolí",
     "dlzka": "5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Praha - Letná",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-praha-2027-6/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Praha",
+    "kraj": "Praha a okolí",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4057,24 +4057,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Čelákovice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Čelákovice",
-    "kraj": "Středočeský kraj",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Horoměřice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-horomerice-2027/",
@@ -4093,13 +4075,13 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Kunice",
+    "nazov": "Olympijský běh – Čelákovice",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kunice-2027/",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
     "datum": "2027-06-23",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Kunice",
+    "mesto": "Čelákovice",
     "kraj": "Středočeský kraj",
     "dlzka": "10 km",
     "povrch": "",
@@ -4120,6 +4102,24 @@
     "mesto": "Kolín",
     "kraj": "Středočeský kraj",
     "dlzka": "3 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Kunice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kunice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Kunice",
+    "kraj": "Středočeský kraj",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4507,15 +4507,15 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Kadaň",
+    "nazov": "Olympijský běh – Most",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kadan-2027/",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-most-2027/",
     "datum": "2027-06-23",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Kadaň",
+    "mesto": "Most",
     "kraj": "Ústecký kraj",
-    "dlzka": "5 km",
+    "dlzka": "8 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4543,15 +4543,15 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Most",
+    "nazov": "Olympijský běh – Kadaň",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-most-2027/",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kadan-2027/",
     "datum": "2027-06-23",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Most",
+    "mesto": "Kadaň",
     "kraj": "Ústecký kraj",
-    "dlzka": "8 km",
+    "dlzka": "5 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4795,24 +4795,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Velké Bílovice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-velke-velke-bilovice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Velké Bílovice",
-    "kraj": "Jihomoravský kraj",
-    "dlzka": "6 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Bzenec",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-bzenec-2027/",
@@ -4822,6 +4804,24 @@
     "mesto": "Bzenec",
     "kraj": "Jihomoravský kraj",
     "dlzka": "8 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Velké Bílovice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-velke-velke-bilovice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Velké Bílovice",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "6 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -11325,6 +11325,24 @@
     "popis": ""
   },
   {
+    "nazov": "Beh troch kráľov",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/trojkralovy-beh-kozarovce-3/",
+    "datum": "2027-01-10",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kozárovce okr. Levice",
+    "kraj": "",
+    "dlzka": "štafeta: 3 x 4 km, chôdza 3 x 4 km",
+    "povrch": "asfalt",
+    "start_cas": "13:00 hod.",
+    "organizator": "Ing Michal Šusták",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Přívratský přespolák",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/privratsky-prespolak-2027/",
@@ -13374,114 +13392,6 @@
     "dlzka": "3 km",
     "povrch": "",
     "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Podnuselák #62",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/podnuselak-62-praha-2026/",
-    "datum": "2026-12-07",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Praha",
-    "kraj": "Praha a okolí",
-    "dlzka": "5 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Běžecká série Berounka - Nižbor",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/bezecka-serie-berounka-nizbor-2026/",
-    "datum": "2026-12-07",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Nižbor",
-    "kraj": "Středočeský kraj",
-    "dlzka": "9.5 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Beh 2 míle Bratislava – 12. kolo",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-12-kolo-16/",
-    "datum": "2026-12-06",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Bratislava",
-    "kraj": "",
-    "dlzka": "2 míle (3.218 km), deti cca 0,20 km",
-    "povrch": "",
-    "start_cas": "10:00 hod.",
-    "organizator": "Sri Chinmoy Marathon Team",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Mikulášsky nočný výbeh na rozhľadňu na Balážke",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/mikulasssky-nocny-vybeh-na-rozhladnu-na-balazke-4/",
-    "datum": "2026-12-06",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Lipany",
-    "kraj": "",
-    "dlzka": "3 km, 1,5 km - pre juniorské kategórie",
-    "povrch": "",
-    "start_cas": "18:00 hod.",
-    "organizator": "PaedDr. Jozef Sobota, Ing. Ján Feltovič",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Nitrianska bežecká liga – 12. kolo",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/nitrianska-bezecka-liga-12-kolo-10/",
-    "datum": "2026-12-06",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Nitra",
-    "kraj": "",
-    "dlzka": "5 km",
-    "povrch": "asfalt",
-    "start_cas": "10:00 hod.",
-    "organizator": "Milan Furár, Miroslav Illéš",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Mikuláš behá v Jame",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/mikulas-beha-v-jame-2/",
-    "datum": "2026-12-06",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Bratislava - časť Nové Mesto",
-    "kraj": "",
-    "dlzka": "5 km",
-    "povrch": "príjemná, mäkká trať a čarovný výhľad..",
-    "start_cas": "14.10 hod. deti, 14:40 hod. dospeláci - 5 000 m, 15:24 hod. dospeláci 3 150 m",
     "organizator": "",
     "tagy": [
       "beh"

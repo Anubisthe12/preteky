@@ -496,6 +496,20 @@
     }
   },
   {
+    "datum": "2027-01-10",
+    "url": "https://beh.sk/pretek/trojkralovy-beh-kozarovce-3/",
+    "nazov": "Beh troch kráľov",
+    "mesto": "Kozárovce okr. Levice",
+    "info": {
+      "Dĺžka trate": "štafeta: 3 x 4 km, chôdza 3 x 4 km",
+      "Povrch": "asfalt",
+      "Štart": "13:00 hod.",
+      "Miesto": "Kozárovce okr. Levice, pohostinstvo Depo",
+      "Organizátor": "Ing Michal Šusták",
+      "Informácie": "Michal Šusták, tel.: 0948 151 541, e-mail:  sustakmichal803@gmail.com"
+    }
+  },
+  {
     "datum": "2027-01-09",
     "url": "https://beh.sk/pretek/trojkralovy-beh-na-hrad-lietava-2/",
     "nazov": "Trojkráľový beh na Hrad Lietava",
@@ -936,59 +950,6 @@
       "Miesto": "Margecany, Cukráreň - Partizánska ulica",
       "Organizátor": "Herbee o.z.",
       "Informácie": "Stanislav Vojtek, tel.: +421 944 265 429, e-mail: anjelskybeh1@gmail.com"
-    }
-  },
-  {
-    "datum": "2026-12-06",
-    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-12-kolo-16/",
-    "nazov": "Beh 2 míle Bratislava – 12. kolo",
-    "mesto": "Bratislava",
-    "info": {
-      "Dĺžka trate": "2 míle (3.218 km), deti cca 200m",
-      "Štart": "10:00 hod.",
-      "Miesto": "Bratislava, Kuchajda",
-      "Organizátor": "Sri Chinmoy Marathon Team",
-      "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
-    }
-  },
-  {
-    "datum": "2026-12-06",
-    "url": "https://beh.sk/pretek/mikulasssky-nocny-vybeh-na-rozhladnu-na-balazke-4/",
-    "nazov": "Mikulášsky nočný výbeh na rozhľadňu na Balážke",
-    "mesto": "Lipany",
-    "info": {
-      "Dĺžka trate": "3 km, 1,5 km - pre juniorské kategórie",
-      "Štart": "18:00 hod.",
-      "Miesto": "Lipany, Základná škola Hviezdoslavova",
-      "Organizátor": "PaedDr. Jozef Sobota, Ing. Ján Feltovič",
-      "Informácie": "Dodo Sobota, tel.: 0917 887 778, e-mail jozefsobota99@gmail.com"
-    }
-  },
-  {
-    "datum": "2026-12-06",
-    "url": "https://beh.sk/pretek/nitrianska-bezecka-liga-12-kolo-10/",
-    "nazov": "Nitrianska bežecká liga – 12. kolo",
-    "mesto": "Nitra",
-    "info": {
-      "Dĺžka trate": "5 km",
-      "Povrch": "asfalt",
-      "Štart": "10:00 hod.",
-      "Miesto": "Nitra, Park",
-      "Organizátor": "Milan Furár, Miroslav Illéš",
-      "Informácie": "tel.: 0915 131 703, e-mail: milan.furar@gmail.com"
-    }
-  },
-  {
-    "datum": "2026-12-06",
-    "url": "https://beh.sk/pretek/mikulas-beha-v-jame-2/",
-    "nazov": "Mikuláš behá v Jame",
-    "mesto": "Bratislava - časť Nové Mesto",
-    "info": {
-      "Dĺžka trate": "5 000 m",
-      "Povrch": "príjemná, mäkká trať a čarovný výhľad..",
-      "Štart": "14.10 hod. deti, 14:40 hod. dospeláci - 5 000 m, 15:24 hod. dospeláci 3 150 m",
-      "Miesto": "Bratislava - časť Nové Mesto, Park Jama",
-      "Informácie": "tel.: 0951 070 375"
     }
   }
 ]
