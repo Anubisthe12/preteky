@@ -3481,6 +3481,24 @@
     "popis": ""
   },
   {
+    "nazov": "Moravskosázavska 50K",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/moravskosazavska-50k/",
+    "datum": "2027-07-17",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Zábřeh - Rudolfov",
+    "kraj": "",
+    "dlzka": "50 km",
+    "povrch": "rôzny",
+    "start_cas": "9:00 hod.",
+    "organizator": "MORAVA FLOW z.s.",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "MTBIKER Kordícky Extrém",
     "zdroj": "registrujsa.sk",
     "url": "https://www.registrujsa.sk/kordiky2027",
@@ -3583,24 +3601,6 @@
     "mesto": "Olomouc",
     "kraj": "Olomoucký kraj",
     "dlzka": "21.1 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "MORAVSKO-SÁZAVSKÁ 50K",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/moravsko-sazavska-50k-zabreh-2027/",
-    "datum": "2027-07-17",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Zábřeh",
-    "kraj": "Olomoucký kraj",
-    "dlzka": "50 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4116,24 +4116,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Horoměřice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-horomerice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Horoměřice",
-    "kraj": "Středočeský kraj",
-    "dlzka": "7 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Čelákovice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
@@ -4143,6 +4125,24 @@
     "mesto": "Čelákovice",
     "kraj": "Středočeský kraj",
     "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Horoměřice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-horomerice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Horoměřice",
+    "kraj": "Středočeský kraj",
+    "dlzka": "7 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4458,24 +4458,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh - Děčín",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-decin-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Děčín",
-    "kraj": "Ústecký kraj",
-    "dlzka": "4.6 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Chotiměř",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-chotimer-2027/",
@@ -4485,6 +4467,24 @@
     "mesto": "Chotiměř",
     "kraj": "Ústecký kraj",
     "dlzka": "6 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh - Děčín",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-decin-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Děčín",
+    "kraj": "Ústecký kraj",
+    "dlzka": "4.6 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4584,24 +4584,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Tlučeň",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-tlucen-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Tlučeň",
-    "kraj": "Ústecký kraj",
-    "dlzka": "7 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Kadaň",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kadan-2027/",
@@ -4611,6 +4593,24 @@
     "mesto": "Kadaň",
     "kraj": "Ústecký kraj",
     "dlzka": "5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Tlučeň",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-tlucen-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Tlučeň",
+    "kraj": "Ústecký kraj",
+    "dlzka": "7 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -6539,6 +6539,24 @@
     "popis": ""
   },
   {
+    "nazov": "Predator Race Monínec",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/predator-race-moninec-uhrice-2027/",
+    "datum": "2027-05-22",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Uhřice",
+    "kraj": "Středočeský kraj",
+    "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Běhej lesy Brdy",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/behej-lesy-brdy-obecnice-2027/",
@@ -6554,24 +6572,6 @@
     "tagy": [
       "beh",
       "teren"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Predator Race Monínec",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/predator-race-moninec-uhrice-2027/",
-    "datum": "2027-05-22",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Uhřice",
-    "kraj": "Středočeský kraj",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
     ],
     "popis": ""
   },
@@ -7662,6 +7662,24 @@
     "popis": ""
   },
   {
+    "nazov": "Charitatívny beh Liskovským chotárom",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/charitativny-beh-liskovskym-chotarom-3/",
+    "datum": "2027-05-01",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Lisková",
+    "kraj": "",
+    "dlzka": "11 km, 5 km",
+    "povrch": "asfalt a terénne cesty",
+    "start_cas": "9:00 hod. žiaci, 10:45 hod. hlavný a hobby beh",
+    "organizator": "KST Lisková",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Poděbrady Running (5 km)",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/podebrady-running-5-2027/",
@@ -7789,24 +7807,6 @@
     "popis": ""
   },
   {
-    "nazov": "Avanti běh",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/avanti-beh-lukov-2027/",
-    "datum": "2027-05-01",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Lukov",
-    "kraj": "Jihomoravský kraj",
-    "dlzka": "9 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Boskovické běhy",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/boskovicke-behy-boskovice-2027/",
@@ -7816,6 +7816,24 @@
     "mesto": "Boskovice",
     "kraj": "Jihomoravský kraj",
     "dlzka": "800 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Avanti běh",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/avanti-beh-lukov-2027/",
+    "datum": "2027-05-01",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Lukov",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "9 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -9795,6 +9813,24 @@
     "tagy": [
       "beh",
       "asfalt"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Švošovská pätnástka",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/svosovska-patnastka-18/",
+    "datum": "2027-03-20",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Švošov okr. Ružomberok",
+    "kraj": "",
+    "dlzka": "15 km; 5,3 km a menej",
+    "povrch": "asfalt a terénna cesta",
+    "start_cas": "od 10.00 hod.",
+    "organizator": "Obecný úrad Švošov",
+    "tagy": [
+      "beh"
     ],
     "popis": ""
   },
@@ -13946,24 +13982,6 @@
     "mesto": "Olomouc",
     "kraj": "Olomoucký kraj",
     "dlzka": "6.55 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Memoriál Vladimíra Korbela",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/memorial-vladimira-korbela-praha-2026/",
-    "datum": "2026-12-08",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Praha",
-    "kraj": "Praha a okolí",
-    "dlzka": "3 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -32178,6 +32196,25 @@
     "popis": ""
   },
   {
+    "nazov": "Liptovský Štefanský beh",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/liptovsky-stefansky-beh-2026",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Ružomberok",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Lemešanská bežecká liga 4. zimné kolo",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/lemesanska-bezecka-liga-4-zimne-kolo-2026",
@@ -32690,7 +32727,7 @@
     "popis": ""
   },
   {
-    "nazov": "23. ročník Biela Stopa Frička",
+    "nazov": "Biela Stopa Frička",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/23-rocnik-biela-stopa-fricka-2027",
     "datum": "",
@@ -32715,7 +32752,7 @@
     "datum": "",
     "datum_do": "",
     "krajina": "Slovensko",
-    "mesto": "Petržalka",
+    "mesto": "Bratislava",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
@@ -33317,7 +33354,7 @@
     "popis": ""
   },
   {
-    "nazov": "Big Bear’s Backyard Ultra – Slovensko",
+    "nazov": "Big Bear’s Backyard Ultra",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/big-bears-backyard-ultra-slovensko-2027",
     "datum": "",
