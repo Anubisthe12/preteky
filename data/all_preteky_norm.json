@@ -90,6 +90,24 @@
     "popis": ""
   },
   {
+    "nazov": "Podzimní běh lyžařů",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/podzimni-beh-lyzaru-senohraby-2027/",
+    "datum": "2027-11-28",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Senohraby",
+    "kraj": "Středočeský kraj",
+    "dlzka": "8 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "5 a 10 km  VAŠÍ LIGY 2026 (12) - listopadový",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/5-a-10-km-branik-praha-2027-11/",
@@ -523,6 +541,24 @@
     "tagy": [
       "beh",
       "teren"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Kros Českým rájem",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/kros-ceskym-rajem-skokovy-zdar-2027/",
+    "datum": "2027-10-17",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Skokovy, Žďár",
+    "kraj": "Středočeský kraj",
+    "dlzka": "15 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "kros"
     ],
     "popis": ""
   },
@@ -1242,6 +1278,42 @@
     "mesto": "Konopiště",
     "kraj": "Středočeský kraj",
     "dlzka": "14 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "2Hrady (Bradlecká Lhota - Kumburk)",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2hrady-bradlecka-lhota-zeleznice-2027/",
+    "datum": "2027-09-25",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Železnice",
+    "kraj": "Královéhradecký kraj",
+    "dlzka": "7.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "ŠumpeRUN",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/sumperun-sumperk-2027/",
+    "datum": "2027-09-25",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Šumperk",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -2464,7 +2536,7 @@
     "popis": ""
   },
   {
-    "nazov": "twd Minimaratón",
+    "nazov": "Minimaratón",
     "zdroj": "beh.sk",
     "url": "https://beh.sk/pretek/minimaraton-bb-8/",
     "datum": "2027-08-22",
@@ -2480,6 +2552,24 @@
       "maraton"
     ],
     "popis": ""
+  },
+  {
+    "nazov": "TWD Minimaratón:",
+    "zdroj": "registrujsa.sk",
+    "url": "https://www.registrujsa.sk/mini2027",
+    "datum": "2027-08-22",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "",
+    "kraj": "",
+    "dlzka": "42,2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "maraton"
+    ],
+    "popis": "pre všetky aktívne rodiny nielen z Bystrice Jediné bežecké podujatie iba pre deti nabitá žrebovačka medaila a body do série Marathon Tour"
   },
   {
     "nazov": "Hostivařské dvojice",
@@ -4116,24 +4206,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Čelákovice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Čelákovice",
-    "kraj": "Středočeský kraj",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Horoměřice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-horomerice-2027/",
@@ -4143,6 +4215,24 @@
     "mesto": "Horoměřice",
     "kraj": "Středočeský kraj",
     "dlzka": "7 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Čelákovice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Čelákovice",
+    "kraj": "Středočeský kraj",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4458,13 +4548,13 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Chotiměř",
+    "nazov": "Olympijský běh – Žatec",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-chotimer-2027/",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-zatec-2027/",
     "datum": "2027-06-23",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Chotiměř",
+    "mesto": "Žatec",
     "kraj": "Ústecký kraj",
     "dlzka": "6 km",
     "povrch": "",
@@ -4494,13 +4584,13 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Žatec",
+    "nazov": "Olympijský běh – Chotiměř",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-zatec-2027/",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-chotimer-2027/",
     "datum": "2027-06-23",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Žatec",
+    "mesto": "Chotiměř",
     "kraj": "Ústecký kraj",
     "dlzka": "6 km",
     "povrch": "",
@@ -8839,24 +8929,6 @@
     "popis": ""
   },
   {
-    "nazov": "Dolanský krpál",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/dolansky-krpal-dolany-2027/",
-    "datum": "2027-04-17",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Dolany",
-    "kraj": "Olomoucký kraj",
-    "dlzka": "9 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Náměšťská desítka",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/namestska-desitka-namest-na-hane-2027/",
@@ -8866,6 +8938,24 @@
     "mesto": "Náměšť na Hané",
     "kraj": "Olomoucký kraj",
     "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Dolanský krpál",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/dolansky-krpal-dolany-2027/",
+    "datum": "2027-04-17",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Dolany",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "9 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -11997,6 +12087,24 @@
     "popis": ""
   },
   {
+    "nazov": "Spálavka",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/spalavka-libice-nad-doubravou-2027/",
+    "datum": "2027-01-09",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Libice nad Doubravou",
+    "kraj": "Kraj Vysočina",
+    "dlzka": "5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Kuřimský kros",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/kurimsky-kros-2027/",
@@ -12205,6 +12313,24 @@
     "mesto": "Konopiště",
     "kraj": "Středočeský kraj",
     "dlzka": "5.4 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Novoroční běh Draženov",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/novorocni-beh-drazenov-2027/",
+    "datum": "2027-01-01",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Draženov",
+    "kraj": "Plzeňský kraj",
+    "dlzka": "6.57 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -12604,6 +12730,24 @@
     "mesto": "Lomnice nad Popelkou",
     "kraj": "Liberecký kraj",
     "dlzka": "2.7 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Silvestrovský běh Polevsko",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/silvestrovsky-beh-polevsko-2026/",
+    "datum": "2026-12-31",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Polevsko",
+    "kraj": "Liberecký kraj",
+    "dlzka": "6 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -13766,6 +13910,24 @@
     "povrch": "asfalt",
     "start_cas": "13:00 hod. 2,6 km, 5 km, 9,6 km hl. kat.,12:40 hod. detské kategórie",
     "organizator": "Herbee o.z.",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Séria Adventných behov 2. kolo",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/seria-adventnych-behov-2-kolo-3/",
+    "datum": "2026-12-12",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kechnec",
+    "kraj": "",
+    "dlzka": "12,3 km, 6,7 km, 1 km",
+    "povrch": "asfalt, šotolina, trail",
+    "start_cas": "11:45 hod.",
+    "organizator": "Samosprávy obcí Kechnec a Milhosť, starostovia obcí Ing. Tomáš Konkoly PhD., Mgr. Enikő Makóová, Team Kechnec, Občianske združenie Time4fun, o.z.",
     "tagy": [
       "beh"
     ],
@@ -32082,6 +32244,25 @@
     "popis": ""
   },
   {
+    "nazov": "viaNOCný beh Krásno nad Kysucou",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/vianocny-beh-krasno-nad-kysucou-2026",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Krásno nad Kysucou",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Vianočný beh",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/vianocny-beh-spoznaj-trebicov-behom-seria-5-2026",
@@ -32709,6 +32890,25 @@
     "popis": ""
   },
   {
+    "nazov": "Beh troch kráľov",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/beh-troch-kralov-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kozárovce",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "BAJKSERVIS Stupava zimný maratón MTB&RUN",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/winter-stupava-maraton-2027",
@@ -32753,6 +32953,25 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Bratislava",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "KOHÚTI STOPŮ",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/kohuti-stopu-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Lazy pod Makytou",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
@@ -33064,6 +33283,25 @@
     "tagy": [
       "neznama_dlzka",
       "casova"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Švošovská pätnástka",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/svosovska-patnastka-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Švošov",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
     ],
     "popis": ""
   },
@@ -33486,25 +33724,6 @@
     "popis": ""
   },
   {
-    "nazov": "UMB RUN",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/umb-run-2027",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Banská Bystrica",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Demänovský Štvanec",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/demanovsky-stvanec-2027",
@@ -33601,7 +33820,26 @@
     "popis": ""
   },
   {
-    "nazov": "ETHOS Májový beh 2027",
+    "nazov": "UMB RUN",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/umb-run-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Banská Bystrica",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "ETHOS Májový beh",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/ethos-majovy-beh-2027",
     "datum": "",
@@ -33655,6 +33893,25 @@
       "neznama_dlzka",
       "beh",
       "teren"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Charitatívny beh Liskovským chotárom",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/charitativny-beh-liskovskym-chotarom-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Lisková",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
     ],
     "popis": ""
   },
@@ -34213,6 +34470,25 @@
     "popis": ""
   },
   {
+    "nazov": "Kurimské pobehaňe",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/kurimske-pobehane-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kurima",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Domaša Rumpeľ run - Memoriál Antóna Flešára",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/domasa-rumpel-run-memorial-antona-flesara-2027",
@@ -34346,6 +34622,26 @@
     "popis": ""
   },
   {
+    "nazov": "Single-Trail Run 30 Malkovská",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/single-trail-run-30-malkovska-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Prešov",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "ultra",
+      "teren"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Záhorácka 20",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/zahoracka-20-2027",
@@ -34361,6 +34657,26 @@
     "tagy": [
       "neznama_dlzka",
       "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Bathory run",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/4-rocnik-bathory-run-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Sedliská",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh",
+      "teren"
     ],
     "popis": ""
   },
@@ -34677,6 +34993,25 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Kordíky",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Moravskosázavská 50K",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/moravskosazavska-50k-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Zábřeh",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
@@ -35047,6 +35382,26 @@
     "tagy": [
       "neznama_dlzka",
       "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Single-Trail Run 30 Slanské",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/single-trail-run-30-slanske-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kokošovce",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "ultra",
+      "teren"
     ],
     "popis": ""
   },
@@ -35512,6 +35867,25 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Smolník",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Parádny nočný beh Humenné – zima",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/paradny-nocny-beh-humenne-zima-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Humenné",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
@@ -41160,26 +41534,6 @@
     "popis": ""
   },
   {
-    "nazov": "Single-Trail Run 30 Slanské",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/single-trail-run-30-slanske-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Kokošovce",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "ultra",
-      "teren"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Tatravagónka v pohybe",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/tatravagonka-v-pohybe-2026",
@@ -45751,26 +46105,6 @@
     "popis": ""
   },
   {
-    "nazov": "Single-Trail Run 30 Malkovská",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/single-trail-run-30-malkovska-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Prešov",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "ultra",
-      "teren"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Spomienkový beh Gábora Tormu",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/spomienkovy-beh-gabora-tormu-2026",
@@ -46463,25 +46797,6 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Bratislava",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Kurimské pobehaňe",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/kurimske-pobehane-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Kurima",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
@@ -48351,25 +48666,6 @@
     "popis": ""
   },
   {
-    "nazov": "ETHOS Májový beh",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/ethos-majovy-beh-cyklotrasou-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Krásno nad Kysucou",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "GORALMAN - extrémny prekážkový beh",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/goralman-extremny-prekazkovy-beh-2026",
@@ -48461,25 +48757,6 @@
       "neznama_dlzka",
       "beh",
       "teren"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Charitatívny beh Liskovským chotárom",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/charitativny-beh-liskovskym-chotarom-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Lisková",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
     ],
     "popis": ""
   },
@@ -49604,25 +49881,6 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Breza",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Švošovská pätnástka",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/svosovska-patnastka-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Švošov",
     "kraj": "",
     "dlzka": "",
     "povrch": "",

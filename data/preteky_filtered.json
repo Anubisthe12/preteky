@@ -90,6 +90,24 @@
     "popis": ""
   },
   {
+    "nazov": "Podzimní běh lyžařů",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/podzimni-beh-lyzaru-senohraby-2027/",
+    "datum": "2027-11-28",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Senohraby",
+    "kraj": "Středočeský kraj",
+    "dlzka": "8 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "5 a 10 km  VAŠÍ LIGY 2026 (12) - listopadový",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/5-a-10-km-branik-praha-2027-11/",
@@ -523,6 +541,24 @@
     "tagy": [
       "beh",
       "teren"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Kros Českým rájem",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/kros-ceskym-rajem-skokovy-zdar-2027/",
+    "datum": "2027-10-17",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Skokovy, Žďár",
+    "kraj": "Středočeský kraj",
+    "dlzka": "15 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "kros"
     ],
     "popis": ""
   },
@@ -1242,6 +1278,42 @@
     "mesto": "Konopiště",
     "kraj": "Středočeský kraj",
     "dlzka": "14 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "2Hrady (Bradlecká Lhota - Kumburk)",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2hrady-bradlecka-lhota-zeleznice-2027/",
+    "datum": "2027-09-25",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Železnice",
+    "kraj": "Královéhradecký kraj",
+    "dlzka": "7.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "ŠumpeRUN",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/sumperun-sumperk-2027/",
+    "datum": "2027-09-25",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Šumperk",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -2464,7 +2536,7 @@
     "popis": ""
   },
   {
-    "nazov": "twd Minimaratón",
+    "nazov": "Minimaratón",
     "zdroj": "beh.sk",
     "url": "https://beh.sk/pretek/minimaraton-bb-8/",
     "datum": "2027-08-22",
@@ -4057,24 +4129,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Čelákovice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Čelákovice",
-    "kraj": "Středočeský kraj",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Horoměřice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-horomerice-2027/",
@@ -4084,6 +4138,24 @@
     "mesto": "Horoměřice",
     "kraj": "Středočeský kraj",
     "dlzka": "7 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Čelákovice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Čelákovice",
+    "kraj": "Středočeský kraj",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4399,13 +4471,13 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Chotiměř",
+    "nazov": "Olympijský běh – Žatec",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-chotimer-2027/",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-zatec-2027/",
     "datum": "2027-06-23",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Chotiměř",
+    "mesto": "Žatec",
     "kraj": "Ústecký kraj",
     "dlzka": "6 km",
     "povrch": "",
@@ -4435,13 +4507,13 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Žatec",
+    "nazov": "Olympijský běh – Chotiměř",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-zatec-2027/",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-chotimer-2027/",
     "datum": "2027-06-23",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Žatec",
+    "mesto": "Chotiměř",
     "kraj": "Ústecký kraj",
     "dlzka": "6 km",
     "povrch": "",
@@ -8685,24 +8757,6 @@
     "popis": ""
   },
   {
-    "nazov": "Dolanský krpál",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/dolansky-krpal-dolany-2027/",
-    "datum": "2027-04-17",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Dolany",
-    "kraj": "Olomoucký kraj",
-    "dlzka": "9 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Náměšťská desítka",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/namestska-desitka-namest-na-hane-2027/",
@@ -8712,6 +8766,24 @@
     "mesto": "Náměšť na Hané",
     "kraj": "Olomoucký kraj",
     "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Dolanský krpál",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/dolansky-krpal-dolany-2027/",
+    "datum": "2027-04-17",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Dolany",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "9 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -11577,6 +11649,24 @@
     "popis": ""
   },
   {
+    "nazov": "Spálavka",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/spalavka-libice-nad-doubravou-2027/",
+    "datum": "2027-01-09",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Libice nad Doubravou",
+    "kraj": "Kraj Vysočina",
+    "dlzka": "5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Kuřimský kros",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/kurimsky-kros-2027/",
@@ -11766,6 +11856,24 @@
     "mesto": "Konopiště",
     "kraj": "Středočeský kraj",
     "dlzka": "5.4 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Novoroční běh Draženov",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/novorocni-beh-drazenov-2027/",
+    "datum": "2027-01-01",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Draženov",
+    "kraj": "Plzeňský kraj",
+    "dlzka": "6.57 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -12126,6 +12234,24 @@
     "mesto": "Lomnice nad Popelkou",
     "kraj": "Liberecký kraj",
     "dlzka": "2.7 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Silvestrovský běh Polevsko",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/silvestrovsky-beh-polevsko-2026/",
+    "datum": "2026-12-31",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Polevsko",
+    "kraj": "Liberecký kraj",
+    "dlzka": "6 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -13211,6 +13337,24 @@
     "povrch": "asfalt",
     "start_cas": "13:00 hod. 2,6 km, 5 km, 9,6 km hl. kat.,12:40 hod. detské kategórie",
     "organizator": "Herbee o.z.",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Séria Adventných behov 2. kolo",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/seria-adventnych-behov-2-kolo-3/",
+    "datum": "2026-12-12",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kechnec",
+    "kraj": "",
+    "dlzka": "12,3 km, 6,7 km, 1 km",
+    "povrch": "asfalt, šotolina, trail",
+    "start_cas": "11:45 hod.",
+    "organizator": "Samosprávy obcí Kechnec a Milhosť, starostovia obcí Ing. Tomáš Konkoly PhD., Mgr. Enikő Makóová, Team Kechnec, Občianske združenie Time4fun, o.z.",
     "tagy": [
       "beh"
     ],
