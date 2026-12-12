@@ -60,6 +60,21 @@
     }
   },
   {
+    "datum": "2027-12-05",
+    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-12-kolo-17/",
+    "nazov": "Beh 2 míle Bratislava – 12. kolo",
+    "mesto": "Bratislava",
+    "info": {
+      "Dĺžka trate": "2 míle (3.218 km), deti cca 200m",
+      "Štart": "10:00 hod.",
+      "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
+      "Organizátor": "Sri Chinmoy Marathon Team",
+      "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Podzimní běh lyžařů",
     "url": "https://www.bezeckyzavod.cz/podzimni-beh-lyzaru-senohraby-2027/",
@@ -130,6 +145,21 @@
       "Dĺžka trate": "10 km",
       "Kraj": "Moravskoslezský kraj"
     }
+  },
+  {
+    "datum": "2027-11-14",
+    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-11-kolo-17/",
+    "nazov": "Beh 2 míle Bratislava – 11. kolo",
+    "mesto": "Bratislava",
+    "info": {
+      "Dĺžka trate": "2 míle (3.218 km), deti cca 200m",
+      "Štart": "10:00 hod.",
+      "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
+      "Organizátor": "Sri Chinmoy Marathon Team",
+      "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
   },
   {
     "zdroj": "bezeckyzavod.cz",
@@ -350,6 +380,21 @@
       "Dĺžka trate": "10 km",
       "Kraj": "Olomoucký kraj"
     }
+  },
+  {
+    "datum": "2027-10-17",
+    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-10-kolo-17/",
+    "nazov": "Beh 2 míle Bratislava – 10. kolo",
+    "mesto": "Bratislava",
+    "info": {
+      "Dĺžka trate": "2 míle (3.218 km), deti cca 200m",
+      "Štart": "10:00 hod.",
+      "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
+      "Organizátor": "Sri Chinmoy Marathon Team",
+      "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
   },
   {
     "zdroj": "bezeckyzavod.cz",
@@ -1307,6 +1352,21 @@
     }
   },
   {
+    "datum": "2027-09-05",
+    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-9-kolo-17/",
+    "nazov": "Beh 2 míle Bratislava – 9. kolo",
+    "mesto": "Bratislava",
+    "info": {
+      "Dĺžka trate": "2 míle (3.218 km), deti cca 200m",
+      "Štart": "10:00 hod.",
+      "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
+      "Organizátor": "Sri Chinmoy Marathon Team",
+      "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Jihlavský půlmaraton",
     "url": "https://www.bezeckyzavod.cz/jihlavsky-pulmaraton-jihlava-2027/",
@@ -1714,17 +1774,6 @@
     "popis": ""
   },
   {
-    "zdroj": "registrujsa.sk",
-    "nazov": "TWD Minimaratón:",
-    "url": "https://www.registrujsa.sk/mini2027",
-    "datum": "2027-08-22",
-    "mesto": "",
-    "popis": "pre všetky aktívne rodiny nielen z Bystrice Jediné bežecké podujatie iba pre deti nabitá žrebovačka medaila a body do série Marathon Tour",
-    "info": {
-      "cal_id": "309"
-    }
-  },
-  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Hostivařské dvojice",
     "url": "https://www.bezeckyzavod.cz/hostivarske-dvojice-2027/",
@@ -2061,16 +2110,32 @@
     }
   },
   {
-    "zdroj": "bezeckyzavod.cz",
-    "nazov": "MORAVA RUN",
-    "url": "https://www.bezeckyzavod.cz/morava-run-breclav-2027/",
-    "datum": "13.8.2027",
+    "datum": "2027-08-13",
+    "url": "https://beh.sk/pretek/morava-run-2/",
+    "nazov": "Morava run",
     "mesto": "Břeclav",
-    "popis": "",
     "info": {
       "Dĺžka trate": "286 km",
-      "Kraj": "Jihomoravský kraj"
-    }
+      "Povrch": "rôzny",
+      "Miesto": "Břeclav, zámek Pohansko"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
+    "datum": "2027-08-08",
+    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-8-kolo-17/",
+    "nazov": "Beh 2 míle Bratislava – 8. kolo",
+    "mesto": "Bratislava",
+    "info": {
+      "Dĺžka trate": "2 míle (3.218 km), deti cca 200m",
+      "Štart": "10:00 hod.",
+      "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
+      "Organizátor": "Sri Chinmoy Marathon Team",
+      "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
   },
   {
     "datum": "2027-08-07",
@@ -2087,17 +2152,6 @@
     },
     "zdroj": "beh.sk",
     "popis": ""
-  },
-  {
-    "zdroj": "registrujsa.sk",
-    "nazov": "MTBIKER RUNICA Nevoľné",
-    "url": "https://www.registrujsa.sk/runica27",
-    "datum": "2027-08-07",
-    "mesto": "",
-    "popis": "neobjavený kaňon lemovaný murovanými studničkami kraj, kde voda tečie do kopca nabitá žrebovačka Horská prémia - darček pre najrýchlejšiu ženu a muža na Štóse guláš v cieli a podymník",
-    "info": {
-      "cal_id": "307"
-    }
   },
   {
     "zdroj": "bezeckyzavod.cz",
@@ -2423,17 +2477,6 @@
     "popis": ""
   },
   {
-    "zdroj": "registrujsa.sk",
-    "nazov": "MTBIKER Kordícky Extrém",
-    "url": "https://www.registrujsa.sk/kordiky2027",
-    "datum": "2027-07-17",
-    "mesto": "",
-    "popis": "Trailová legenda a vrchol letnej sezóny 3 trate - pre všetky výkonnostné skupiny Horská prémia - darček pre najrýchlejšiu ženu a muža na Skalke guláš v cieli",
-    "info": {
-      "cal_id": "306"
-    }
-  },
-  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Magorova desítka",
     "url": "https://www.bezeckyzavod.cz/magorova-desitka-podebrady-2027/",
@@ -2588,6 +2631,21 @@
       "Dĺžka trate": "131.5 km",
       "Kraj": "Zlínský kraj"
     }
+  },
+  {
+    "datum": "2027-07-04",
+    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-7-kolo-17/",
+    "nazov": "Beh 2 míle Bratislava – 7. kolo",
+    "mesto": "Bratislava",
+    "info": {
+      "Dĺžka trate": "2 míle (3.218 km), deti cca 200m",
+      "Štart": "10:00 hod.",
+      "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
+      "Organizátor": "Sri Chinmoy Marathon Team",
+      "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
   },
   {
     "zdroj": "bezeckyzavod.cz",
@@ -2879,18 +2937,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Olympijský běh – Červené Pečky",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-cervene-cervene-pecky-2027/",
-    "datum": "23.6.2027",
-    "mesto": "Červené Pečky",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "5 km",
-      "Kraj": "Středočeský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Olympijský běh – Neratovice",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-neratovice-2027/",
     "datum": "23.6.2027",
@@ -2898,6 +2944,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "6 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Červené Pečky",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-cervene-cervene-pecky-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Červené Pečky",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "5 km",
       "Kraj": "Středočeský kraj"
     }
   },
@@ -2915,18 +2973,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Olympijský běh – Líbeznice",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-libeznice-2027/",
-    "datum": "23.6.2027",
-    "mesto": "Líbeznice",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "6 km",
-      "Kraj": "Středočeský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Olympijský běh – Benešov",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-benesov-2027/",
     "datum": "23.6.2027",
@@ -2934,6 +2980,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "5 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Líbeznice",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-libeznice-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Líbeznice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "6 km",
       "Kraj": "Středočeský kraj"
     }
   },
@@ -3440,6 +3498,21 @@
       "Dĺžka trate": "5 km",
       "Kraj": "Praha a okolí"
     }
+  },
+  {
+    "datum": "2027-06-20",
+    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-6-kolo-17/",
+    "nazov": "Beh 2 míle Bratislava – 6. kolo",
+    "mesto": "Bratislava",
+    "info": {
+      "Dĺžka trate": "2 míle (3.218 km), deti cca 200m",
+      "Štart": "10:00 hod.",
+      "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
+      "Organizátor": "Sri Chinmoy Marathon Team",
+      "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
   },
   {
     "zdroj": "bezeckyzavod.cz",
@@ -4925,6 +4998,21 @@
     }
   },
   {
+    "datum": "2027-05-09",
+    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-5-kolo-17/",
+    "nazov": "Beh 2 míle Bratislava – 5. kolo",
+    "mesto": "Bratislava",
+    "info": {
+      "Dĺžka trate": "2 míle (3.218 km), deti cca 200m",
+      "Štart": "10:00 hod.",
+      "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
+      "Organizátor": "Sri Chinmoy Marathon Team",
+      "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Wings for Life - Prague",
     "url": "https://www.bezeckyzavod.cz/wings-for-life--holesovice-2027/",
@@ -6307,6 +6395,21 @@
     }
   },
   {
+    "datum": "2027-04-04",
+    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-4-kolo-17/",
+    "nazov": "Beh 2 míle Bratislava – 4. kolo",
+    "mesto": "Bratislava",
+    "info": {
+      "Dĺžka trate": "2 míle (3.218 km), deti cca 200m",
+      "Štart": "10:00 hod.",
+      "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
+      "Organizátor": "Sri Chinmoy Marathon Team",
+      "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Lipanská stezka",
     "url": "https://www.bezeckyzavod.cz/lipanska-stezka-kourim-2027/",
@@ -7019,6 +7122,21 @@
     "popis": ""
   },
   {
+    "datum": "2027-03-07",
+    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-3-kolo-17/",
+    "nazov": "Beh 2 míle Bratislava – 3. kolo",
+    "mesto": "Bratislava",
+    "info": {
+      "Dĺžka trate": "2 míle (3.218 km), deti cca 200m",
+      "Štart": "10:00 hod.",
+      "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
+      "Organizátor": "Sri Chinmoy Marathon Team",
+      "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Běh zámeckým parkem Hluboš",
     "url": "https://www.bezeckyzavod.cz/beh-zameckym-parkem-hlubos-2027/",
@@ -7362,6 +7480,21 @@
       "propozicie": "",
       "vysledky": ""
     }
+  },
+  {
+    "datum": "2027-02-14",
+    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-2-kolo-17/",
+    "nazov": "Beh 2 míle Bratislava – 2. kolo",
+    "mesto": "Bratislava",
+    "info": {
+      "Dĺžka trate": "2 míle (3.218 km), deti cca 200m",
+      "Štart": "10:00 hod.",
+      "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
+      "Organizátor": "Sri Chinmoy Marathon Team",
+      "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
   },
   {
     "zdroj": "bezeckyzavod.cz",
@@ -8039,6 +8172,21 @@
     "popis": ""
   },
   {
+    "datum": "2027-01-10",
+    "url": "https://beh.sk/pretek/beh-2-mile-bratislava-1-kolo-17/",
+    "nazov": "Beh 2 míle Bratislava – 1. kolo",
+    "mesto": "Bratislava",
+    "info": {
+      "Dĺžka trate": "2 míle (3.218 km), deti cca 200m",
+      "Štart": "10:00 hod.",
+      "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
+      "Organizátor": "Sri Chinmoy Marathon Team",
+      "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Přívratský přespolák",
     "url": "https://www.bezeckyzavod.cz/privratsky-prespolak-2027/",
@@ -8277,6 +8425,22 @@
       "Miesto": "Kriváň, Pred obecný úradom",
       "Organizátor": "Športové kluby Kriváň, DHZ Kriváň a ŠK Detva v pohybe",
       "Informácie": "e-mail: dhzkrivan@gmail.com"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
+    "datum": "2027-01-06",
+    "url": "https://beh.sk/pretek/kosicky-trojkralovy-beh-11/",
+    "nazov": "Košický trojkráľový beh",
+    "mesto": "Košice",
+    "info": {
+      "Dĺžka trate": "5 000m",
+      "Povrch": "asfalt a dlažba",
+      "Štart": "17:00 hod. hl. beh; 16.00 hod. sprievodný beh",
+      "Miesto": "Košice, Hlavná ulica, súsošie Immaculata",
+      "Organizátor": "Klub OB ATU Košice",
+      "Informácie": "tel.: +421 915 872 938, e-mail: akademik.ob@tuke.sk"
     },
     "zdroj": "beh.sk",
     "popis": ""
@@ -8527,17 +8691,6 @@
     "datum": "31.12.2026",
     "mesto": "Horovce",
     "popis": "41. ročník silvestrovského behu so štartom pri Kultúrnom dome v Horovciach. Súťaží sa na 10 km trati od obce Horovce do Tušíc a späť."
-  },
-  {
-    "zdroj": "registrujsa.sk",
-    "nazov": "Silvestrovský beh obce Michalová, XXVIII. ročník",
-    "url": "https://www.registrujsa.sk/sbom26",
-    "datum": "2026-12-31",
-    "mesto": "",
-    "popis": "XXVIII. ročník populárneho Silvestrovského behu v Michalovej s online registráciou Memoriál Stanislava Bobáka Informácie: Obecný úrad Michalová, Trosky 1, 976 57 Michalová, 0910323331, 0486199157, oumichalova@michalova.sk Párovanie platieb: pred pretekom",
-    "info": {
-      "cal_id": "311"
-    }
   },
   {
     "zdroj": "hrdosport.sk",
@@ -9716,17 +9869,6 @@
     }
   },
   {
-    "zdroj": "registrujsa.sk",
-    "nazov": "Druhá šanca 2026",
-    "url": "https://www.registrujsa.sk/druha-sanca-26",
-    "datum": "2026-10-31",
-    "mesto": "",
-    "popis": "Virtuálne podujatie o druhú šancu na métach, na ktoré si nedosiahol Vyber a vybehaj si medailu, ktorá Ti chýba Nie všetci ste mohli nastúpiť na každý štart na podujatiach Marathon Tour 2026. Aj preto sme sa rozhodli ponúknuť všetkým príležitosť doplniť si medailovú skladačku formou bonusovej virtuál",
-    "info": {
-      "cal_id": "303"
-    }
-  },
-  {
     "zdroj": "hrdosport.sk",
     "nazov": "OK ZŠ v cezpoľnom behu",
     "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=10",
@@ -9760,17 +9902,6 @@
     }
   },
   {
-    "zdroj": "registrujsa.sk",
-    "nazov": "Lion Car RUN UP - beh po schodoch",
-    "url": "https://www.registrujsa.sk/run-up-26",
-    "datum": "2026-10-10",
-    "mesto": "",
-    "popis": "Najprestížnejšie preteky v tower runningu na Slovensku s dobročinným úmyslom 200 športovcov - 20 poschodí - jeden spoločný cieľ. Vybehni 20 poschodí v najvyššej budove v Banskej Bystrici a pomôž vybehať až 2 000 € pre dobrú vec. 5 € z každého štartovného v hlavnom behu a 3 € z detského štartovného p",
-    "info": {
-      "cal_id": "301"
-    }
-  },
-  {
     "zdroj": "hrdosport.sk",
     "nazov": "Turčianska žiacka liga 2026",
     "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=10",
@@ -9790,17 +9921,6 @@
     "info": {
       "propozicie": "https://www.hrdosport.sk/Content/results/2026/10/PROP1064.pdf",
       "vysledky": "https://www.hrdosport.sk/Content/results/2026/10/VYS1064.pdf"
-    }
-  },
-  {
-    "zdroj": "registrujsa.sk",
-    "nazov": "Jarabský polmaratón 2026",
-    "url": "https://www.registrujsa.sk/jaraba26",
-    "datum": "2026-10-03",
-    "mesto": "",
-    "popis": "BEŽECKÁ VÝZVA V SRDCI NÍZKYCH TATIER Tento trailový pretek (Sky Race) s dĺžkou 21,8 km nie je len o výkone, ale aj o zážitku. Náročná trasa plná stúpaní, klesaní a technického terénu preverí každého bežca - no zároveň každého odmení nezabudnuteľnými výhľadmi a silnám pocitom, že ste to zvádli. Trasa",
-    "info": {
-      "cal_id": "299"
     }
   },
   {
@@ -9878,17 +9998,6 @@
     "info": {
       "propozicie": "https://www.hrdosport.sk/Content/results/2026/9/PROP1013.pdf",
       "vysledky": "https://www.hrdosport.sk/Content/results/2026/9/SL1013.pdf"
-    }
-  },
-  {
-    "zdroj": "registrujsa.sk",
-    "nazov": "Beh Tekvičiarov 2026",
-    "url": "https://www.registrujsa.sk/beh-tekviciarov-2026",
-    "datum": "2026-09-12",
-    "mesto": "",
-    "popis": "Šiesty ročník zážitkového 8km cestného behu so štartom na plochodrážnom ovále Mestského športového areálu v Žarnovici. POZOR! Štartujeme originál plochodrážnym štartovacím zariadením. 8km trasa behu vedie prímestskými komunikáciami s nenáročným profilom. Podujatie je vhodné pre hobby začínajúcich be",
-    "info": {
-      "cal_id": "297"
     }
   },
   {
@@ -9991,17 +10100,6 @@
     }
   },
   {
-    "zdroj": "registrujsa.sk",
-    "nazov": "Donovalský Drapák",
-    "url": "https://www.registrujsa.sk/drapak26",
-    "datum": "2026-08-01",
-    "mesto": "",
-    "popis": "DONOVALSKÝ DRAPÁK: RUN & BIKE SHOW DONOVALY 2026 Vyber si RUN alebo BIKE a postav sa tratiam, na ktorých sa ukáže, čo je v tebe. RUN: DRAPÁK BEH (10km) DRAPÁK BEH (20km) BIKE: DRAPÁK MARATÓN (50km) DRAPÁK HOBBY (22,5km) DRAPÁČIK JUNIORI (1,5km, 2,5km, 5,5km) DRAPÁČIK KRPCI (registrácia len osobne na",
-    "info": {
-      "cal_id": "294"
-    }
-  },
-  {
     "zdroj": "hrdosport.sk",
     "nazov": "3. kolo M-SsAZ mladšieho žiactva skupina Sever",
     "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=7",
@@ -10010,17 +10108,6 @@
     "info": {
       "propozicie": "https://www.hrdosport.sk/Content/results/2026/7/PROP1050.pdf",
       "vysledky": "https://www.hrdosport.sk/Content/results/2026/7/VYS1050.pdf"
-    }
-  },
-  {
-    "zdroj": "registrujsa.sk",
-    "nazov": "HLOBIŠOVSKÁ DEVIATKA 2026",
-    "url": "https://www.registrujsa.sk/hlobisov26",
-    "datum": "2026-06-27",
-    "mesto": "",
-    "popis": "Trailový beh v malebnom rozprávkovom prostredí Hájneho grúňa na upätí pohoria Poľana. Pripravili sme pre Vás trať 8,6 km s prevýšením 440m plnú nadherných technických chodníkov, horských luk a očarujucich výhladov na hrebeň Nízkych tatier. Miesto konania: SKI Hlobišov, Hronec /Slovensko/ Dátum konan",
-    "info": {
-      "cal_id": "295"
     }
   },
   {
@@ -10197,17 +10284,6 @@
     "info": {
       "propozicie": "https://www.hrdosport.sk/Content/results/2026/5/PROP1038.pdf",
       "vysledky": "https://www.hrdosport.sk/Content/results/2026/5/VYS1038.pdf"
-    }
-  },
-  {
-    "zdroj": "registrujsa.sk",
-    "nazov": "Jarný lesný beh v Michalovej XII ročník",
-    "url": "https://www.registrujsa.sk/mich26",
-    "datum": "2026-05-30",
-    "mesto": "",
-    "popis": "Už XII. ročník populárneho Lesného behu v Michalovej, s online registráciou Informácie:Ivana Veverková, Obecný úrad Michalová, Trosky 1, 976 57 Michalová, 0911858681, 0486199157 ivana.veverkova@michalova.sk Párovanie platieb: v týždňových intervaloch",
-    "info": {
-      "cal_id": "293"
     }
   },
   {
@@ -10717,17 +10793,6 @@
     }
   },
   {
-    "zdroj": "registrujsa.sk",
-    "nazov": "Silvestrovský beh obce Michalová, XXVII. ročník",
-    "url": "https://www.registrujsa.sk/sbom25",
-    "datum": "2025-12-31",
-    "mesto": "",
-    "popis": "XXVII. ročník populárneho Silvestrovského behu v Michalovej s online registráciou Informácie: Ivana Veverková, Obecný úrad Michalová, Trosky 1, 976 57 Michalová, 0910323331, 0486199157 ivana.veverkova@michalova.sk Párovanie platieb: pred pretekom",
-    "info": {
-      "cal_id": "284"
-    }
-  },
-  {
     "zdroj": "hrdosport.sk",
     "nazov": "Silvestrovský beh na tartane - Memoriál Pavla Rajca",
     "url": "https://www.hrdosport.sk/Events?SelectedYear=2025&SelectedMonth=12",
@@ -10805,17 +10870,6 @@
     }
   },
   {
-    "zdroj": "registrujsa.sk",
-    "nazov": "Druhá šanca 2025",
-    "url": "https://www.registrujsa.sk/druha-sanca-25",
-    "datum": "2025-11-02",
-    "mesto": "",
-    "popis": "Virtuálne podujatie o druhú šancu na métach, na ktoré si nedosiahol Vyber a vybehaj si medailu, ktorá Ti chýba Nie všetci ste mohli nastúpiť na každý štart na podujatiach Marathon Tour 2025. Aj preto sme sa rozhodli ponúknuť všetkým príležitosť doplniť si medailovú skladačku formou bonusovej virtuál",
-    "info": {
-      "cal_id": "282"
-    }
-  },
-  {
     "zdroj": "hrdosport.sk",
     "nazov": "AMATER CUP 5.ročník",
     "url": "https://www.hrdosport.sk/Events?SelectedYear=2025&SelectedMonth=10",
@@ -10868,17 +10922,6 @@
     "info": {
       "propozicie": "https://www.hrdosport.sk/Content/results/2025/10/PROP963.pdf",
       "vysledky": "https://www.hrdosport.sk/Content/results/2025/10/VYS963.pdf"
-    }
-  },
-  {
-    "zdroj": "registrujsa.sk",
-    "nazov": "Jarabský polmaratón 2025",
-    "url": "https://www.registrujsa.sk/jaraba25",
-    "datum": "2025-10-04",
-    "mesto": "",
-    "popis": "BEŽECKÁ VÝZVA V SRDCI NÍZKYCH TATIER Tento trailový pretek (Sky Race) s dĺžkou 21,8 km nie je len o výkone, ale aj o zážitku. Náročná trasa plná stúpaní, klesaní a technického terénu preverí každého bežca - no zároveň každého odmení nezabudnuteľnými výhľadmi a silnám pocitom, že ste to zvádli. Trasa",
-    "info": {
-      "cal_id": "280"
     }
   },
   {
@@ -10956,17 +10999,6 @@
     "info": {
       "propozicie": "https://www.hrdosport.sk/Content/results/2025/9/PROP958.pdf",
       "vysledky": "https://www.hrdosport.sk/Content/results/2025/9/VYS958.pdf"
-    }
-  },
-  {
-    "zdroj": "registrujsa.sk",
-    "nazov": "Útek do divočiny",
-    "url": "https://www.registrujsa.sk/divocina2025",
-    "datum": "2025-09-15",
-    "mesto": "",
-    "popis": "Útek do divočiny je obľúbený horský trailový beh, ktorý sa každoročne koná v okolí Brezna (štart pri OD Kaufland). Ide o: Dĺžku trate: približne 11 km Prevýšenie: asi 550 m Typ terénu: poľné cesty, lesné chodníky a spevnené turistické chodníky Trasa behu Štart a cieľ sú z Brezna pri obchodnom dome K",
-    "info": {
-      "cal_id": "279"
     }
   },
   {
@@ -11201,17 +11233,6 @@
     }
   },
   {
-    "zdroj": "registrujsa.sk",
-    "nazov": "HLOBIŠOVSKÁ DEVIATKA 2025",
-    "url": "https://www.registrujsa.sk/hlobisov2025",
-    "datum": "2025-06-14",
-    "mesto": "",
-    "popis": "Trailový beh v malebnom rozprávkovom prostredí Hájneho grúňa na upätí pohoria Poľana. Pripravili sme pre Vás trať 8,6 km s prevýšením 440m plnú nadherných technických chodníkov, horských luk a očarujucich výhladov na hrebeň Nízkych tatier. Miesto konania: SKI Hlobišov, Hronec /Slovensko/ Dátum konan",
-    "info": {
-      "cal_id": "274"
-    }
-  },
-  {
     "zdroj": "hrdosport.sk",
     "nazov": "1. kolo TIPOS pohár v letnom biatlone 2025",
     "url": "https://www.hrdosport.sk/Events?SelectedYear=2025&SelectedMonth=6",
@@ -11308,17 +11329,6 @@
     "info": {
       "propozicie": "https://www.hrdosport.sk/Content/results/2025/6/PROP935.pdf",
       "vysledky": "https://www.hrdosport.sk/Content/results/2025/6/VYS935.pdf"
-    }
-  },
-  {
-    "zdroj": "registrujsa.sk",
-    "nazov": "Jarný lesný beh v Michalovej XI ročník",
-    "url": "https://www.registrujsa.sk/mich25",
-    "datum": "2025-05-31",
-    "mesto": "",
-    "popis": "Už XI. ročník populárneho Lesného behu v Michalovej, s online registráciou Informácie:Ivana Veverková, Obecný úrad Michalová, Trosky 1, 976 57 Michalová, 0911858681, 0486199157 ivana.veverkova@michalova.sk Párovanie platieb: v týždňových intervaloch",
-    "info": {
-      "cal_id": "273"
     }
   },
   {
@@ -19981,8 +19991,8 @@
       "gps": "49.0664000,18.9215000",
       "seria": "",
       "disciplíny": [],
-      "registracia": "https://www.terminovka.sk/podujatie/active-beh-na-luciu",
-      "web": "",
+      "registracia": "",
+      "web": "https://activeteam.sk/",
       "propozicie": "",
       "vysledky": ""
     }
@@ -20002,8 +20012,8 @@
       "gps": "49.2231040,18.5548040",
       "seria": "",
       "disciplíny": [],
-      "registracia": "https://www.terminovka.sk/podujatie/mikulassky-beh-na-tancovu",
-      "web": "",
+      "registracia": "",
+      "web": "https://behaci.sk/beh",
       "propozicie": "",
       "vysledky": ""
     }
@@ -20023,10 +20033,10 @@
       "gps": "48.5553880,21.2596860",
       "seria": "",
       "disciplíny": [],
-      "registracia": "https://my.raceresult.com/439224/registration",
+      "registracia": "",
       "web": "",
       "propozicie": "",
-      "vysledky": ""
+      "vysledky": "https://my.raceresult.com/439224/results"
     }
   },
   {
@@ -20065,8 +20075,8 @@
       "gps": "48.4827820,17.5513540",
       "seria": "",
       "disciplíny": [],
-      "registracia": "https://bezeckyklubdk.sk/podujatia/krupansky-snow-run/1/krupansky-snow-run-beh-2",
-      "web": "",
+      "registracia": "",
+      "web": "https://bezeckyklubdk.sk/podujatia/krupansky-snow-run/1",
       "propozicie": "",
       "vysledky": ""
     }
@@ -20086,8 +20096,8 @@
       "gps": "48.8934893,21.0147348",
       "seria": "",
       "disciplíny": [],
-      "registracia": "https://docs.google.com/forms/d/e/1FAIpQLSc_lK-ZSXsLn6_en4Sy0ej7QENaNiqxLA4o49RWFvhtyPtLdA/viewform?usp=publish-editor",
-      "web": "",
+      "registracia": "",
+      "web": "https://anjelskakapustnica.sk/beh",
       "propozicie": "",
       "vysledky": ""
     }
@@ -20107,7 +20117,7 @@
       "gps": "48.3817000,18.3959000",
       "seria": "",
       "disciplíny": [],
-      "registracia": "https://registrace.sportsoft.cz/registration.aspx?e=3692",
+      "registracia": "",
       "web": "",
       "propozicie": "",
       "vysledky": ""
@@ -20388,27 +20398,6 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
-    "nazov": "Štefanský beh",
-    "url": "https://vsetkybehy.sk/podujatie/stefansky-beh-2026",
-    "datum": "",
-    "mesto": "Bardejov",
-    "popis": "",
-    "info": {
-      "Miesto": "Bardejov – CSS Toplianska 9 (oproti tenisovým kurtom)",
-      "Dĺžka trate": "",
-      "Štart": "",
-      "kraj": "presovsky",
-      "gps": "49.2966000,21.2760000",
-      "seria": "",
-      "disciplíny": [],
-      "registracia": "https://docs.google.com/forms/d/e/1FAIpQLSeglcex-F3jegx3QA-3nslsVjl14y7ljOEpf1SwwN0qkSgsZQ/viewform",
-      "web": "",
-      "propozicie": "",
-      "vysledky": ""
-    }
-  },
-  {
-    "zdroj": "vsetkybehy.sk",
     "nazov": "Vianočný beh mesta Lučenec",
     "url": "https://vsetkybehy.sk/podujatie/vianocny-beh-mesta-lucenec-2026",
     "datum": "",
@@ -20423,6 +20412,27 @@
       "seria": "",
       "disciplíny": [],
       "registracia": "https://registrujsa.sk/lc2026",
+      "web": "",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
+    "nazov": "Štefanský beh",
+    "url": "https://vsetkybehy.sk/podujatie/stefansky-beh-2026",
+    "datum": "",
+    "mesto": "Bardejov",
+    "popis": "",
+    "info": {
+      "Miesto": "Bardejov – CSS Toplianska 9 (oproti tenisovým kurtom)",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "presovsky",
+      "gps": "49.2966000,21.2760000",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "https://docs.google.com/forms/d/e/1FAIpQLSeglcex-F3jegx3QA-3nslsVjl14y7ljOEpf1SwwN0qkSgsZQ/viewform",
       "web": "",
       "propozicie": "",
       "vysledky": ""
