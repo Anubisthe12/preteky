@@ -1866,6 +1866,24 @@
     "popis": ""
   },
   {
+    "nazov": "Vysokohorský beh cez Klin",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/vysokohorsky-beh-cez-klin-14/",
+    "datum": "2027-09-11",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Pribylina",
+    "kraj": "",
+    "dlzka": "22,5 km; (prevýšenie 1,35 km), 43,4 km (prevýšenie 3,12 km)",
+    "povrch": "lesná cesta, lesný chodník, skalnatý a trávnatý hrebeň, miestami exponovaný",
+    "start_cas": "8:30 hod. ULTRA, 9:30 hod. Klin",
+    "organizator": "HK JAMES Liptovský Hrádok, Klub pribylinských lyžiarov a turistov",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "NN Night Run Praha",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/nn-night-run-praha-2027/",
@@ -4489,24 +4507,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Líbeznice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-libeznice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Líbeznice",
-    "kraj": "Středočeský kraj",
-    "dlzka": "6 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Miskovice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-miskovice-2027/",
@@ -4516,6 +4516,24 @@
     "mesto": "Miskovice",
     "kraj": "Středočeský kraj",
     "dlzka": "4 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Líbeznice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-libeznice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Líbeznice",
+    "kraj": "Středočeský kraj",
+    "dlzka": "6 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -5083,24 +5101,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Bzenec",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-bzenec-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Bzenec",
-    "kraj": "Jihomoravský kraj",
-    "dlzka": "8 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Velké Bílovice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-velke-velke-bilovice-2027/",
@@ -5110,6 +5110,24 @@
     "mesto": "Velké Bílovice",
     "kraj": "Jihomoravský kraj",
     "dlzka": "6 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Bzenec",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-bzenec-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Bzenec",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "8 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -6348,24 +6366,6 @@
     "popis": ""
   },
   {
-    "nazov": "Konopišťský miniželezňák",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/konopistsky-minizeleznak-konopiste-2027/",
-    "datum": "2027-05-29",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Konopiště",
-    "kraj": "Středočeský kraj",
-    "dlzka": "4.2 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Tuháčkův běh",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/tuhackuv-beh-chrast-2027/",
@@ -6375,6 +6375,24 @@
     "mesto": "Chrást",
     "kraj": "Středočeský kraj",
     "dlzka": "8.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Konopišťský miniželezňák",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/konopistsky-minizeleznak-konopiste-2027/",
+    "datum": "2027-05-29",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Konopiště",
+    "kraj": "Středočeský kraj",
+    "dlzka": "4.2 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -10365,6 +10383,24 @@
     "popis": ""
   },
   {
+    "nazov": "Vranovská jarní půlka",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/vranovska-jarni-pulka-2027/",
+    "datum": "2027-03-14",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Vranov",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "21.3 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Kobeřická dvacítka",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/kobericka-dvacitka-koberice-2027/",
@@ -10447,24 +10483,6 @@
     "mesto": "Kunčina",
     "kraj": "Pardubický kraj",
     "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Vranovská jarní půlka",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/vranovska-jarni-pulka-2027/",
-    "datum": "2027-03-13",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Vranov",
-    "kraj": "Jihomoravský kraj",
-    "dlzka": "21.3 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -12567,6 +12585,24 @@
     "popis": ""
   },
   {
+    "nazov": "Zoborský silvestrovský beh profesora Ladislava Korčeka",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/zoborsky-silvestrovsky-beh-17/",
+    "datum": "2026-12-31",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Nitra",
+    "kraj": "",
+    "dlzka": "6,05 km prev. 0,29 km",
+    "povrch": "terén",
+    "start_cas": "10:00 hod.",
+    "organizator": "Čakanka n.o.,, ŠN sv. Svorada Zobor, n. o., Mesto Nitra, CKVB – Městská knihovna Blatná, OZ Stráž prírody Ponitrie, BISKUPSKÉ LESY Nitra",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Silvestrovský beh Prešov 2026",
     "zdroj": "pretekaj.sk",
     "url": "https://pretekaj.sk/presovsilvester2026",
@@ -13468,6 +13504,24 @@
     "popis": ""
   },
   {
+    "nazov": "Séria Adventných behov 3. kolo",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/seria-adventnych-behov-3-kolo-4/",
+    "datum": "2026-12-19",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Medzev",
+    "kraj": "",
+    "dlzka": "10,4 km, 4,9 km, 0,80 km",
+    "povrch": "asfalt, šotolina, trail",
+    "start_cas": "11:45 hod. štart nesúťažnej detskej kategórie a následne štarty súťažných kategórií HERO a ACTIVE",
+    "organizator": "Samospráva mesta Medzev, primátor mesta Mgr. Ing. Radoslav Gedeon, samospráva obce Vyšný Medzev a starosta obce Ing. Róbert Nálepka, Občianske združenie Time4fun, o.z. v spolupráci s partnermi podujatia",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Předvánoční běh Prokopským údolím",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/predvanocni-beh-prokopskym-praha-13-2026/",
@@ -13576,13 +13630,13 @@
     "popis": ""
   },
   {
-    "nazov": "Lysacup – Krásná, most",
+    "nazov": "Lysacup – Zlatník, sjezdovka",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/lysacup-krasna--nizni-mohelnice-2026/",
+    "url": "https://www.bezeckyzavod.cz/lysacup-zlatnik--krasna-2026/",
     "datum": "2026-12-19",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Nižní Mohelnice",
+    "mesto": "Krásná",
     "kraj": "Moravskoslezský kraj",
     "dlzka": "5 km",
     "povrch": "",
@@ -13594,13 +13648,13 @@
     "popis": ""
   },
   {
-    "nazov": "Lysacup – Zlatník, sjezdovka",
+    "nazov": "Lysacup – Krásná, most",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/lysacup-zlatnik--krasna-2026/",
+    "url": "https://www.bezeckyzavod.cz/lysacup-krasna--nizni-mohelnice-2026/",
     "datum": "2026-12-19",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Krásná",
+    "mesto": "Nižní Mohelnice",
     "kraj": "Moravskoslezský kraj",
     "dlzka": "5 km",
     "povrch": "",
@@ -13624,168 +13678,6 @@
     "povrch": "",
     "start_cas": "",
     "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Vianočný beh – Nová Duchonka",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/vianocny-beh-nova-duchonka/",
-    "datum": "2026-12-13",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Prašice",
-    "kraj": "",
-    "dlzka": "23, 4, 6, 8 a 13 km",
-    "povrch": "",
-    "start_cas": "11:00 hod. – 23 km, 12:00 hod. – 4, 6, 8 a 13 km",
-    "organizator": "ATC Nová Duchonka",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Murat Mikulášsky kros",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/mikulassky-kros-pezinok-11/",
-    "datum": "2026-12-13",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Pezinok",
-    "kraj": "",
-    "dlzka": "14 km - prevýšenie: 0,35 km; 9,4 km, prevýšenie 0,23 km",
-    "povrch": "97% lesný povrch",
-    "start_cas": "11:00 hod. hlavný beh, 10:50 hod. beh so psom",
-    "organizator": "LucPromotion, s.r.o.",
-    "tagy": [
-      "kros"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Beh Mikulášov",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/beh-mikulasov/",
-    "datum": "2026-12-13",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Kozárovce okr. Levice",
-    "kraj": "",
-    "dlzka": "8 km beh, 4 km chôdza",
-    "povrch": "asfalt, obecné komunikácie",
-    "start_cas": "13:00 hod",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Mikulášsky beh na Tancovú",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/mikulassky-beh-na-tancovu-3/",
-    "datum": "2026-12-12",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Bytča",
-    "kraj": "",
-    "dlzka": "12 km",
-    "povrch": "asfaltová cesta cez les, lúka",
-    "start_cas": "11:00 hod.",
-    "organizator": "Behači Bytča a okolie",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Krupanský Snow Run",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/krupansky-snow-run-2/",
-    "datum": "2026-12-12",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Dolná Krupá",
-    "kraj": "",
-    "dlzka": "6 km, 3 km NW",
-    "povrch": "asfalt",
-    "start_cas": "11:45 hod. - 3 km NW, 12:00 hod. - 6 km",
-    "organizator": "Bežecký klub Dolná Krupá & Obecný úrad Dolná Krupá",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Vianočný beh mesta Zlaté Moravce",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/vianocny-beh-mesta-zlate-moravce-3/",
-    "datum": "2026-12-12",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Zlaté Moravce",
-    "kraj": "",
-    "dlzka": "8,5 km; 5 km",
-    "povrch": "prevažne nespevnená cesta, trailový povrch",
-    "start_cas": "10:30 hod. - žiaci, 13:00 hod. - 5 km a 8,5 km , NW",
-    "organizator": "Atletický klub Zlaté Moravce, Mesto Zlaté Moravce, Peter Boďo",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Menoriál Cyrila Sekerku – Zimný beh Rendezom",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/rozlucka-so-starym-rokom-v-rendezi-17/",
-    "datum": "2026-12-12",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Bratislava - Rača",
-    "kraj": "",
-    "dlzka": "5,30 km",
-    "povrch": "asfalt + terén",
-    "start_cas": "10:00 hod. dospelí, po kategórii dospelých štartujú  detské kategórie",
-    "organizator": "MČ Bratislava - Rača",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Anjelský beh",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/anjelsky-beh-2/",
-    "datum": "2026-12-12",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Margecany",
-    "kraj": "",
-    "dlzka": "9,6 km; 5 km; 2,6 km; 0,5 km",
-    "povrch": "asfalt",
-    "start_cas": "13:00 hod. 2,6 km, 5 km, 9,6 km hl. kat.,12:40 hod. detské kategórie",
-    "organizator": "Herbee o.z.",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Séria Adventných behov 2. kolo",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/seria-adventnych-behov-2-kolo-3/",
-    "datum": "2026-12-12",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Kechnec",
-    "kraj": "",
-    "dlzka": "12,3 km, 6,7 km, 1 km",
-    "povrch": "asfalt, šotolina, trail",
-    "start_cas": "11:45 hod.",
-    "organizator": "Samosprávy obcí Kechnec a Milhosť, starostovia obcí Ing. Tomáš Konkoly PhD., Mgr. Enikő Makóová, Team Kechnec, Občianske združenie Time4fun, o.z.",
     "tagy": [
       "beh"
     ],
@@ -15669,7 +15561,7 @@
   {
     "nazov": "Kvetoslavovská päťka",
     "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/samorinska-bezecka-liga-4-kolo-2026",
+    "url": "https://vsetkybehy.sk/podujatie/kvetoslavovska-patka-2026",
     "datum": "",
     "datum_do": "",
     "krajina": "Slovensko",
@@ -15866,24 +15758,6 @@
     "tagy": [
       "ultra",
       "teren"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Minimaratón primátora mesta Sobrance",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/minimaraton-primatora-mesta-sobrance-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Sobrance",
-    "kraj": "",
-    "dlzka": "42,2 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "maraton"
     ],
     "popis": ""
   },

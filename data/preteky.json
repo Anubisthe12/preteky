@@ -80,6 +80,20 @@
     }
   },
   {
+    "datum": "2027-09-11",
+    "url": "https://beh.sk/pretek/vysokohorsky-beh-cez-klin-14/",
+    "nazov": "Vysokohorský beh cez Klin",
+    "mesto": "Pribylina",
+    "info": {
+      "Dĺžka trate": "22,5 km; (prevýšenie 1350 m), 43,4 km (prevýšenie 3120 m)",
+      "Povrch": "lesná cesta, lesný chodník, skalnatý a trávnatý hrebeň, miestami exponovaný",
+      "Štart": "8:30 hod. ULTRA, 9:30 hod. Klin",
+      "Miesto": "Pribylina, Horský hotel Akademik Račkova dolina",
+      "Organizátor": "HK JAMES Liptovský Hrádok, Klub pribylinských lyžiarov a turistov",
+      "Informácie": "Milan Lizuch, tel.: 0903 624 449, e-mail: mln.lizuch@gmail.com"
+    }
+  },
+  {
     "datum": "2027-09-05",
     "url": "https://beh.sk/pretek/beh-2-mile-bratislava-9-kolo-17/",
     "nazov": "Beh 2 míle Bratislava – 9. kolo",
@@ -997,6 +1011,20 @@
     }
   },
   {
+    "datum": "2026-12-31",
+    "url": "https://beh.sk/pretek/zoborsky-silvestrovsky-beh-17/",
+    "nazov": "Zoborský silvestrovský beh profesora Ladislava Korčeka",
+    "mesto": "Nitra",
+    "info": {
+      "Dĺžka trate": "6 050 m prev. 288 m",
+      "Povrch": "terén",
+      "Štart": "10:00 hod.",
+      "Miesto": "Nitra, Špecializovaná nemocnica sv. Svorada",
+      "Organizátor": "Čakanka n.o.,, ŠN sv. Svorada Zobor, n. o., Mesto Nitra, CKVB – Městská knihovna Blatná, OZ Stráž prírody Ponitrie, BISKUPSKÉ LESY Nitra",
+      "Informácie": "e-mail: info@cakanka.sk"
+    }
+  },
+  {
     "datum": "2026-12-30",
     "url": "https://beh.sk/pretek/silvestrovsky-beh-na-tartane-17/",
     "nazov": "Silvestrovský beh na tartane – „Memoriál Pavla Rajca“",
@@ -1136,125 +1164,16 @@
     }
   },
   {
-    "datum": "2026-12-13",
-    "url": "https://beh.sk/pretek/vianocny-beh-nova-duchonka/",
-    "nazov": "Vianočný beh – Nová Duchonka",
-    "mesto": "Prašice",
+    "datum": "2026-12-19",
+    "url": "https://beh.sk/pretek/seria-adventnych-behov-3-kolo-4/",
+    "nazov": "Séria Adventných behov 3. kolo",
+    "mesto": "Medzev",
     "info": {
-      "Dĺžka trate": "23, 4, 6, 8 a 13 km",
-      "Štart": "11:00 hod. – 23 km, 12:00 hod. – 4, 6, 8 a 13 km",
-      "Miesto": "Prašice, ATC Nová Duchonka",
-      "Organizátor": "ATC Nová Duchonka"
-    }
-  },
-  {
-    "datum": "2026-12-13",
-    "url": "https://beh.sk/pretek/mikulassky-kros-pezinok-11/",
-    "nazov": "Murat Mikulášsky kros",
-    "mesto": "Pezinok",
-    "info": {
-      "Dĺžka trate": "14 km - prevýšenie: 354 m; 9,4 km, prevýšenie 225 m",
-      "Povrch": "97% lesný povrch",
-      "Štart": "11:00 hod. hlavný beh, 10:50 hod. beh so psom",
-      "Miesto": "Pezinok, Vitamín Pub Gallery",
-      "Organizátor": "LucPromotion, s.r.o.",
-      "Informácie": "Mgr. Lucia Bizoňová, tel.: +421 905 601 749, e-mail: info@behpezinkom.com"
-    }
-  },
-  {
-    "datum": "2026-12-13",
-    "url": "https://beh.sk/pretek/beh-mikulasov/",
-    "nazov": "Beh Mikulášov",
-    "mesto": "Kozárovce okr. Levice",
-    "info": {
-      "Dĺžka trate": "8 km beh, 4 km chôdza",
-      "Povrch": "asfalt, obecné komunikácie",
-      "Štart": "13:00 hod",
-      "Miesto": "Kozárovce okr. Levice, pohostinstvo",
-      "Informácie": "Michal Šusták, tel.: 0948 151 541, e-mail: sustakmichal803@gmail.com"
-    }
-  },
-  {
-    "datum": "2026-12-12",
-    "url": "https://beh.sk/pretek/mikulassky-beh-na-tancovu-3/",
-    "nazov": "Mikulášsky beh na Tancovú",
-    "mesto": "Bytča",
-    "info": {
-      "Dĺžka trate": "12 km",
-      "Povrch": "asfaltová cesta cez les, lúka",
-      "Štart": "11:00 hod.",
-      "Miesto": "Bytča, park pri Kaplnke",
-      "Organizátor": "Behači Bytča a okolie",
-      "Informácie": "Bc. Slavomíra Lokajová, tel.: 0911 138 553  Martin Mahút, tel.: 0911 252 343  e-mail: behacibo@gmail.com"
-    }
-  },
-  {
-    "datum": "2026-12-12",
-    "url": "https://beh.sk/pretek/krupansky-snow-run-2/",
-    "nazov": "Krupanský Snow Run",
-    "mesto": "Dolná Krupá",
-    "info": {
-      "Dĺžka trate": "6 km, 3 km NW",
-      "Povrch": "asfalt",
-      "Štart": "11:45 hod. - 3 km NW, 12:00 hod. - 6 km",
-      "Miesto": "Dolná Krupá, Starý mlyn",
-      "Organizátor": "Bežecký klub Dolná Krupá & Obecný úrad Dolná Krupá",
-      "Informácie": "p. Drahomír Horváth, tel.: +421 944 692 719, e-mail: bezeckyklub.dolnakrupa@gmail.com"
-    }
-  },
-  {
-    "datum": "2026-12-12",
-    "url": "https://beh.sk/pretek/vianocny-beh-mesta-zlate-moravce-3/",
-    "nazov": "Vianočný beh mesta Zlaté Moravce",
-    "mesto": "Zlaté Moravce",
-    "info": {
-      "Dĺžka trate": "8,5 km; 5 km",
-      "Povrch": "prevažne nespevnená cesta, trailový povrch",
-      "Štart": "10:30 hod. - žiaci, 13:00 hod. - 5 km a 8,5 km , NW",
-      "Miesto": "Zlaté Moravce, mestský štadión Calex Zlaté Moravce",
-      "Organizátor": "Atletický klub Zlaté Moravce, Mesto Zlaté Moravce, Peter Boďo",
-      "Informácie": "Martina Pavelková, tel.: 0908 139 370  Peter Boďo, tel.: 0903 949 816"
-    }
-  },
-  {
-    "datum": "2026-12-12",
-    "url": "https://beh.sk/pretek/rozlucka-so-starym-rokom-v-rendezi-17/",
-    "nazov": "Menoriál Cyrila Sekerku – Zimný beh Rendezom",
-    "mesto": "Bratislava - Rača",
-    "info": {
-      "Dĺžka trate": "5 300 m",
-      "Povrch": "asfalt + terén",
-      "Štart": "10:00 hod. dospelí, po kategórii dospelých štartujú  detské kategórie",
-      "Miesto": "Bratislava - Rača, Rendez (Východná stanica)",
-      "Organizátor": "MČ Bratislava - Rača",
-      "Informácie": "Mgr. Marek Porvazník, tel.: 02/491 12 442, e-mail: sport@raca.sk"
-    }
-  },
-  {
-    "datum": "2026-12-12",
-    "url": "https://beh.sk/pretek/anjelsky-beh-2/",
-    "nazov": "Anjelský beh",
-    "mesto": "Margecany",
-    "info": {
-      "Dĺžka trate": "9,6 km; 5 km; 2,6 km; 0,5 km",
-      "Povrch": "asfalt",
-      "Štart": "13:00 hod. 2,6 km, 5 km, 9,6 km hl. kat.,12:40 hod. detské kategórie",
-      "Miesto": "Margecany, Cukráreň - Partizánska ulica",
-      "Organizátor": "Herbee o.z.",
-      "Informácie": "Stanislav Vojtek, tel.: +421 944 265 429, e-mail: anjelskybeh1@gmail.com"
-    }
-  },
-  {
-    "datum": "2026-12-12",
-    "url": "https://beh.sk/pretek/seria-adventnych-behov-2-kolo-3/",
-    "nazov": "Séria Adventných behov 2. kolo",
-    "mesto": "Kechnec",
-    "info": {
-      "Dĺžka trate": "12,3 km, 6,7 km, 1 000 m",
+      "Dĺžka trate": "10,4 km, 4,9 km, 800 m",
       "Povrch": "asfalt, šotolina, trail",
-      "Štart": "11:45 hod.",
-      "Miesto": "Kechnec, tenisové kurty.",
-      "Organizátor": "Samosprávy obcí Kechnec a Milhosť, starostovia obcí Ing. Tomáš Konkoly PhD., Mgr. Enikő Makóová, Team Kechnec, Občianske združenie Time4fun, o.z.",
+      "Štart": "11:45 hod. štart nesúťažnej detskej kategórie a následne štarty súťažných kategórií HERO a ACTIVE",
+      "Miesto": "Medzev, futbalové ihrisko",
+      "Organizátor": "Samospráva mesta Medzev, primátor mesta Mgr. Ing. Radoslav Gedeon, samospráva obce Vyšný Medzev a starosta obce Ing. Róbert Nálepka, Občianske združenie Time4fun, o.z. v spolupráci s partnermi podujatia",
       "Informácie": "Loránt Tóth, tel.: (+421) 910 191 270  Gabriel Demko, tel.: (+421) 905 593 722, e-mail: info@time4fun.sk"
     }
   }
