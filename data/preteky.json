@@ -1,5 +1,18 @@
 [
   {
+    "datum": "2027-12-31",
+    "url": "https://beh.sk/pretek/horovska-desiatka-18/",
+    "nazov": "Horovská desiatka",
+    "mesto": "Horovce (okr. Michalovce)",
+    "info": {
+      "Dĺžka trate": "10 km",
+      "Štart": "11:30 hod. dospelí, 9:30 hod. deti",
+      "Miesto": "Horovce (okr. Michalovce), pri novom amfiteátri",
+      "Organizátor": "Obec Horovce",
+      "Informácie": "OcÚ-Horovce, tel.: 056/649 57 31, e-mail: obec@obechorovce.sk"
+    }
+  },
+  {
     "datum": "2027-12-05",
     "url": "https://beh.sk/pretek/beh-2-mile-bratislava-12-kolo-17/",
     "nazov": "Beh 2 míle Bratislava – 12. kolo",
@@ -23,6 +36,20 @@
       "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
       "Organizátor": "Sri Chinmoy Marathon Team",
       "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    }
+  },
+  {
+    "datum": "2027-11-14",
+    "url": "https://beh.sk/pretek/beh-jastrabskymi-vrskami-memorialujana-dobaka-4/",
+    "nazov": "Beh jastrabskými vŕškami – 4. ročnik memoriálu Jána Dobáka",
+    "mesto": "Šarišské Jastrabie",
+    "info": {
+      "Dĺžka trate": "10 km, 5 km",
+      "Povrch": "asfalt + poľná cesta",
+      "Štart": "12:30 hod. deti, 14:00 hod. dospelí",
+      "Miesto": "Šarišské Jastrabie, Obecný úrad Šarišské Jastrabie",
+      "Organizátor": "Obec Šarišské Jastrabie, ZŠ s MŠ Šarišské Jastrabie",
+      "Informácie": "Mgr. Rastislav Kravec, tel.: +421 908 310 873, e-mail: rkravec@gmail.com  Peter Buc,, tel.: +421 905 299 189, E-mail: peter.buc1959@gmail.com"
     }
   },
   {
@@ -53,6 +80,20 @@
     }
   },
   {
+    "datum": "2027-10-17",
+    "url": "https://beh.sk/pretek/zipovska-desiatka-19/",
+    "nazov": "Žipovská desiatka",
+    "mesto": "Nižný Žipov okr. Trebišov",
+    "info": {
+      "Dĺžka trate": "10 km",
+      "Povrch": "asfalt",
+      "Štart": "11:15 hod. hlavný pretek",
+      "Miesto": "Nižný Žipov okr. Trebišov, hlavná ulica Nižný Žipov",
+      "Organizátor": "Obec - Nižný Žipov",
+      "Informácie": "Obecný úrad - Nižný Žipov 076 17, tel.: 056/668 42 12 e-mail: obecniznyzipov@gmail.com  Pavol Obraz, tel.: 0907 210 910, e-mail: pavolobraz@gmail.com"
+    }
+  },
+  {
     "datum": "2027-10-10",
     "url": "https://beh.sk/pretek/beh-prveho-nadychu-2/",
     "nazov": "Beh prvého nádychu",
@@ -64,6 +105,34 @@
       "Miesto": "Trnava, Tri Šišiky - Trnavský Amfiteáter (Halenárska 20)",
       "Organizátor": "OZ Šišky",
       "Informácie": "e-mail: kontakt@behprvehonadychu.sk"
+    }
+  },
+  {
+    "datum": "2027-10-03",
+    "url": "https://beh.sk/pretek/medzinarodny-maraton-mieru-18/",
+    "nazov": "Medzinárodný maratón mieru",
+    "mesto": "Košice",
+    "info": {
+      "Dĺžka trate": "42,195 km, 21,095 km, Inline a Handbike: 20 km, 4,2 km",
+      "Povrch": "asfalt",
+      "Štart": "9:00 hod. Maratón/Štafeta 4×1/4, 10:30 hod. Polmaratón, 8:45 hod. Inline/Handbike",
+      "Miesto": "Košice, Hlavná ulica",
+      "Organizátor": "Maratónsky klub Košice, Mesto Košice",
+      "Informácie": "Maratónsky klub Košice, Pri jazdiarni 1, 043 04 Košice, tel.: 055/622 00 10, fax.: 055/622 41 58, e-mail: info@kosicemarathon.com"
+    }
+  },
+  {
+    "datum": "2027-10-02",
+    "url": "https://beh.sk/pretek/us-steel-family-run-2/",
+    "nazov": "Nippon Steel Family Run – Minimaratón",
+    "mesto": "Košice",
+    "info": {
+      "Dĺžka trate": "4,2 km",
+      "Povrch": "asfalt",
+      "Štart": "16:00 hod.",
+      "Miesto": "Košice, Hlavná ulica",
+      "Organizátor": "Maratónsky klub Košice, Mesto Košice",
+      "Informácie": "Maratónsky klub Košice, Pri jazdiarni 1, 043 04 Košice, tel.: 055/622 00 10, fax.: 055/622 41 58, e-mail: info@kosicemarathon.com"
     }
   },
   {
@@ -228,6 +297,34 @@
     }
   },
   {
+    "datum": "2027-08-07",
+    "url": "https://beh.sk/pretek/porubska-11-ka-12/",
+    "nazov": "Porubska 11-ka",
+    "mesto": "Porúbka okr. Bardejov",
+    "info": {
+      "Dĺžka trate": "11,4 km (5,7 km)",
+      "Povrch": "asfalt",
+      "Štart": "18:00 hod. hlavný beh; 15:00 hod. detské behy",
+      "Miesto": "Porúbka okr. Bardejov, Porúbka",
+      "Organizátor": "Spider Porúbka, Obecný úrad Porúbka",
+      "Informácie": "Jozef Pavúk, tel.: 0904 461 873, e-mail: pavuk.jozef@centrum.sk  Martina Stašová, tel.: 0902 492 740, e-mail: statina23@gmail.com  Peter Buc, tel.: 0905 299 189, e-mail: peter.buc1959@gmail.com"
+    }
+  },
+  {
+    "datum": "2027-08-07",
+    "url": "https://beh.sk/pretek/maly-kaveciansky-maraton-19/",
+    "nazov": "Malý Kavečianský maratón",
+    "mesto": "Kavečany - Košice",
+    "info": {
+      "Dĺžka trate": "21,1 km, 7 km",
+      "Povrch": "asfalt",
+      "Štart": "9:00 hod. 21 km, 7 km, 9.10 hod. detské behy",
+      "Miesto": "Kavečany - Košice, Futbalový štadión",
+      "Organizátor": "TJ Mladosť Kavečany a MÚ MČ Košice - Kavečany",
+      "Informácie": "Ing. Marianna  Fedičová ,tel.: 0948 144 349, E-mail: semrakova.m@gmail.com;"
+    }
+  },
+  {
     "datum": "2027-07-18",
     "url": "https://beh.sk/pretek/bancanska-desiatka-19/",
     "nazov": "Bančanská desiatka",
@@ -306,6 +403,20 @@
       "Miesto": "Bratislava, Knižková dolina, Bratislava – Rača (nad amfiteátrom)",
       "Organizátor": "PERUN o.z. v spolupráci s MČ Bratislava-Rača",
       "Informácie": "Rasťo Uličný, tel.: 0907 397 379, e-mail: racianskykros@gmail.com"
+    }
+  },
+  {
+    "datum": "2027-06-13",
+    "url": "https://beh.sk/pretek/kechnecka-jedenastka-5/",
+    "nazov": "Kechnecká jedenástka",
+    "mesto": "Kechnec",
+    "info": {
+      "Dĺžka trate": "11 km, 5,5 km",
+      "Povrch": "asfalt",
+      "Štart": "10.00 hod.",
+      "Miesto": "Kechnec, športový areál Kechnec",
+      "Organizátor": "Obec Kechnec",
+      "Informácie": "Tibor Huszár, tel.: 0908 263 730, e-mail: jedenastkakechnec@kechnec.sk  Ing. Ladislav Danko, tel.: +421 905 707 102  Peter Buc, tel.: +421 905 299 189, e-mail: peter.buc59@gmail.com"
     }
   },
   {
@@ -432,6 +543,20 @@
     }
   },
   {
+    "datum": "2027-05-08",
+    "url": "https://beh.sk/pretek/kosice-peace-half-marathon-8/",
+    "nazov": "Košice Peace Half marathon",
+    "mesto": "Košice",
+    "info": {
+      "Dĺžka trate": "21,1 km; 10 km, 4,2 km",
+      "Povrch": "asfalt, dlažba",
+      "Štart": "14:55 hod. – Minimaratón, 15:00 hod. – Polmaratón a Štvrťmaratón",
+      "Miesto": "Košice, Hlavná ulica, Immaculata",
+      "Organizátor": "Maratónsky klub Košice, Progress Promotion Košice, s r.o.",
+      "Informácie": "Maratónsky klub Košice, Pri Jazdiarni 1, P.O.Box F-24, 043 04 Košice; tel: +421 55 6220010, fax: +421 55 6224158, e-mail: info@kosicemarathon.com  Progress Promotion Košice, s r.o., Vrátna 6, 04001 Košice; tel:+421 55 622 82 82  e-mail: progress@progress.sk"
+    }
+  },
+  {
     "datum": "2027-05-01",
     "url": "https://beh.sk/pretek/adrim-nemciansky-beh-14/",
     "nazov": "Mintal Nemčiansky beh",
@@ -543,6 +668,20 @@
     }
   },
   {
+    "datum": "2027-04-04",
+    "url": "https://beh.sk/pretek/sacurovska-patnastka-memorial-heleny-slukovej-12/",
+    "nazov": "Sačurovská pätnástka – 20. Memoriál Heleny Slukovej",
+    "mesto": "Sačurov okr. Vranov n. Topľou",
+    "info": {
+      "Dĺžka trate": "15 000 m, 5 000 m",
+      "Povrch": "asfalt",
+      "Štart": "13:00 hod. hl. kategórie, 12:00 hod. štart detí",
+      "Miesto": "Sačurov okr. Vranov n. Topľou, pred budovou Zákl. školy v Sačurove",
+      "Organizátor": "Obec Sačurov, OZ Sačurov, ZŠ Sačurov, MŠ Sačurov",
+      "Informácie": "Peter Buc, e-mail: peter.buc59@gmail.com"
+    }
+  },
+  {
     "datum": "2027-03-21",
     "url": "https://beh.sk/pretek/run-for-life/",
     "nazov": "Run for life",
@@ -550,6 +689,20 @@
     "info": {
       "Miesto": "Bratislava, Aupark a okolie Sadu Janka Kráľa",
       "Organizátor": "Disponea s.r.o."
+    }
+  },
+  {
+    "datum": "2027-03-21",
+    "url": "https://beh.sk/pretek/cecehovsky-polmaraton-16/",
+    "nazov": "Čečehovský polmaratón",
+    "mesto": "Čečehov okr. Michalovce",
+    "info": {
+      "Dĺžka trate": "21,1 km /nulové prevýšenie/, 5 km",
+      "Povrch": "asfalt",
+      "Štart": "13:00 hod. polmaratón, 13:15 hod. 5 km, 12:00 hod. in-line korčuliari 10 km",
+      "Miesto": "Čečehov okr. Michalovce, pred Kultúrny domom",
+      "Organizátor": "OcÚ Čečehov",
+      "Informácie": "OcÚ Čečehov, 072 11, tel.: 056/649 02 01, , 0917 945 970, e-mail: cecehov@cecehov.sk  Emília Vajdová, tel.: 056/6490201, 0904 928 860"
     }
   },
   {
@@ -619,6 +772,20 @@
       "Miesto": "Bratislava, Areál kúpaliska Kuchajda, Bratislava (prezentácia je pri volejbalovom ihrisku)",
       "Organizátor": "Sri Chinmoy Marathon Team",
       "Informácie": "Sri Chinmoy Marathon Team, tel.: +421 2 444 542 61, +421 905 648 315, e-mail: scmt@scmt.sk"
+    }
+  },
+  {
+    "datum": "2027-03-07",
+    "url": "https://beh.sk/pretek/zimny-beh-olsavskou-dolinou-16/",
+    "nazov": "Beh Oľšavskou dolinou",
+    "mesto": "Blažice, okr. Košice-okolie",
+    "info": {
+      "Dĺžka trate": "16 000 m",
+      "Povrch": "asfalt",
+      "Štart": "13:00 hod.",
+      "Miesto": "Blažice, okr. Košice-okolie, pred kultúrnym domom Blažice",
+      "Organizátor": "OŠK Blažice a Obec Blažice",
+      "Informácie": "OŠK Blažice, Dušan Štefáni, tel.: 0917 953 344 , e-mail:  dusanstefani@centrum.sk  Obec Blažice, tel.: 0910 976 131, 055/694 11 06, e-mail : blazice@azet.sk"
     }
   },
   {
