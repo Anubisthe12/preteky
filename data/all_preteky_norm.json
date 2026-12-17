@@ -2317,13 +2317,13 @@
     "popis": ""
   },
   {
-    "nazov": "Mirovice - Běh do Háje",
+    "nazov": "Gladiator race České Budějovice",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/mirovice-beh-do-2027/",
+    "url": "https://www.bezeckyzavod.cz/gladiator-race-ceske-ceske-budejovice-1-2027/",
     "datum": "2027-09-04",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Mirovice",
+    "mesto": "České Budějovice 1",
     "kraj": "Jihočeský kraj",
     "dlzka": "6 km",
     "povrch": "",
@@ -2335,13 +2335,13 @@
     "popis": ""
   },
   {
-    "nazov": "Gladiator race České Budějovice",
+    "nazov": "Mirovice - Běh do Háje",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/gladiator-race-ceske-ceske-budejovice-1-2027/",
+    "url": "https://www.bezeckyzavod.cz/mirovice-beh-do-2027/",
     "datum": "2027-09-04",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "České Budějovice 1",
+    "mesto": "Mirovice",
     "kraj": "Jihočeský kraj",
     "dlzka": "6 km",
     "povrch": "",
@@ -5247,24 +5247,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Velké Bílovice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-velke-velke-bilovice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Velké Bílovice",
-    "kraj": "Jihomoravský kraj",
-    "dlzka": "6 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Bzenec",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-bzenec-2027/",
@@ -5274,6 +5256,24 @@
     "mesto": "Bzenec",
     "kraj": "Jihomoravský kraj",
     "dlzka": "8 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Velké Bílovice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-velke-velke-bilovice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Velké Bílovice",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "6 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -10232,12 +10232,11 @@
     "krajina": "Slovensko",
     "mesto": "Bratislava",
     "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
+    "dlzka": "5 km",
+    "povrch": "asfalt",
+    "start_cas": "10:00 hod.",
     "organizator": "Disponea s.r.o.",
     "tagy": [
-      "neznama_dlzka",
       "beh"
     ],
     "popis": ""
@@ -11276,6 +11275,24 @@
     "popis": ""
   },
   {
+    "nazov": "Štúrovský zimný beh Vis Vitalis",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/sturovsky-zimny-beh-vis-vitalis-7/",
+    "datum": "2027-02-21",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Štúrovo",
+    "kraj": "",
+    "dlzka": "9 km, 6 km, 3 km",
+    "povrch": "asfalt, dlažba",
+    "start_cas": "11:15 hod. - deti, 12:00 hod. - 9 km,  12:03 hod. - 6 km,  12:06 hod. - 3 km,",
+    "organizator": "Vis Vitalis klub o. z.",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Běžecký dvojboj",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/bezecky-dvojboj-kadan-2027/",
@@ -11507,6 +11524,24 @@
     "povrch": "asfalt, dlažba",
     "start_cas": "09:45 hod. – detské preteky,10:30 hod. – 10 km, 12:00 hod. - 5 km",
     "organizator": "BE COOL, s.r.o.",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Pieniny Winter Run",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/pieniny-winter-run-4/",
+    "datum": "2027-02-13",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Červený Kláštor",
+    "kraj": "",
+    "dlzka": "17 km, 9 km",
+    "povrch": "90% turistické chodníky, 10% spevnené-asfaltové cesty",
+    "start_cas": "10:00 hod., beh,  10.15 hod. Nordic Walking",
+    "organizator": "Horská služba Pieninského národného parku",
     "tagy": [
       "beh"
     ],
@@ -12839,6 +12874,24 @@
     "popis": ""
   },
   {
+    "nazov": "Trojkráľový beh v Levoči",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/trojkralovy-beh-v-levoci/",
+    "datum": "2027-01-06",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Levoča",
+    "kraj": "",
+    "dlzka": "8 km",
+    "povrch": "asfalt, dlažba",
+    "start_cas": "15:30 hod.",
+    "organizator": "Coctail Pace o.z.",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Běžecká série Berounka - Radotín",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/bezecka-serie-berounka-radotin-2027/",
@@ -12851,6 +12904,24 @@
     "povrch": "",
     "start_cas": "",
     "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Silvestrovský Kiripolský beh",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/silvestrovsky-kiripolsky-beh-3/",
+    "datum": "2027-01-03",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kostolište",
+    "kraj": "",
+    "dlzka": "10 km, 5 km, 2 km",
+    "povrch": "asfalt, terén",
+    "start_cas": "10:30 hod. - 10km, 10:35 hod. - 5 km, 10:40 hod. 2 km, 10:45 hod. Canicross",
+    "organizator": "Obec Kostolište",
     "tagy": [
       "beh"
     ],
@@ -13200,6 +13271,43 @@
     "popis": ""
   },
   {
+    "nazov": "Silvestrovský beh Blatné",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/silvestrovsky-beh-blatne-2/",
+    "datum": "2026-12-31",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Blatné",
+    "kraj": "",
+    "dlzka": "10 km",
+    "povrch": "asfalt",
+    "start_cas": "13:00 hod. hl. kategórie, 13:10 hod. Deti a dorat",
+    "organizator": "Obec Blatné",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Silvestrovský beh ulicami Klenovca",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/silvestrovsky-beh-ulicami-klenovca/",
+    "datum": "2026-12-31",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Klenovec",
+    "kraj": "",
+    "dlzka": "5 km",
+    "povrch": "asfalt",
+    "start_cas": "10:00 hod.",
+    "organizator": "TJ Družstevník Klenovec, Obec Klenovec",
+    "tagy": [
+      "beh",
+      "asfalt"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Silvestrovský beh Prešov 2026",
     "zdroj": "pretekaj.sk",
     "url": "https://pretekaj.sk/presovsilvester2026",
@@ -13234,26 +13342,6 @@
       "beh"
     ],
     "popis": "41. ročník silvestrovského behu so štartom pri Kultúrnom dome v Horovciach. Súťaží sa na 10 km trati od obce Horovce do Tušíc a späť."
-  },
-  {
-    "nazov": "Silvestrovsky beh ulicami Klenovca",
-    "zdroj": "hrdosport.sk",
-    "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=12",
-    "datum": "2026-12-31",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Klenovec",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh",
-      "asfalt"
-    ],
-    "popis": ""
   },
   {
     "nazov": "Půlnoční silvestrovsko - novoroční běh metropolí",
@@ -13816,6 +13904,24 @@
     "popis": ""
   },
   {
+    "nazov": "Na Štefana pre Štefana",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/na-stefana-2/",
+    "datum": "2026-12-26",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Námestovo",
+    "kraj": "",
+    "dlzka": "7,2 km",
+    "povrch": "Miesto štartu je na začiatku asfaltovej cesty ku vysielaču na Magurke v Námestove (616 m.n.m). Cieľ pretekov je pri Útulni pod Magurkou (1084 m.n.m.).",
+    "start_cas": "11:00 hod.  štart na začiatku asfaltovej cesty za odbočkou na Magurku",
+    "organizator": "Marek Voška, OZ Útulňa pod Magurkou, v spolupráci s Námestovský Klub slovenských turistov",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Vánoční běh Třtice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/vanocni-beh-trtice-2026/",
@@ -14354,25 +14460,6 @@
     "start_cas": "",
     "organizator": "",
     "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Vianočná žiacka hala 2026",
-    "zdroj": "hrdosport.sk",
-    "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=12",
-    "datum": "2026-12-17",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Banská Bystrica",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
       "beh"
     ],
     "popis": ""
@@ -32113,7 +32200,7 @@
     "datum": "",
     "datum_do": "",
     "krajina": "Slovensko",
-    "mesto": "",
+    "mesto": "Magurka",
     "kraj": "",
     "dlzka": "",
     "povrch": "",

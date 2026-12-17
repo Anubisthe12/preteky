@@ -1587,10 +1587,10 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Mirovice - Běh do Háje",
-    "url": "https://www.bezeckyzavod.cz/mirovice-beh-do-2027/",
+    "nazov": "Gladiator race České Budějovice",
+    "url": "https://www.bezeckyzavod.cz/gladiator-race-ceske-ceske-budejovice-1-2027/",
     "datum": "4.9.2027",
-    "mesto": "Mirovice",
+    "mesto": "České Budějovice 1",
     "popis": "",
     "info": {
       "Dĺžka trate": "6 km",
@@ -1599,10 +1599,10 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Gladiator race České Budějovice",
-    "url": "https://www.bezeckyzavod.cz/gladiator-race-ceske-ceske-budejovice-1-2027/",
+    "nazov": "Mirovice - Běh do Háje",
+    "url": "https://www.bezeckyzavod.cz/mirovice-beh-do-2027/",
     "datum": "4.9.2027",
-    "mesto": "České Budějovice 1",
+    "mesto": "Mirovice",
     "popis": "",
     "info": {
       "Dĺžka trate": "6 km",
@@ -3580,18 +3580,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Olympijský běh – Velké Bílovice",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-velke-velke-bilovice-2027/",
-    "datum": "23.6.2027",
-    "mesto": "Velké Bílovice",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "6 km",
-      "Kraj": "Jihomoravský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Olympijský běh – Bzenec",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-bzenec-2027/",
     "datum": "23.6.2027",
@@ -3599,6 +3587,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "8 km",
+      "Kraj": "Jihomoravský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Velké Bílovice",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-velke-velke-bilovice-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Velké Bílovice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "6 km",
       "Kraj": "Jihomoravský kraj"
     }
   },
@@ -6963,8 +6963,12 @@
     "nazov": "Run for life",
     "mesto": "Bratislava",
     "info": {
+      "Dĺžka trate": "5 km",
+      "Povrch": "asfalt",
+      "Štart": "10:00 hod.",
       "Miesto": "Bratislava, Aupark a okolie Sadu Janka Kráľa",
-      "Organizátor": "Disponea s.r.o."
+      "Organizátor": "Disponea s.r.o.",
+      "Informácie": "Peter Paštinský, tel.: +421 944 477 057, e-mail: info@disponea.sk,"
     },
     "zdroj": "beh.sk",
     "popis": ""
@@ -7684,6 +7688,22 @@
     }
   },
   {
+    "datum": "2027-02-21",
+    "url": "https://beh.sk/pretek/sturovsky-zimny-beh-vis-vitalis-7/",
+    "nazov": "Štúrovský zimný beh Vis Vitalis",
+    "mesto": "Štúrovo",
+    "info": {
+      "Dĺžka trate": "9 km, 6 km, 3 km",
+      "Povrch": "asfalt, dlažba",
+      "Štart": "11:15 hod. - deti, 12:00 hod. - 9 km,  12:03 hod. - 6 km,  12:06 hod. - 3 km,",
+      "Miesto": "Štúrovo, pešia zóna",
+      "Organizátor": "Vis Vitalis klub o. z.",
+      "Informácie": "Vis Vitalis klub o. z. tel.: +421 907 561 488, e-mail: visvitalisklub@gmail.com"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Běžecký dvojboj",
     "url": "https://www.bezeckyzavod.cz/bezecky-dvojboj-kadan-2027/",
@@ -7848,6 +7868,21 @@
       "Miesto": "Bratislava -, ...",
       "Organizátor": "BE COOL, s.r.o.",
       "Informácie": "BE COOL, s.r.o., e-mail: info@becool.sk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
+    "datum": "2027-02-13",
+    "url": "https://beh.sk/pretek/pieniny-winter-run-4/",
+    "nazov": "Pieniny Winter Run",
+    "mesto": "Červený Kláštor",
+    "info": {
+      "Dĺžka trate": "17 km, 9 km",
+      "Povrch": "90% turistické chodníky, 10% spevnené-asfaltové cesty",
+      "Štart": "10:00 hod., beh,  10.15 hod. Nordic Walking",
+      "Miesto": "Červený Kláštor, Kláštor Kartuziánov",
+      "Organizátor": "Horská služba Pieninského národného parku"
     },
     "zdroj": "beh.sk",
     "popis": ""
@@ -8774,6 +8809,22 @@
     "popis": ""
   },
   {
+    "datum": "2027-01-06",
+    "url": "https://beh.sk/pretek/trojkralovy-beh-v-levoci/",
+    "nazov": "Trojkráľový beh v Levoči",
+    "mesto": "Levoča",
+    "info": {
+      "Dĺžka trate": "8 km",
+      "Povrch": "asfalt, dlažba",
+      "Štart": "15:30 hod.",
+      "Miesto": "Levoča, Námestie Majstra Pavla",
+      "Organizátor": "Coctail Pace o.z.",
+      "Informácie": "tel.: + 421 903 677 873, e-mail: cocktailpace@gmail.com"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Běžecká série Berounka - Radotín",
     "url": "https://www.bezeckyzavod.cz/bezecka-serie-berounka-radotin-2027/",
@@ -8784,6 +8835,22 @@
       "Dĺžka trate": "11 km",
       "Kraj": "Praha a okolí"
     }
+  },
+  {
+    "datum": "2027-01-03",
+    "url": "https://beh.sk/pretek/silvestrovsky-kiripolsky-beh-3/",
+    "nazov": "Silvestrovský Kiripolský beh",
+    "mesto": "Kostolište",
+    "info": {
+      "Dĺžka trate": "10 km, 5 km, 2 km",
+      "Povrch": "asfalt, terén",
+      "Štart": "10:30 hod. - 10km, 10:35 hod. - 5 km, 10:40 hod. 2 km, 10:45 hod. Canicross",
+      "Miesto": "Kostolište, pri Spoločenskom dome",
+      "Organizátor": "Obec Kostolište",
+      "Informácie": "Soňa Drgoňová, tel.: 0907 893 341, e-mail: sonka.drgonova@gmail.com"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
   },
   {
     "zdroj": "bezeckyzavod.cz",
@@ -9049,6 +9116,38 @@
     "popis": ""
   },
   {
+    "datum": "2026-12-31",
+    "url": "https://beh.sk/pretek/silvestrovsky-beh-blatne-2/",
+    "nazov": "Silvestrovský beh Blatné",
+    "mesto": "Blatné",
+    "info": {
+      "Dĺžka trate": "10 km",
+      "Povrch": "asfalt",
+      "Štart": "13:00 hod. hl. kategórie, 13:10 hod. Deti a dorat",
+      "Miesto": "Blatné, Obecný úrad Blatné",
+      "Organizátor": "Obec Blatné",
+      "Informácie": "tel.: 0910 487 132, e-mail: barus.kata@gmail.com"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
+    "datum": "2026-12-31",
+    "url": "https://beh.sk/pretek/silvestrovsky-beh-ulicami-klenovca/",
+    "nazov": "Silvestrovský beh ulicami Klenovca",
+    "mesto": "Klenovec",
+    "info": {
+      "Dĺžka trate": "5 km",
+      "Povrch": "asfalt",
+      "Štart": "10:00 hod.",
+      "Miesto": "Klenovec, Námestie Karola Salvu",
+      "Organizátor": "TJ Družstevník Klenovec, Obec Klenovec",
+      "Informácie": "Pavel Dúrik, tel.: 0902 846 676"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
     "zdroj": "pretekaj.sk",
     "nazov": "Silvestrovský beh Prešov 2026",
     "url": "https://pretekaj.sk/presovsilvester2026",
@@ -9063,17 +9162,6 @@
     "datum": "31.12.2026",
     "mesto": "Horovce",
     "popis": "41. ročník silvestrovského behu so štartom pri Kultúrnom dome v Horovciach. Súťaží sa na 10 km trati od obce Horovce do Tušíc a späť."
-  },
-  {
-    "zdroj": "hrdosport.sk",
-    "nazov": "Silvestrovsky beh ulicami Klenovca",
-    "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=12",
-    "datum": "31.12.2026",
-    "mesto": "Klenovec",
-    "info": {
-      "propozicie": "https://www.hrdosport.sk/Content/results/2026/12/PROP1037.pdf",
-      "vysledky": ""
-    }
   },
   {
     "zdroj": "bezeckyzavod.cz",
@@ -9470,6 +9558,22 @@
     "popis": ""
   },
   {
+    "datum": "2026-12-26",
+    "url": "https://beh.sk/pretek/na-stefana-2/",
+    "nazov": "Na Štefana pre Štefana",
+    "mesto": "Námestovo",
+    "info": {
+      "Dĺžka trate": "7,2 km",
+      "Povrch": "Miesto štartu je na začiatku asfaltovej cesty ku vysielaču na Magurke v Námestove (616 m.n.m). Cieľ pretekov je pri Útulni pod Magurkou (1084 m.n.m.).",
+      "Štart": "11:00 hod.  štart na začiatku asfaltovej cesty za odbočkou na Magurku",
+      "Miesto": "Námestovo, Útulňa pod Magurkou",
+      "Organizátor": "Marek Voška, OZ Útulňa pod Magurkou, v spolupráci s Námestovský Klub slovenských turistov",
+      "Informácie": "Marek Voška, tel.: 0944 261 129, e-mail: markucio@gmail.com"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Vánoční běh Třtice",
     "url": "https://www.bezeckyzavod.cz/vanocni-beh-trtice-2026/",
@@ -9842,17 +9946,6 @@
     "info": {
       "Dĺžka trate": "6 km",
       "Kraj": "Moravskoslezský kraj"
-    }
-  },
-  {
-    "zdroj": "hrdosport.sk",
-    "nazov": "Vianočná žiacka hala 2026",
-    "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=12",
-    "datum": "17.12.2026",
-    "mesto": "Banská Bystrica",
-    "info": {
-      "propozicie": "https://www.hrdosport.sk/Content/results/2026/12/PROP1070.pdf",
-      "vysledky": ""
     }
   },
   {
@@ -20238,14 +20331,14 @@
     "nazov": "Na Štefana pre Štefana",
     "url": "https://vsetkybehy.sk/podujatie/na-stefana-pre-stefana-2026",
     "datum": "",
-    "mesto": "",
+    "mesto": "Magurka",
     "popis": "",
     "info": {
-      "Miesto": "",
+      "Miesto": "Magurka – Parkovisko za odbočkou k vysielaču Magurka",
       "Dĺžka trate": "",
       "Štart": "",
       "kraj": "zilinsky",
-      "gps": "",
+      "gps": "49.3683654,19.4910574",
       "seria": "",
       "disciplíny": [],
       "registracia": "",
@@ -20703,11 +20796,11 @@
     "mesto": "Levoča",
     "popis": "",
     "info": {
-      "Miesto": "Levoča – Kino Úsmev",
+      "Miesto": "Levoča – Námestie Majstra Pavla",
       "Dĺžka trate": "",
       "Štart": "",
       "kraj": "presovsky",
-      "gps": "49.0216000,20.5895000",
+      "gps": "49.0258975,20.5895574",
       "seria": "",
       "disciplíny": [],
       "registracia": "https://zasrun.sk/preteky/394/prihlaska",
@@ -21023,7 +21116,7 @@
       "Štart": "",
       "kraj": "bratislavsky",
       "gps": "48.2191970,17.1328120",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "https://www.terminovka.sk/podujatie/raciansky-kros-zima",
       "web": "",
@@ -21989,7 +22082,7 @@
       "Štart": "",
       "kraj": "kosicky",
       "gps": "48.6004520,20.8818770",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "https://www.cassoviatrailrunners.sk/preteky/ultra-kras-55/",
@@ -23543,7 +23636,7 @@
       "Štart": "",
       "kraj": "banskobystricky",
       "gps": "48.7596620,19.0472780",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "https://registrujsa.sk/runica27",
       "web": "",
@@ -23984,10 +24077,10 @@
       "Štart": "",
       "kraj": "zilinsky",
       "gps": "49.2362811,18.7346441",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
-      "registracia": "",
-      "web": "https://www.bigbearsultra.sk/",
+      "registracia": "https://app.racematix.com/events/Big-Bears-Ultra-2027/register",
+      "web": "",
       "propozicie": "",
       "vysledky": ""
     }
@@ -24533,9 +24626,9 @@
       "seria": "",
       "disciplíny": [],
       "registracia": "",
-      "web": "https://www.behpezinkom.com/sk/mikulassky-kros",
+      "web": "",
       "propozicie": "",
-      "vysledky": ""
+      "vysledky": "https://vysledky.sportsoft.cz/race/1124"
     }
   },
   {

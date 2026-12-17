@@ -10184,17 +10184,6 @@
   },
   {
     "zdroj": "hrdosport.sk",
-    "nazov": "Vianočná žiacka hala 2026",
-    "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=12",
-    "datum": "17.12.2026",
-    "mesto": "Banská Bystrica",
-    "info": {
-      "propozicie": "https://www.hrdosport.sk/Content/results/2026/12/PROP1070.pdf",
-      "vysledky": ""
-    }
-  },
-  {
-    "zdroj": "hrdosport.sk",
     "nazov": "1. kolo TIPOS pohár v biatlone 2026/2027",
     "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=12",
     "datum": "29.12.2026 - 30.12.2026",
@@ -10649,14 +10638,14 @@
     "nazov": "Na Štefana pre Štefana",
     "url": "https://vsetkybehy.sk/podujatie/na-stefana-pre-stefana-2026",
     "datum": "",
-    "mesto": "",
+    "mesto": "Magurka",
     "popis": "",
     "info": {
-      "Miesto": "",
+      "Miesto": "Magurka – Parkovisko za odbočkou k vysielaču Magurka",
       "Dĺžka trate": "",
       "Štart": "",
       "kraj": "zilinsky",
-      "gps": "",
+      "gps": "49.3683654,19.4910574",
       "seria": "",
       "disciplíny": [],
       "registracia": "",
@@ -11114,11 +11103,11 @@
     "mesto": "Levoča",
     "popis": "",
     "info": {
-      "Miesto": "Levoča – Kino Úsmev",
+      "Miesto": "Levoča – Námestie Majstra Pavla",
       "Dĺžka trate": "",
       "Štart": "",
       "kraj": "presovsky",
-      "gps": "49.0216000,20.5895000",
+      "gps": "49.0258975,20.5895574",
       "seria": "",
       "disciplíny": [],
       "registracia": "https://zasrun.sk/preteky/394/prihlaska",
@@ -11434,7 +11423,7 @@
       "Štart": "",
       "kraj": "bratislavsky",
       "gps": "48.2191970,17.1328120",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "https://www.terminovka.sk/podujatie/raciansky-kros-zima",
       "web": "",
@@ -12400,7 +12389,7 @@
       "Štart": "",
       "kraj": "kosicky",
       "gps": "48.6004520,20.8818770",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "https://www.cassoviatrailrunners.sk/preteky/ultra-kras-55/",
@@ -13954,7 +13943,7 @@
       "Štart": "",
       "kraj": "banskobystricky",
       "gps": "48.7596620,19.0472780",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "https://registrujsa.sk/runica27",
       "web": "",
@@ -14395,10 +14384,10 @@
       "Štart": "",
       "kraj": "zilinsky",
       "gps": "49.2362811,18.7346441",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
-      "registracia": "",
-      "web": "https://www.bigbearsultra.sk/",
+      "registracia": "https://app.racematix.com/events/Big-Bears-Ultra-2027/register",
+      "web": "",
       "propozicie": "",
       "vysledky": ""
     }
@@ -14944,9 +14933,9 @@
       "seria": "",
       "disciplíny": [],
       "registracia": "",
-      "web": "https://www.behpezinkom.com/sk/mikulassky-kros",
+      "web": "",
       "propozicie": "",
-      "vysledky": ""
+      "vysledky": "https://vysledky.sportsoft.cz/race/1124"
     }
   },
   {
@@ -34112,10 +34101,10 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Mirovice - Běh do Háje",
-    "url": "https://www.bezeckyzavod.cz/mirovice-beh-do-2027/",
+    "nazov": "Gladiator race České Budějovice",
+    "url": "https://www.bezeckyzavod.cz/gladiator-race-ceske-ceske-budejovice-1-2027/",
     "datum": "4.9.2027",
-    "mesto": "Mirovice",
+    "mesto": "České Budějovice 1",
     "popis": "",
     "info": {
       "Dĺžka trate": "6 km",
@@ -34124,10 +34113,10 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Gladiator race České Budějovice",
-    "url": "https://www.bezeckyzavod.cz/gladiator-race-ceske-ceske-budejovice-1-2027/",
+    "nazov": "Mirovice - Běh do Háje",
+    "url": "https://www.bezeckyzavod.cz/mirovice-beh-do-2027/",
     "datum": "4.9.2027",
-    "mesto": "České Budějovice 1",
+    "mesto": "Mirovice",
     "popis": "",
     "info": {
       "Dĺžka trate": "6 km",
@@ -37964,18 +37953,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Olympijský běh – Velké Bílovice",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-velke-velke-bilovice-2027/",
-    "datum": "23.6.2027",
-    "mesto": "Velké Bílovice",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "6 km",
-      "Kraj": "Jihomoravský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Olympijský běh – Bzenec",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-bzenec-2027/",
     "datum": "23.6.2027",
@@ -37983,6 +37960,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "8 km",
+      "Kraj": "Jihomoravský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Velké Bílovice",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-velke-velke-bilovice-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Velké Bílovice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "6 km",
       "Kraj": "Jihomoravský kraj"
     }
   },
