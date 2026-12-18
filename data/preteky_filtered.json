@@ -4128,6 +4128,24 @@
     "popis": ""
   },
   {
+    "nazov": "Cyrilometodský beh Kolonickým vrchom – Memoriál Jozefa Chomaniča",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/cyrilometodsky-beh-kolonickym-vrchom-13/",
+    "datum": "2027-07-04",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kolonica, okr. Snina",
+    "kraj": "",
+    "dlzka": "6,6 km",
+    "povrch": "asfalt",
+    "start_cas": "13:30 hod. deti, 15:00 hod. dospelí",
+    "organizator": "Obec Kolonica",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Hopman triatlon",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/hopman-triatlon-zatec-2027/",
@@ -4543,24 +4561,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Červené Pečky",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-cervene-cervene-pecky-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Červené Pečky",
-    "kraj": "Středočeský kraj",
-    "dlzka": "5 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Kunice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kunice-2027/",
@@ -4570,6 +4570,24 @@
     "mesto": "Kunice",
     "kraj": "Středočeský kraj",
     "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Červené Pečky",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-cervene-cervene-pecky-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Červené Pečky",
+    "kraj": "Středočeský kraj",
+    "dlzka": "5 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",

@@ -4148,6 +4148,24 @@
     "popis": ""
   },
   {
+    "nazov": "Cyrilometodský beh Kolonickým vrchom – Memoriál Jozefa Chomaniča",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/cyrilometodsky-beh-kolonickym-vrchom-13/",
+    "datum": "2027-07-04",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kolonica, okr. Snina",
+    "kraj": "",
+    "dlzka": "6,6 km",
+    "povrch": "asfalt",
+    "start_cas": "13:30 hod. deti, 15:00 hod. dospelí",
+    "organizator": "Obec Kolonica",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Hopman triatlon",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/hopman-triatlon-zatec-2027/",
@@ -4563,24 +4581,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Červené Pečky",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-cervene-cervene-pecky-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Červené Pečky",
-    "kraj": "Středočeský kraj",
-    "dlzka": "5 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Kunice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kunice-2027/",
@@ -4590,6 +4590,24 @@
     "mesto": "Kunice",
     "kraj": "Středočeský kraj",
     "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Červené Pečky",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-cervene-cervene-pecky-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Červené Pečky",
+    "kraj": "Středočeský kraj",
+    "dlzka": "5 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -13722,25 +13740,6 @@
     "popis": ""
   },
   {
-    "nazov": "Silvestrovský beh na tartane - Memoriál Pavla Rajca1",
-    "zdroj": "hrdosport.sk",
-    "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=12",
-    "datum": "2026-12-30",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Dubnica nad Váhom",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Silvestrovský běh ulicemi města Soběslavi",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/silvestrovsky-beh-ulicemi-sobeslav-2026/",
@@ -14460,6 +14459,25 @@
     "start_cas": "",
     "organizator": "",
     "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Vianočná žiacka hala 2026",
+    "zdroj": "hrdosport.sk",
+    "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=12",
+    "datum": "2026-12-17",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Banská Bystrica",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
       "beh"
     ],
     "popis": ""
@@ -33333,6 +33351,25 @@
     "popis": ""
   },
   {
+    "nazov": "Run for life",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/run-for-life-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Bratislava",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Kvakar road race",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/kvakar-road-race-2027",
@@ -33367,25 +33404,6 @@
     "organizator": "",
     "tagy": [
       "maraton"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Run for life",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/run-for-life-2027",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Bratislava",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
     ],
     "popis": ""
   },
@@ -34980,6 +34998,25 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Komárno",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Cyrilometodský beh Kolonickým vrchom - Memoriál Jozefa Chomaniča",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/cyrilometodsky-beh-kolonickym-vrchom-memorial-jozefa-chomanica-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kolonica",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
@@ -44503,25 +44540,6 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Kozárovce",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Cyrilometodský beh Kolonickým vrchom - Memoriál Jozefa Chomaniča",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/cyrilometodsky-beh-kolonickym-vrchom-memorial-jozefa-chomanica-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Kolonica",
     "kraj": "",
     "dlzka": "",
     "povrch": "",

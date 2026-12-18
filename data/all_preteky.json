@@ -2847,6 +2847,22 @@
     "popis": ""
   },
   {
+    "datum": "2027-07-04",
+    "url": "https://beh.sk/pretek/cyrilometodsky-beh-kolonickym-vrchom-13/",
+    "nazov": "Cyrilometodský beh Kolonickým vrchom – Memoriál Jozefa Chomaniča",
+    "mesto": "Kolonica, okr. Snina",
+    "info": {
+      "Dĺžka trate": "6,6 km",
+      "Povrch": "asfalt",
+      "Štart": "13:30 hod. deti, 15:00 hod. dospelí",
+      "Miesto": "Kolonica, okr. Snina, športovo-rekreačný areál Bejvoč",
+      "Organizátor": "Obec Kolonica",
+      "Informácie": "Pavol A. Dubovský, e-mail: var@kozmos.sk  Kamila Chomaničová, tel.: 0902 587 389"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Hopman triatlon",
     "url": "https://www.bezeckyzavod.cz/hopman-triatlon-zatec-2027/",
@@ -3124,18 +3140,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Olympijský běh – Červené Pečky",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-cervene-cervene-pecky-2027/",
-    "datum": "23.6.2027",
-    "mesto": "Červené Pečky",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "5 km",
-      "Kraj": "Středočeský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Olympijský běh – Kunice",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kunice-2027/",
     "datum": "23.6.2027",
@@ -3143,6 +3147,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "10 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Červené Pečky",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-cervene-cervene-pecky-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Červené Pečky",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "5 km",
       "Kraj": "Středočeský kraj"
     }
   },
@@ -9424,17 +9440,6 @@
     "popis": ""
   },
   {
-    "zdroj": "hrdosport.sk",
-    "nazov": "Silvestrovský beh na tartane - Memoriál Pavla Rajca1",
-    "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=12",
-    "datum": "30.12.2026",
-    "mesto": "Dubnica nad Váhom",
-    "info": {
-      "propozicie": "https://www.hrdosport.sk/Content/results/2026/12/PROP1069.pdf",
-      "vysledky": ""
-    }
-  },
-  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Silvestrovský běh ulicemi města Soběslavi",
     "url": "https://www.bezeckyzavod.cz/silvestrovsky-beh-ulicemi-sobeslav-2026/",
@@ -9946,6 +9951,17 @@
     "info": {
       "Dĺžka trate": "6 km",
       "Kraj": "Moravskoslezský kraj"
+    }
+  },
+  {
+    "zdroj": "hrdosport.sk",
+    "nazov": "Vianočná žiacka hala 2026",
+    "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=12",
+    "datum": "17.12.2026",
+    "mesto": "Banská Bystrica",
+    "info": {
+      "propozicie": "https://www.hrdosport.sk/Content/results/2026/12/PROP1070.pdf",
+      "vysledky": "https://www.hrdosport.sk/Content/results/2026/12/VYS1070.pdf"
     }
   },
   {
@@ -20523,7 +20539,7 @@
     "mesto": "Nitra",
     "popis": "",
     "info": {
-      "Miesto": "Nitra – Zoborský kláštor",
+      "Miesto": "Nitra – Pri Špecializovanej nemocnici sv. Svorada Zobor",
       "Dĺžka trate": "",
       "Štart": "",
       "kraj": "nitriansky",
@@ -20887,8 +20903,8 @@
       "gps": "47.9182350,17.9966590",
       "seria": "",
       "disciplíny": [],
-      "registracia": "",
-      "web": "https://kolarovomaraton.wbl.sk/",
+      "registracia": "https://kolarovomaraton.wbl.sk/15Kolarovsky-maraton---propozicia-2027.html",
+      "web": "",
       "propozicie": "",
       "vysledky": ""
     }
@@ -21588,6 +21604,27 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
+    "nazov": "Run for life",
+    "url": "https://vsetkybehy.sk/podujatie/run-for-life-2027",
+    "datum": "",
+    "mesto": "Bratislava",
+    "popis": "",
+    "info": {
+      "Miesto": "Bratislava – Aupark a okolie Sadu Janka Kráľa",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "bratislavsky",
+      "gps": "48.1486000,17.1077000",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "",
+      "web": "",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
     "nazov": "Kvakar road race",
     "url": "https://vsetkybehy.sk/podujatie/kvakar-road-race-2027",
     "datum": "",
@@ -21624,27 +21661,6 @@
       "disciplíny": [],
       "registracia": "",
       "web": "https://cecehov.sk/",
-      "propozicie": "",
-      "vysledky": ""
-    }
-  },
-  {
-    "zdroj": "vsetkybehy.sk",
-    "nazov": "Run for life",
-    "url": "https://vsetkybehy.sk/podujatie/run-for-life-2027",
-    "datum": "",
-    "mesto": "Bratislava",
-    "popis": "",
-    "info": {
-      "Miesto": "Bratislava – Aupark a okolie Sadu Janka Kráľa",
-      "Dĺžka trate": "",
-      "Štart": "",
-      "kraj": "bratislavsky",
-      "gps": "48.1486000,17.1077000",
-      "seria": "",
-      "disciplíny": [],
-      "registracia": "",
-      "web": "",
       "propozicie": "",
       "vysledky": ""
     }
@@ -23415,6 +23431,27 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
+    "nazov": "Cyrilometodský beh Kolonickým vrchom - Memoriál Jozefa Chomaniča",
+    "url": "https://vsetkybehy.sk/podujatie/cyrilometodsky-beh-kolonickym-vrchom-memorial-jozefa-chomanica-2027",
+    "datum": "",
+    "mesto": "Kolonica",
+    "popis": "",
+    "info": {
+      "Miesto": "Kolonica – Bejvoč",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "presovsky",
+      "gps": "48.9448720,22.2610377",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "",
+      "web": "https://www.obeckolonica.sk/",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
     "nazov": "24/12 hodín Okolo 7 Platanov",
     "url": "https://vsetkybehy.sk/podujatie/12-hodin-okolo-7-platanov-2027",
     "datum": "",
@@ -23615,7 +23652,7 @@
       "Štart": "",
       "kraj": "presovsky",
       "gps": "48.9221000,20.9384980",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "https://www.cassoviatrailrunners.sk/prihlasenie/",
       "web": "",
@@ -23636,7 +23673,7 @@
       "Štart": "",
       "kraj": "banskobystricky",
       "gps": "48.7596620,19.0472780",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "https://registrujsa.sk/runica27",
       "web": "",
@@ -33951,27 +33988,6 @@
       "disciplíny": [],
       "registracia": "",
       "web": "https://www.pustahora.sk/kontakt-mapa/",
-      "propozicie": "",
-      "vysledky": ""
-    }
-  },
-  {
-    "zdroj": "vsetkybehy.sk",
-    "nazov": "Cyrilometodský beh Kolonickým vrchom - Memoriál Jozefa Chomaniča",
-    "url": "https://vsetkybehy.sk/podujatie/cyrilometodsky-beh-kolonickym-vrchom-memorial-jozefa-chomanica-2026",
-    "datum": "",
-    "mesto": "Kolonica",
-    "popis": "",
-    "info": {
-      "Miesto": "Kolonica – Športovo-rekreačný areál Bejvoč",
-      "Dĺžka trate": "",
-      "Štart": "",
-      "kraj": "presovsky",
-      "gps": "48.9569950,22.2570220",
-      "seria": "",
-      "disciplíny": [],
-      "registracia": "",
-      "web": "https://www.obeckolonica.sk/",
       "propozicie": "",
       "vysledky": ""
     }
