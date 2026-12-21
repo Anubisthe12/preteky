@@ -144,6 +144,25 @@
     "popis": ""
   },
   {
+    "nazov": "Trail Running Cup - Maraton a 1/2maraton Praha-Dobříš",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/trail-running-cup--branik-praha-2027/",
+    "datum": "2027-12-04",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Braník, Praha",
+    "kraj": "Praha a okolí",
+    "dlzka": "42 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "ultra",
+      "teren"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Adventní běh Žatec",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/adventni-beh-zatec-2027/",
@@ -1575,6 +1594,24 @@
     "popis": ""
   },
   {
+    "nazov": "Dobříšská osmička - Běh města Dobříše",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/dobrisska-osmicka-2027/",
+    "datum": "2027-09-25",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Dobříš",
+    "kraj": "Středočeský kraj",
+    "dlzka": "8 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "2Hrady (Bradlecká Lhota - Kumburk)",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/2hrady-bradlecka-lhota-zeleznice-2027/",
@@ -1838,6 +1875,24 @@
     "mesto": "Havlíčkův Brod",
     "kraj": "Kraj Vysočina",
     "dlzka": "21.1 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Syrovínský běh",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/syrovinsky-beh-2027/",
+    "datum": "2027-09-18",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Syrovín",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "50 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -2583,6 +2638,24 @@
     "povrch": "",
     "start_cas": "",
     "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Z Ľubotína na hrad Plaveč",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/z-lubotina-na-hrad-plavecl-8/",
+    "datum": "2027-09-03",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Ľubotín",
+    "kraj": "",
+    "dlzka": "7 km, 4 km",
+    "povrch": "asfalt + poľná cesta",
+    "start_cas": "16:30 hod. detské kat., 17:30 hod. - hl. kat.,",
+    "organizator": "Obec Ľubotín, Obec Plaveč",
     "tagy": [
       "beh"
     ],
@@ -3948,6 +4021,24 @@
     "popis": ""
   },
   {
+    "nazov": "Kordícky Extrém",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/kordicky-extrem-13/",
+    "datum": "2027-07-17",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kordíky okr. B. Bystrica",
+    "kraj": "",
+    "dlzka": "23,42 km, 11,70 km",
+    "povrch": "poľná cesta, spevnený turistický chodník, lesná cesta, hrebeň Kremnických vrchov",
+    "start_cas": "8:40 hod. (Beh na 23 420 m), 9:40 hod. (Beh na 11 700 m), 10:00 hod. (Beh na 5 300 m), 8:50 hod. (Beh na 800m)",
+    "organizator": "Marathon Banska Bystrica, s.r.o., ON-POINT o.z., Kordícky Extrém OZ",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Moravskosázavska 50K",
     "zdroj": "beh.sk",
     "url": "https://beh.sk/pretek/moravskosazavska-50k/",
@@ -4057,6 +4148,25 @@
     "popis": ""
   },
   {
+    "nazov": "Beh po schodoch do neba 2027",
+    "zdroj": "pretekaj.sk",
+    "url": "https://pretekaj.sk/behposchodoch2027",
+    "datum": "2027-07-14",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Liptovská Teplička",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": "Netradičné bežecké podujatie v šprinte do vrchu v tradičnej obci Liptovská Teplička je súčasťou  bežeckého týždňa v Tatrách. Z dôvodu dlhotrvajúcich dažďov sa podujatie plánované na stredu presúva na štvrtok 16.7.2026 so štartom o 17:00."
+  },
+  {
     "nazov": "Halda",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/halda-tuchlovice-2027/",
@@ -4073,6 +4183,24 @@
       "beh"
     ],
     "popis": ""
+  },
+  {
+    "nazov": "Malý štrbský maratón - 49. ročník",
+    "zdroj": "pretekaj.sk",
+    "url": "https://pretekaj.sk/msm49",
+    "datum": "2027-07-11",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Štrba",
+    "kraj": "",
+    "dlzka": "31 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "maraton"
+    ],
+    "popis": "Organizátori 31 km cestného behu zo Štrby do Liptovskej Tepličky a späť pozývajú všetkých nadšencov vytrvalostných behov. Pre fanúšikov kratších tratí opäť pripravíme 10 km trať cez Štrbu a okolo Šoldova a tí mladší môžu súťažiť v uliciach obce Štrba"
   },
   {
     "nazov": "S-race",
@@ -4232,6 +4360,24 @@
     "povrch": "",
     "start_cas": "10:00 hod.",
     "organizator": "Sri Chinmoy Marathon Team",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Cyrilometodský beh Kolonickým vrchom – Memoriál Jozefa Chomaniča",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/cyrilometodsky-beh-kolonickym-vrchom-13/",
+    "datum": "2027-07-04",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kolonica, okr. Snina",
+    "kraj": "",
+    "dlzka": "6,6 km",
+    "povrch": "asfalt",
+    "start_cas": "13:30 hod. deti, 15:00 hod. dospelí",
+    "organizator": "Obec Kolonica",
     "tagy": [
       "beh"
     ],
@@ -5645,6 +5791,24 @@
     "popis": ""
   },
   {
+    "nazov": "Dobratický běh",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/dobraticky-beh-dobratice-2027/",
+    "datum": "2027-06-20",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Dobratice",
+    "kraj": "Moravskoslezský kraj",
+    "dlzka": "8.8 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Prague Park Race – Divoká Šárka",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/prague-park-race--praha-2027/",
@@ -5986,6 +6150,26 @@
       "teren"
     ],
     "popis": ""
+  },
+  {
+    "nazov": "Beh na Chatu pri Zelenom plese",
+    "zdroj": "pretekaj.sk",
+    "url": "https://pretekaj.sk/zelenepleso",
+    "datum": "2027-06-12",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Kežmarská Biela voda",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh",
+      "teren"
+    ],
+    "popis": "22. ročník atraktívnych pretekov v behu do vrchu, ktorý organizuje Alkan klub Horských športov a Sportrysy Club v spolupráci s Chatou pri Zelenom plese. Memoriál Karla Jakeša I. predsedu Alkan klubu."
   },
   {
     "nazov": "Jinecký kros",
@@ -6340,6 +6524,24 @@
     "mesto": "Praha 7",
     "kraj": "Praha a okolí",
     "dlzka": "21.1 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Barvám Neutečeš Ústí nad Labem",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/barvam-neuteces-usti-usti-nad-labem-2027/",
+    "datum": "2027-06-05",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Ústí nad Labem",
+    "kraj": "Ústecký kraj",
+    "dlzka": "5 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -7418,6 +7620,25 @@
     "organizator": "",
     "tagy": [
       "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "1/2Maraton Bělský les",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/1-2maraton-belsky-les-zabreh-ostrava-2027/",
+    "datum": "2027-05-22",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Zábřeh, Ostrava",
+    "kraj": "Moravskoslezský kraj",
+    "dlzka": "21.1 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh",
+      "teren"
     ],
     "popis": ""
   },
@@ -11878,6 +12099,25 @@
     "popis": ""
   },
   {
+    "nazov": "Pieniny Winter Run 2027",
+    "zdroj": "pretekaj.sk",
+    "url": "https://pretekaj.sk/pieninywinter27",
+    "datum": "2027-02-13",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Červený Kláštor - Kláštor Kartuziánov",
+    "kraj": "",
+    "dlzka": "16 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "ultra",
+      "teren"
+    ],
+    "popis": "PIENINY WINTER RUN 2027 Pozývame vás na 5. ročník trailových bežeckých pretekov Pieniny Winter Run v krásnej scenérii Pieninského národného parku. Trasa č. 1: PRIELOM DUNAJCA – 16-kilometrový trailový beh prielomom rieky Dunajec v Pieninskom národnom"
+  },
+  {
     "nazov": "Valentýnský běh",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/valentynsky-beh-praha-2027/",
@@ -12752,13 +12992,13 @@
     "popis": ""
   },
   {
-    "nazov": "Běh Vlčí jámou",
+    "nazov": "Běh kolem rybníků",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/beh-vlci-jamou-malsovice-hradec-kralove-2027/",
+    "url": "https://www.bezeckyzavod.cz/beh-kolem-rybniku-lesni-hrbitov-malsovice-hradec-kralove-2027/",
     "datum": "2027-01-23",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Malšovice, Hradec Králové",
+    "mesto": "Lesní hřbitov Malšovice Hradec Králové",
     "kraj": "Královéhradecký kraj",
     "dlzka": "6 km",
     "povrch": "",
@@ -12770,13 +13010,13 @@
     "popis": ""
   },
   {
-    "nazov": "Běh kolem rybníků",
+    "nazov": "Běh Vlčí jámou",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/beh-kolem-rybniku-lesni-hrbitov-malsovice-hradec-kralove-2027/",
+    "url": "https://www.bezeckyzavod.cz/beh-vlci-jamou-malsovice-hradec-kralove-2027/",
     "datum": "2027-01-23",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Lesní hřbitov Malšovice Hradec Králové",
+    "mesto": "Malšovice, Hradec Králové",
     "kraj": "Královéhradecký kraj",
     "dlzka": "6 km",
     "povrch": "",
@@ -15099,126 +15339,36 @@
     "popis": ""
   },
   {
-    "nazov": "Adventní běh metropole",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/adventni-beh-metropole-brevnov-2026/",
-    "datum": "2026-12-20",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Břevnov",
-    "kraj": "Praha a okolí",
-    "dlzka": "4 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Českobrodská vánoční desítka",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/ceskobrodska-vanocni-cesky-brod-2026/",
-    "datum": "2026-12-20",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Český Brod",
-    "kraj": "Středočeský kraj",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Vánoční běh Brodcemi",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/vanocni-beh-brodcemi-kadan-2026/",
-    "datum": "2026-12-20",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Kadaň",
-    "kraj": "Ústecký kraj",
-    "dlzka": "11.3 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "406. Malá cena Monaka - Vánoční",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/406-mala-cena-monaka-slatinany-2026/",
-    "datum": "2026-12-20",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Slatiňany",
-    "kraj": "Pardubický kraj",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Vánoční běh Opava",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/vanocni-beh-opava-2026/",
-    "datum": "2026-12-20",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Opava",
-    "kraj": "Moravskoslezský kraj",
-    "dlzka": "3.8 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Vianočný beh a zimné plávanie",
+    "nazov": "Christmas Run Bratislava",
     "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/vianocny-beh-a-zimne-plavanie-4/",
-    "datum": "2026-12-19",
+    "url": "https://beh.sk/pretek/christmas-run-bratislava/",
+    "datum": "2026-12-20",
     "datum_do": "",
     "krajina": "Slovensko",
-    "mesto": "Žilina",
+    "mesto": "Bratislava",
     "kraj": "",
-    "dlzka": "42,195 km; 21,1 km; 8,3 km, 1 km",
+    "dlzka": "5,5 km",
+    "povrch": "čiastočne asfaltový",
+    "start_cas": "9:45 hod. detské behy, 11:00 hod. 5 km",
+    "organizator": "Rozbehaj sa, Big-agency Slovakia s.r.o.,   o.z. Pre detský život",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "K500 – Šarišské Bohdanovce",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/k500-sarisske-bohdanovce/",
+    "datum": "2026-12-20",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Šarišské Bohdanovce",
+    "kraj": "",
+    "dlzka": "8 km, 4 km",
     "povrch": "asfalt",
-    "start_cas": "8:30 hod. maratón, 10:30 hod. ostatné bežecké disciplíny",
-    "organizator": "Žilinská komunitná nadácia, Mesto Žilina, Cyklistická Detská Tour",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Séria Adventných behov 3. kolo",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/seria-adventnych-behov-3-kolo-4/",
-    "datum": "2026-12-19",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Medzev",
-    "kraj": "",
-    "dlzka": "10,4 km, 4,9 km, 0,80 km",
-    "povrch": "asfalt, šotolina, trail",
-    "start_cas": "11:45 hod. štart nesúťažnej detskej kategórie a následne štarty súťažných kategórií HERO a ACTIVE",
-    "organizator": "Samospráva mesta Medzev, primátor mesta Mgr. Ing. Radoslav Gedeon, samospráva obce Vyšný Medzev a starosta obce Ing. Róbert Nálepka, Občianske združenie Time4fun, o.z. v spolupráci s partnermi podujatia",
+    "start_cas": "12:00 hod.",
+    "organizator": "",
     "tagy": [
       "beh"
     ],
@@ -32764,63 +32914,6 @@
     "popis": ""
   },
   {
-    "nazov": "Christmas Run Bratislava",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/behcard-christmasrun-gradientpadding-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Bratislava",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Zimný beh v Púchove",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/zimny-beh-v-puchove-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Púchov",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "K500",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/k500-december-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Šarišské Bohdanovce",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Vianočný charitatívny beh",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/vianocny-charitativny-beh-4-rocnik-2026",
@@ -32840,32 +32933,13 @@
     "popis": ""
   },
   {
-    "nazov": "viaNOCný beh Krásno nad Kysucou",
+    "nazov": "viaNOCný BEH",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/vianocny-beh-krasno-nad-kysucou-2026",
     "datum": "",
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Krásno nad Kysucou",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Vianočný beh",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/vianocny-beh-spoznaj-trebicov-behom-seria-5-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Trebišov",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
@@ -35637,6 +35711,26 @@
     "popis": ""
   },
   {
+    "nazov": "Beh na Chatu pri Zelenom plese – Memoriál Karla Jakeša",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/beh-na-chatu-pri-zelenom-plese-memorial-k-jakesa-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Tatranské Matliare",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh",
+      "teren"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Krosák pod hradom",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/krosak-pod-hradom-2027",
@@ -37122,6 +37216,63 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Bytča",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Christmas Run Bratislava",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/behcard-christmasrun-gradientpadding-2026",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Bratislava",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Zimný beh v Púchove",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/zimny-beh-v-puchove-2026",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Púchov",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "K500",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/k500-december-2026",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Šarišské Bohdanovce",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
