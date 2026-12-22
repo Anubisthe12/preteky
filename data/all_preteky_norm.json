@@ -108,6 +108,25 @@
     "popis": ""
   },
   {
+    "nazov": "Trailová Závist",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/trailova-zavist-zvole-2027/",
+    "datum": "2027-12-12",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Zvole",
+    "kraj": "Středočeský kraj",
+    "dlzka": "16.9 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "ultra",
+      "teren"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Běžecká série Berounka - Nižbor",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/bezecka-serie-berounka-nizbor-2027/",
@@ -159,6 +178,24 @@
     "tagy": [
       "ultra",
       "teren"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Maraton Praha - Dobříš (10 km)",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/maraton-praha-dobris-2027/",
+    "datum": "2027-12-04",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Dobříš",
+    "kraj": "Středočeský kraj",
+    "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
     ],
     "popis": ""
   },
@@ -407,6 +444,43 @@
     "mesto": "Plzeň",
     "kraj": "Plzeňský kraj",
     "dlzka": "42.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "ultra",
+      "teren"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Podzimní Řakom",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/podzimni-rakom-dolany-2027/",
+    "datum": "2027-11-13",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Dolany",
+    "kraj": "Plzeňský kraj",
+    "dlzka": "5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Trail Running Cup - Motolské jamky",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/trail-running-cup--motol-praha-2027/",
+    "datum": "2027-11-07",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Motol, Praha",
+    "kraj": "Praha a okolí",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -1522,6 +1596,24 @@
     "popis": ""
   },
   {
+    "nazov": "Běh tří řek",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/beh-tri-rek-chomutice-2027/",
+    "datum": "2027-09-28",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Chomutice",
+    "kraj": "Královéhradecký kraj",
+    "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Česká spořitelna Běchovice-Praha, MČR",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/ceska-sporitelna-bechovice-praha--praha-bechovice-2027/",
@@ -2498,24 +2590,6 @@
     "popis": ""
   },
   {
-    "nazov": "Mirovice - Běh do Háje",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/mirovice-beh-do-2027/",
-    "datum": "2027-09-04",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Mirovice",
-    "kraj": "Jihočeský kraj",
-    "dlzka": "6 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Běh kolem Světa",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/beh-kolem-sveta-trebon-2027/",
@@ -2525,6 +2599,24 @@
     "mesto": "Třeboň",
     "kraj": "Jihočeský kraj",
     "dlzka": "11.7 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Mirovice - Běh do Háje",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/mirovice-beh-do-2027/",
+    "datum": "2027-09-04",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Mirovice",
+    "kraj": "Jihočeský kraj",
+    "dlzka": "6 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -2716,24 +2808,6 @@
     "popis": ""
   },
   {
-    "nazov": "Sázava - Lázek",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/sazava-lazek-2027/",
-    "datum": "2027-08-29",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Sázava",
-    "kraj": "Středočeský kraj",
-    "dlzka": "7.3 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Běh Bezděkovem",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/beh-bezdekovem-bezdekov-pod-tremsinem-2027/",
@@ -2743,6 +2817,24 @@
     "mesto": "Bezděkov pod Třemšínem",
     "kraj": "Středočeský kraj",
     "dlzka": "9 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Sázava - Lázek",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/sazava-lazek-2027/",
+    "datum": "2027-08-29",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Sázava",
+    "kraj": "Středočeský kraj",
+    "dlzka": "7.3 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -3713,6 +3805,24 @@
     "popis": ""
   },
   {
+    "nazov": "2 míle s úsměvem Olomouc - srpen",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-olomouc-2027-8/",
+    "datum": "2027-08-01",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Olomouc",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "3.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Běh na Kozubovou",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/beh-na-kozubovou-dolni-lomna-2027/",
@@ -4312,6 +4422,24 @@
     "popis": ""
   },
   {
+    "nazov": "MUM - Moravský Ultramaraton / Bystřická etapa",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/mum-moravsky-ultramaraton-bystrice-nad-pernstejnem-2027/",
+    "datum": "2027-07-09",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Bystřice nad Pernštejnem",
+    "kraj": "Kraj Vysočina",
+    "dlzka": "42.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "ultra"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "VUM – Valašský Ultra Maraton",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/vum-valassky-ultra-krhova-2027/",
@@ -4321,6 +4449,60 @@
     "mesto": "Krhová",
     "kraj": "Zlínský kraj",
     "dlzka": "131.5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "ultra"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "MUM - Moravský Ultramaraton / Olešnická etapa",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/mum-moravsky-ultramaraton-olesnice-2027/",
+    "datum": "2027-07-08",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Olešnice",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "42.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "ultra"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "MUM - Moravský Ultramaraton / Tišnovská etapa",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/mum-moravsky-ultramaraton-tisnov-2027/",
+    "datum": "2027-07-07",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Tišnov",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "42.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "ultra"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "MUM - Moravský Ultramaraton / Blanenská etapa",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/mum-moravsky-ultramaraton-blansko-2027/",
+    "datum": "2027-07-06",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Blansko",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "42.2 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4344,6 +4526,24 @@
     "organizator": "",
     "tagy": [
       "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "MUM - Moravský Ultramaraton / Boskovická etapa",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/mum-moravsky-ultramaraton-boskovice-2027/",
+    "datum": "2027-07-05",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Boskovice",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "42.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "ultra"
     ],
     "popis": ""
   },
@@ -4384,6 +4584,60 @@
     "popis": ""
   },
   {
+    "nazov": "MUM - Moravský Ultramaraton / Lomnická etapa",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/mum-moravsky-ultramaraton-lomnice-2027/",
+    "datum": "2027-07-04",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Lomnice",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "43 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "ultra"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "2 míle s úsměvem Olomouc - červenec",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-olomouc-2027-7/",
+    "datum": "2027-07-04",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Olomouc",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "3.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "2 míle s úsměvem Praha - červenec",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-praha-7-2027-7/",
+    "datum": "2027-07-03",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Praha 7",
+    "kraj": "Praha a okolí",
+    "dlzka": "3.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Hopman triatlon",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/hopman-triatlon-zatec-2027/",
@@ -4411,6 +4665,24 @@
     "mesto": "Jablonné nad Orlicí",
     "kraj": "Pardubický kraj",
     "dlzka": "5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "2 míle s úsměvem Zlín - červenec",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-zlin-2027-7/",
+    "datum": "2027-07-03",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Zlín",
+    "kraj": "Zlínský kraj",
+    "dlzka": "3.2 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4556,6 +4828,24 @@
     "mesto": "Plzeň",
     "kraj": "Plzeňský kraj",
     "dlzka": "0.81 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Běh lužanskými hvozdy",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/beh-luzanskymi-hvozdy-luzany-2027/",
+    "datum": "2027-06-26",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Lužany",
+    "kraj": "Královéhradecký kraj",
+    "dlzka": "8 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4819,24 +5109,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Kolín",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kolin-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Kolín",
-    "kraj": "Středočeský kraj",
-    "dlzka": "3 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Kunice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kunice-2027/",
@@ -4855,15 +5127,15 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Červené Pečky",
+    "nazov": "Olympijský běh – Kolín",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-cervene-cervene-pecky-2027/",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kolin-2027/",
     "datum": "2027-06-23",
     "datum_do": "",
     "krajina": "Česká republika",
-    "mesto": "Červené Pečky",
+    "mesto": "Kolín",
     "kraj": "Středočeský kraj",
-    "dlzka": "5 km",
+    "dlzka": "3 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -4882,6 +5154,24 @@
     "mesto": "Neratovice",
     "kraj": "Středočeský kraj",
     "dlzka": "6 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Červené Pečky",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-cervene-cervene-pecky-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Červené Pečky",
+    "kraj": "Středočeský kraj",
+    "dlzka": "5 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -5179,24 +5469,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Lovosice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-lovosice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Lovosice",
-    "kraj": "Ústecký kraj",
-    "dlzka": "8 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Louny",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-louny-dobromerice-2027/",
@@ -5206,6 +5478,24 @@
     "mesto": "Dobroměřice",
     "kraj": "Ústecký kraj",
     "dlzka": "4 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Lovosice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-lovosice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Lovosice",
+    "kraj": "Ústecký kraj",
+    "dlzka": "8 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -5683,6 +5973,24 @@
     "popis": ""
   },
   {
+    "nazov": "Olympijský běh - Havířov",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-havirov-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Havířov",
+    "kraj": "Moravskoslezský kraj",
+    "dlzka": "5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "UniCredit Pražská štafeta (22. června 2027)",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/unicredit-prazska-stafeta-praha-2027/",
@@ -5782,6 +6090,24 @@
     "mesto": "Brno",
     "kraj": "Jihomoravský kraj",
     "dlzka": "42.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "maraton"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Sunrise Marathon / Halfmaraton",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/sunrise-marathon-halfmaraton-modrice-2027/",
+    "datum": "2027-06-20",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Modřice",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "42.195 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -6406,6 +6732,24 @@
     "popis": ""
   },
   {
+    "nazov": "Červnová Krásná Morava",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/cervnova-krasna-morava-hejcin-olomouc-2027/",
+    "datum": "2027-06-10",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Hejčín, Olomouc",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "6.86 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Trail Zlíchovskými vyhlídkami VAŠÍ LIGY",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/trail-zlichovskymi-vyhlidkami-praha-zlichov-2027/",
@@ -6488,6 +6832,24 @@
     "mesto": "Mnichovo Hradiště",
     "kraj": "Středočeský kraj",
     "dlzka": "15 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "2 míle s úsměvem Olomouc - červen",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-olomouc-2027-6/",
+    "datum": "2027-06-06",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Olomouc",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "3.2 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -6624,6 +6986,24 @@
     "popis": ""
   },
   {
+    "nazov": "Červenkovská desítka",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/cervenkovska-desitka-cervenka-2027/",
+    "datum": "2027-06-05",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Červenka",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Vybarvený běh Kroměříž",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/vybarveny-beh-kromeriz-hulin-2027/",
@@ -6633,6 +7013,24 @@
     "mesto": "Hulín",
     "kraj": "Zlínský kraj",
     "dlzka": "5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "2 míle s úsměvem Zlín - červen",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-zlin-2027-6/",
+    "datum": "2027-06-05",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Zlín",
+    "kraj": "Zlínský kraj",
+    "dlzka": "3.2 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -7789,6 +8187,24 @@
     "popis": ""
   },
   {
+    "nazov": "Praha - Prčice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/praha-prcice-2027/",
+    "datum": "2027-05-15",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Praha",
+    "kraj": "Praha a okolí",
+    "dlzka": "30 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Hostivice RUN",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/hostivice-run-2027/",
@@ -7798,6 +8214,24 @@
     "mesto": "Hostivice",
     "kraj": "Středočeský kraj",
     "dlzka": "21.1 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Příbramský půlmaraton",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/pribramsky-pulmaraton-2027/",
+    "datum": "2027-05-15",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Příbram",
+    "kraj": "Středočeský kraj",
+    "dlzka": "21.097 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -8051,6 +8485,24 @@
     "mesto": "Jihlava",
     "kraj": "Kraj Vysočina",
     "dlzka": "4.8 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Květnová Krásná Morava",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/kvetnova-krasna-morava-hejcin-olomouc-2027/",
+    "datum": "2027-05-13",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Hejčín, Olomouc",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "6.86 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -8459,6 +8911,24 @@
     "popis": ""
   },
   {
+    "nazov": "Čavisovská stovka",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/cavisovska-stovka-2027/",
+    "datum": "2027-05-07",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Čavisov",
+    "kraj": "Moravskoslezský kraj",
+    "dlzka": "100 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Noční běh pro světlušku České Budějovice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/nocni-beh-pro-svetlusku-ceske-budejovice-2027/",
@@ -8531,6 +9001,24 @@
     "popis": ""
   },
   {
+    "nazov": "2 míle s úsměvem Olomouc - květen",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-olomouc-2027/",
+    "datum": "2027-05-02",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Olomouc",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "3.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Běh na Velký Javorník",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/beh-na-velky-javornik-frenstat-pod-radhostem-2027/",
@@ -8579,6 +9067,24 @@
     "povrch": "asfalt a terénne cesty",
     "start_cas": "9:00 hod. žiaci, 10:45 hod. hlavný a hobby beh",
     "organizator": "KST Lisková",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "2 míle s úsměvem Praha - květen",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-praha-7-2027/",
+    "datum": "2027-05-01",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Praha 7",
+    "kraj": "Praha a okolí",
+    "dlzka": "3.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
     "tagy": [
       "beh"
     ],
@@ -8766,6 +9272,24 @@
     "popis": ""
   },
   {
+    "nazov": "Běh 2 míle",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/beh-2-mile-zlin-2027/",
+    "datum": "2027-05-01",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Zlín",
+    "kraj": "Zlínský kraj",
+    "dlzka": "2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Hornobludovická sedmička",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/hornobludovicka-sedmicka-horni-bludovice-2027/",
@@ -8775,6 +9299,24 @@
     "mesto": "Horní Bludovice",
     "kraj": "Moravskoslezský kraj",
     "dlzka": "7 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Májový běh okolo rybníka Nezmaru",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/majovy-beh-okolo-rybnika-jilesovice-haj-ve-slezsku-2027/",
+    "datum": "2027-05-01",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Jilešovice, Háj ve Slezsku",
+    "kraj": "Moravskoslezský kraj",
+    "dlzka": "11 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -8920,6 +9462,24 @@
     "mesto": "Štěpánkovice",
     "kraj": "Moravskoslezský kraj",
     "dlzka": "12.1 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "kros"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Sherwood kros",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/sherwood-kros-poruba-ostrava-2027/",
+    "datum": "2027-04-25",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Poruba, Ostrava",
+    "kraj": "Moravskoslezský kraj",
+    "dlzka": "6 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -9182,6 +9742,24 @@
     "popis": ""
   },
   {
+    "nazov": "Pohoda Run",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/pohoda-run-unanov-2027/",
+    "datum": "2027-04-24",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Únanov",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "10.1 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Pasekačka.run",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/pasekacka-run-2027/",
@@ -9244,6 +9822,24 @@
     "krajina": "Česká republika",
     "mesto": "Ostrava 25",
     "kraj": "Moravskoslezský kraj",
+    "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olomoucká desítka",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olomoucka-desitka-2027/",
+    "datum": "2027-04-22",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Olomouc",
+    "kraj": "Olomoucký kraj",
     "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
@@ -10180,6 +10776,24 @@
     "popis": ""
   },
   {
+    "nazov": "Dubnová Krásná Morava",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/dubnova-krasna-morava-hejcin-olomouc-2027/",
+    "datum": "2027-04-08",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Hejčín, Olomouc",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "6.86 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Běžecká série Berounka - Dobřichovice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/bezecka-serie-berounka-dobrichovice-2027/",
@@ -10306,6 +10920,24 @@
     "popis": ""
   },
   {
+    "nazov": "2 míle s úsměvem Olomouc - duben",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-olomouc-2027-4/",
+    "datum": "2027-04-04",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Olomouc",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "3.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Generali 1/2Maraton Praha",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/generali-1-2maraton-praha-2027/",
@@ -10378,6 +11010,24 @@
     "popis": ""
   },
   {
+    "nazov": "Orlice Cup",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/orlice-cup-chocen-2027/",
+    "datum": "2027-04-03",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Choceň",
+    "kraj": "Pardubický kraj",
+    "dlzka": "13 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Běh kolem Holého vrchu",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/beh-kolem-holeho-vrchu-jivovi-2027/",
@@ -10410,6 +11060,24 @@
     "organizator": "",
     "tagy": [
       "kros"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "2 míle s úsměvem Zlín - duben",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-zlin-2027-4/",
+    "datum": "2027-04-03",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Zlín",
+    "kraj": "Zlínský kraj",
+    "dlzka": "3.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
     ],
     "popis": ""
   },
@@ -10649,6 +11317,24 @@
     "popis": ""
   },
   {
+    "nazov": "Běh Terezským údolím",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/beh-terezskym-udolim-namest-na-hane-2027/",
+    "datum": "2027-03-26",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Náměšť na Hané",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "7.1 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Noční běh pro světlušku Brno",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/nocni-beh-pro-svetlusku-brno-2027/",
@@ -10802,6 +11488,42 @@
     "mesto": "Adamov",
     "kraj": "Jihomoravský kraj",
     "dlzka": "8.5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "North Cross",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/north-cross-cervenohorske-sedlo-2027/",
+    "datum": "2027-03-21",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Červenohorské sedlo",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "9.1 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Jarní desítka",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/jarni-desitka-kouty-kravare-2027/",
+    "datum": "2027-03-21",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Kouty, Kravaře",
+    "kraj": "Moravskoslezský kraj",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -11057,6 +11779,24 @@
     "mesto": "Vejvanovice",
     "kraj": "Pardubický kraj",
     "dlzka": "106 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Okruh Maxičkami",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/okruh-maxickami-decin-2027/",
+    "datum": "2027-03-18",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Děčín",
+    "kraj": "Ústecký kraj",
+    "dlzka": "6 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -11445,6 +12185,24 @@
     "popis": ""
   },
   {
+    "nazov": "2 míle s úsměvem Olomouc - březen",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-olomouc-2027-3/",
+    "datum": "2027-03-07",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Olomouc",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "3.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "ČSOB zimná séria 2026/2027 – 4. kolo  – MDŽ edícia",
     "zdroj": "beh.sk",
     "url": "https://beh.sk/pretek/csob-zimna-seria-2026-2027-4-kolo/",
@@ -11563,6 +12321,24 @@
     "mesto": "Olomouc",
     "kraj": "Olomoucký kraj",
     "dlzka": "4 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "2 míle s úsměvem Zlín - březen",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-zlin-2027-3/",
+    "datum": "2027-03-06",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Zlín",
+    "kraj": "Zlínský kraj",
+    "dlzka": "3.2 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -11753,6 +12529,24 @@
     "popis": ""
   },
   {
+    "nazov": "Železnohorák",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/zeleznohorak-bezdekov-2027/",
+    "datum": "2027-02-27",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Bezděkov",
+    "kraj": "Kraj Vysočina",
+    "dlzka": "5.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Winter TRAIL",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/winter-trail-2026-halenkovice-2027/",
@@ -11808,6 +12602,24 @@
     "popis": ""
   },
   {
+    "nazov": "Memoriál Františka Ohery",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/memorial-frantiska-ohery-trebovice-ostrava-2027/",
+    "datum": "2027-02-27",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Třebovice, Ostrava",
+    "kraj": "Moravskoslezský kraj",
+    "dlzka": "42.195 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Štúrovský zimný beh Vis Vitalis",
     "zdroj": "beh.sk",
     "url": "https://beh.sk/pretek/sturovsky-zimny-beh-vis-vitalis-7/",
@@ -11835,6 +12647,24 @@
     "mesto": "Kadaň",
     "kraj": "Ústecký kraj",
     "dlzka": "3 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "North Cross",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/north-cross-pohorelec-2027/",
+    "datum": "2027-02-21",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Pohořelec",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "7.8 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -11963,6 +12793,24 @@
     "mesto": "Frenštát pod Radhoštěm",
     "kraj": "Moravskoslezský kraj",
     "dlzka": "6 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Bludičkový běh na cyklostezce",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/bludickovy-beh-na-cyklostezce-decin-2027/",
+    "datum": "2027-02-17",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Děčín",
+    "kraj": "Ústecký kraj",
+    "dlzka": "4.6 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -12353,6 +13201,24 @@
     "popis": ""
   },
   {
+    "nazov": "2 míle s úsměvem Olomouc - únor",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-olomouc-2027-2/",
+    "datum": "2027-02-07",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Olomouc",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "3.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Zimná bežecká séria 4. kolo",
     "zdroj": "beh.sk",
     "url": "https://beh.sk/pretek/zimna-bezecka-seria-4-kolo-3/",
@@ -12481,6 +13347,24 @@
     "popis": ""
   },
   {
+    "nazov": "Kubátecký běh",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/kubatecky-beh-malec-2027/",
+    "datum": "2027-02-06",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Maleč",
+    "kraj": "Kraj Vysočina",
+    "dlzka": "4.7 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Gladiator Race Zoo Brno",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/gladiator-race-zoo-brno-2027/",
@@ -12508,6 +13392,24 @@
     "mesto": "Rájec-Jestřebí",
     "kraj": "Jihomoravský kraj",
     "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "2 míle s úsměvem Zlín - únor",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-zlin-2027-2/",
+    "datum": "2027-02-06",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Zlín",
+    "kraj": "Zlínský kraj",
+    "dlzka": "3.2 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -12800,6 +13702,24 @@
     "mesto": "Hrabenov",
     "kraj": "Olomoucký kraj",
     "dlzka": "9 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Slavonínská desítka",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/slavoninska-desitka-slavonin-olomouc-2027/",
+    "datum": "2027-01-24",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Slavonín, Olomouc",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -13111,6 +14031,24 @@
     "mesto": "Králec",
     "kraj": "Olomoucký kraj",
     "dlzka": "6.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "North Cross",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/north-cross-nova-ves-2027/",
+    "datum": "2027-01-17",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Nová Ves",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "9.9 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -13751,6 +14689,25 @@
     "popis": ""
   },
   {
+    "nazov": "Trailový běh tří králů",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/trailovy-beh-tri-kralu-otrokovice-2027/",
+    "datum": "2027-01-09",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Otrokovice",
+    "kraj": "Zlínský kraj",
+    "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "ultra",
+      "teren"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Lysacup – Ostravice, hřiště",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/lysacup-ostravice--2027/",
@@ -13889,6 +14846,24 @@
     "povrch": "asfalt, terén",
     "start_cas": "10:30 hod. - 10km, 10:35 hod. - 5 km, 10:40 hod. 2 km, 10:45 hod. Canicross",
     "organizator": "Obec Kostolište",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Maraton Zátopkovy běžecké stezky",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/maraton-zatopkovy-bezecke-stara-boleslav-2027/",
+    "datum": "2027-01-03",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Stará Boleslav",
+    "kraj": "Středočeský kraj",
+    "dlzka": "42.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
     "tagy": [
       "beh"
     ],
@@ -14058,6 +15033,24 @@
     "popis": ""
   },
   {
+    "nazov": "Novoroční běh Horními Počernicemi",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/novorocni-beh-hornimi-horni-pocernice-praha-2027/",
+    "datum": "2027-01-01",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Horní Počernice, Praha",
+    "kraj": "Praha a okolí",
+    "dlzka": "6.5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Křinecký novoroční běh",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/krinecky-novorocni-2027/",
@@ -14085,6 +15078,24 @@
     "mesto": "Konopiště",
     "kraj": "Středočeský kraj",
     "dlzka": "5.4 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "NOVOROČNÍ BĚH",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/novorocni-beh-tabor-2027/",
+    "datum": "2027-01-01",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Tábor",
+    "kraj": "Jihočeský kraj",
+    "dlzka": "5 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -14527,6 +15538,42 @@
     "popis": ""
   },
   {
+    "nazov": "Silvestrovský běh na Kluka",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/silvestrovsky-beh-na-slavce-2026/",
+    "datum": "2026-12-31",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Slavče",
+    "kraj": "Jihočeský kraj",
+    "dlzka": "3.6 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Silvestrovský běh Trhové Sviny",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/silvestrovsky-beh-trhove-trhove-sviny-2026/",
+    "datum": "2026-12-31",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Trhové Sviny",
+    "kraj": "Jihočeský kraj",
+    "dlzka": "6 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Silvestrovský běh Stříbro",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/silvestrovsky-beh-stribro-2026/",
@@ -14915,6 +15962,24 @@
     "mesto": "Kly",
     "kraj": "Středočeský kraj",
     "dlzka": "7.7 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Krčský kolečkový maratoneček 108/9",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/krcsky-koleckovy-maratonecek-praha-2026-12/",
+    "datum": "2026-12-27",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Praha",
+    "kraj": "Praha a okolí",
+    "dlzka": "42.2 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
