@@ -600,6 +600,20 @@
     }
   },
   {
+    "datum": "2027-05-15",
+    "url": "https://beh.sk/pretek/beh-ganom-12/",
+    "nazov": "Beh Gáňom",
+    "mesto": "Gáň, okr. Galanta",
+    "info": {
+      "Dĺžka trate": "8 880 m",
+      "Povrch": "asfalt",
+      "Štart": "9:00 hod. detské kat., 9:45 hod. beh zdravia, 10:45 hod. hlavný beh",
+      "Miesto": "Gáň, okr. Galanta, pred Kultúrnym domom",
+      "Organizátor": "obec Gáň",
+      "Informácie": "Tomáš Mrva, tel.: 0903 930 545, e-mail: tomas_mrva@yahoo.co.uk"
+    }
+  },
+  {
     "datum": "2027-05-09",
     "url": "https://beh.sk/pretek/beh-2-mile-bratislava-5-kolo-17/",
     "nazov": "Beh 2 míle Bratislava – 5. kolo",
@@ -1471,46 +1485,6 @@
       "Miesto": "Trebišov, pri Mestskom kultúrnom stredisku",
       "Organizátor": "Ing. Michal Majcher",
       "Informácie": "Ing. Michal Majcher, tel: 0915 895 860, e-mailom: spoznajtvbehom@centrum.sk"
-    }
-  },
-  {
-    "datum": "2026-12-20",
-    "url": "https://beh.sk/pretek/zimny-beh-v-puchove-7/",
-    "nazov": "Zimný beh v Púchove",
-    "mesto": "Púchov",
-    "info": {
-      "Dĺžka trate": "6 km",
-      "Povrch": "Asfalt 70 %, terán 30%",
-      "Štart": "11:00 hod.",
-      "Miesto": "Púchov, Čerpacia stanica Orlen pri Váhu oproti firme Continental v Púchove",
-      "Organizátor": "KBPŚ Púchov",
-      "Informácie": "Peter Deneš, tel.: 0902 134 871, e-mail: pumappd@azet.sk  Darina Denešová tel.: 0949 191 699"
-    }
-  },
-  {
-    "datum": "2026-12-20",
-    "url": "https://beh.sk/pretek/christmas-run-bratislava/",
-    "nazov": "Christmas Run Bratislava",
-    "mesto": "Bratislava",
-    "info": {
-      "Dĺžka trate": "5,5 km",
-      "Povrch": "čiastočne asfaltový",
-      "Štart": "9:45 hod. detské behy, 11:00 hod. 5 km",
-      "Miesto": "Bratislava, Eurovea, Pribinova 8",
-      "Organizátor": "Rozbehaj sa, Big-agency Slovakia s.r.o.,   o.z. Pre detský život",
-      "Informácie": "📧 christmasrun@rozbehajsa.sk"
-    }
-  },
-  {
-    "datum": "2026-12-20",
-    "url": "https://beh.sk/pretek/k500-sarisske-bohdanovce/",
-    "nazov": "K500 – Šarišské Bohdanovce",
-    "mesto": "Šarišské Bohdanovce",
-    "info": {
-      "Dĺžka trate": "8 km, 4 km",
-      "Povrch": "asfalt",
-      "Štart": "12:00 hod.",
-      "Miesto": "Šarišské Bohdanovce,"
     }
   }
 ]

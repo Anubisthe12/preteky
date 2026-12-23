@@ -342,6 +342,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Dobřichovický běh",
+    "url": "https://www.bezeckyzavod.cz/dobrichovicky-beh-dobrichovice-2027/",
+    "datum": "7.11.2027",
+    "mesto": "Dobřichovice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "6 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Krumlovská 11",
     "url": "https://www.bezeckyzavod.cz/krumlovska-11-cesky-krumlov-2027/",
     "datum": "7.11.2027",
@@ -366,6 +378,30 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Svatojánská 20",
+    "url": "https://www.bezeckyzavod.cz/svatojanska-20-beroun-2027/",
+    "datum": "6.11.2027",
+    "mesto": "Beroun",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "18 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Hornická desítka",
+    "url": "https://www.bezeckyzavod.cz/hornicka-desitka-frydek-mistek-2027/",
+    "datum": "6.11.2027",
+    "mesto": "Frýdek-Místek",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "10 km",
+      "Kraj": "Moravskoslezský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Běh noční Třebíčí",
     "url": "https://www.bezeckyzavod.cz/beh-nocni-trebici-2027/",
     "datum": "5.11.2027",
@@ -374,6 +410,18 @@
     "info": {
       "Dĺžka trate": "8.35 km",
       "Kraj": "Kraj Vysočina"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Excalibur Race Helfštýn",
+    "url": "https://www.bezeckyzavod.cz/excalibur-race-helfstyn-tyn-nad-becvou-2027/",
+    "datum": "5.11.2027",
+    "mesto": "Týn nad Bečvou",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "10 km",
+      "Kraj": "Olomoucký kraj"
     }
   },
   {
@@ -398,6 +446,18 @@
     "info": {
       "Dĺžka trate": "9 km",
       "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Gladiator Race Halloween (Josefov)",
+    "url": "https://www.bezeckyzavod.cz/gladiator-race-halloween-jaromer-2027/",
+    "datum": "30.10.2027",
+    "mesto": "Jaroměř",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "4 km",
+      "Kraj": "Královéhradecký kraj"
     }
   },
   {
@@ -434,6 +494,18 @@
     "info": {
       "Dĺžka trate": "10.45 km",
       "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Náměšťský tvarůžek",
+    "url": "https://www.bezeckyzavod.cz/namestsky-tvaruzek-namest-na-hane-2027/",
+    "datum": "28.10.2027",
+    "mesto": "Náměšť na Hané",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "9.2 km",
+      "Kraj": "Olomoucký kraj"
     }
   },
   {
@@ -490,10 +562,34 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Podzimní běh Dražovkou",
+    "url": "https://www.bezeckyzavod.cz/podzimni-beh-drazovkou-horovice-2027/",
+    "datum": "23.10.2027",
+    "mesto": "Hořovice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "7.2 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Běh kolem Hejtmanu",
     "url": "https://www.bezeckyzavod.cz/beh-kolem-hejtmanu-chlum-u-trebone-2027/",
     "datum": "23.10.2027",
     "mesto": "Chlum u Třeboně",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "10 km",
+      "Kraj": "Jihočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Tálínská desítka",
+    "url": "https://www.bezeckyzavod.cz/talinska-desitka-2027/",
+    "datum": "23.10.2027",
+    "mesto": "Tálín",
     "popis": "",
     "info": {
       "Dĺžka trate": "10 km",
@@ -724,6 +820,18 @@
     }
   },
   {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Říjnový běh Smetanovými sady",
+    "url": "https://www.bezeckyzavod.cz/rijnovy-beh-smetanovymi-olomouc-2027/",
+    "datum": "14.10.2027",
+    "mesto": "Olomouc",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "6.55 km",
+      "Kraj": "Olomoucký kraj"
+    }
+  },
+  {
     "datum": "2027-10-10",
     "url": "https://beh.sk/pretek/beh-prveho-nadychu-2/",
     "nazov": "Beh prvého nádychu",
@@ -785,6 +893,18 @@
     "info": {
       "Dĺžka trate": "8.25 km",
       "Kraj": "Plzeňský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Malá cena Špindlerova Mlýna",
+    "url": "https://www.bezeckyzavod.cz/mala-cena-spindlerova-spindleruv-mlyn-2027/",
+    "datum": "9.10.2027",
+    "mesto": "Špindlerův Mlýn",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "14 km",
+      "Kraj": "Královéhradecký kraj"
     }
   },
   {
@@ -1085,6 +1205,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Svatováclavský běh Vodňany",
+    "url": "https://www.bezeckyzavod.cz/svatovaclavsky-beh-vodnany-2027/",
+    "datum": "28.9.2027",
+    "mesto": "Vodňany",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "9 km",
+      "Kraj": "Jihočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "MilešovKa(p)",
     "url": "https://www.bezeckyzavod.cz/milesovka-p--teplice-2027/",
     "datum": "28.9.2027",
@@ -1105,6 +1237,18 @@
     "info": {
       "Dĺžka trate": "10 km",
       "Kraj": "Královéhradecký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Ratajské RUN",
+    "url": "https://www.bezeckyzavod.cz/ratajske-run-rataje-tesetice-2027/",
+    "datum": "28.9.2027",
+    "mesto": "Rataje, Těšetice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "7.5 km",
+      "Kraj": "Olomoucký kraj"
     }
   },
   {
@@ -1168,6 +1312,18 @@
     "info": {
       "Dĺžka trate": "8 km",
       "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "2Hrady",
+    "url": "https://www.bezeckyzavod.cz/2hrady-bradlecka-lhota-2027/",
+    "datum": "25.9.2027",
+    "mesto": "Bradlecká Lhota",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "7.2 km",
+      "Kraj": "Liberecký kraj"
     }
   },
   {
@@ -1336,6 +1492,18 @@
     "info": {
       "Dĺžka trate": "9 km",
       "Kraj": "Ústecký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Jilemnice - Žalý",
+    "url": "https://www.bezeckyzavod.cz/jilemnice-zaly-2027/",
+    "datum": "18.9.2027",
+    "mesto": "Jilemnice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "9.5 km",
+      "Kraj": "Liberecký kraj"
     }
   },
   {
@@ -1560,18 +1728,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "7 pohoří Krkonoše",
-    "url": "https://www.bezeckyzavod.cz/7-pohori-krkonose-benecko-2027/",
-    "datum": "11.9.2027",
-    "mesto": "Benecko",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "20.2 km",
-      "Kraj": "Liberecký kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Mácháčský pohodář",
     "url": "https://www.bezeckyzavod.cz/machacsky-pohodar-doksy-2027/",
     "datum": "11.9.2027",
@@ -1579,6 +1735,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "5 km",
+      "Kraj": "Liberecký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "7 pohoří Krkonoše",
+    "url": "https://www.bezeckyzavod.cz/7-pohori-krkonose-benecko-2027/",
+    "datum": "11.9.2027",
+    "mesto": "Benecko",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "20.2 km",
       "Kraj": "Liberecký kraj"
     }
   },
@@ -1640,6 +1808,30 @@
     "info": {
       "Dĺžka trate": "6 km",
       "Kraj": "Liberecký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Zářijová Krásná Morava",
+    "url": "https://www.bezeckyzavod.cz/zarijova-krasna-morava-hejcin-olomouc-2027/",
+    "datum": "9.9.2027",
+    "mesto": "Hejčín, Olomouc",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "6.86 km",
+      "Kraj": "Olomoucký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Witzenmann Opavská míle",
+    "url": "https://www.bezeckyzavod.cz/witzenmann-opavska-mile-opava-2027/",
+    "datum": "9.9.2027",
+    "mesto": "Opava",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "1.609 km",
+      "Kraj": "Moravskoslezský kraj"
     }
   },
   {
@@ -1907,6 +2099,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Nemilanská osmička",
+    "url": "https://www.bezeckyzavod.cz/nemilanska-osmicka-nemilany-olomouc-2027/",
+    "datum": "2.9.2027",
+    "mesto": "Nemilany, Olomouc",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "8 km",
+      "Kraj": "Olomoucký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Běh do vrchu Janské Lázně - Černá hora",
     "url": "https://www.bezeckyzavod.cz/beh-do-vrchu-janske-janske-lazne-2027/",
     "datum": "30.8.2027",
@@ -1915,18 +2119,6 @@
     "info": {
       "Dĺžka trate": "8.6 km",
       "Kraj": "Královéhradecký kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
-    "nazov": "Běh Bezděkovem",
-    "url": "https://www.bezeckyzavod.cz/beh-bezdekovem-bezdekov-pod-tremsinem-2027/",
-    "datum": "29.8.2027",
-    "mesto": "Bezděkov pod Třemšínem",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "9 km",
-      "Kraj": "Středočeský kraj"
     }
   },
   {
@@ -1943,6 +2135,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Běh Bezděkovem",
+    "url": "https://www.bezeckyzavod.cz/beh-bezdekovem-bezdekov-pod-tremsinem-2027/",
+    "datum": "29.8.2027",
+    "mesto": "Bezděkov pod Třemšínem",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "9 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Běh Teplickými skalami",
     "url": "https://www.bezeckyzavod.cz/beh-teplickymi-skalami-teplice-nad-metuji-2027/",
     "datum": "29.8.2027",
@@ -1951,6 +2155,30 @@
     "info": {
       "Dĺžka trate": "10 km",
       "Kraj": "Královéhradecký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Excalibur Race KIDS I. Dolní Kounice",
+    "url": "https://www.bezeckyzavod.cz/excalibur-race-kids-i--dolni-kounice-2027/",
+    "datum": "29.8.2027",
+    "mesto": "Dolní Kounice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "1 km",
+      "Kraj": "Jihomoravský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Excalibur Race KIDS II. Dolní Kounice",
+    "url": "https://www.bezeckyzavod.cz/excalibur-race-kids-ii--dolni-kounice-2027/",
+    "datum": "29.8.2027",
+    "mesto": "Dolní Kounice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "2 km",
+      "Kraj": "Jihomoravský kraj"
     }
   },
   {
@@ -2023,6 +2251,30 @@
     "info": {
       "Dĺžka trate": "7 km",
       "Kraj": "Pardubický kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Excalibur Race SKY Dolní Kounice",
+    "url": "https://www.bezeckyzavod.cz/excalibur-race-sky-dolni-dolni-kounice-2027/",
+    "datum": "28.8.2027",
+    "mesto": "Dolní Kounice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "6 km",
+      "Kraj": "Jihomoravský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Excalibur Race HELL Dolní Kounice",
+    "url": "https://www.bezeckyzavod.cz/excalibur-race-hell-dolni-dolni-kounice-2027/",
+    "datum": "28.8.2027",
+    "mesto": "Dolní Kounice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "6 km",
+      "Kraj": "Jihomoravský kraj"
     }
   },
   {
@@ -2134,6 +2386,18 @@
     "url": "https://www.bezeckyzavod.cz/slopenska-10-dolni-lhota-2027/",
     "datum": "22.8.2027",
     "mesto": "Dolní Lhota",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "10 km",
+      "Kraj": "Zlínský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Slopenská desítka",
+    "url": "https://www.bezeckyzavod.cz/slopenska-desitka-slopne-u-luhacovic-2027/",
+    "datum": "22.8.2027",
+    "mesto": "Slopné u Luhačovic",
     "popis": "",
     "info": {
       "Dĺžka trate": "10 km",
@@ -2302,6 +2566,18 @@
     "info": {
       "Dĺžka trate": "25 km",
       "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Tyršův běh na Sokol",
+    "url": "https://www.bezeckyzavod.cz/tyrsuv-beh-na-sokol-mala-skala-2027/",
+    "datum": "15.8.2027",
+    "mesto": "Malá Skála",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "2 km",
+      "Kraj": "Liberecký kraj"
     }
   },
   {
@@ -2518,6 +2794,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "2 míle s úsměvem Praha - srpen",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-praha-7-2027-8/",
+    "datum": "7.8.2027",
+    "mesto": "Praha 7",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "3.2 km",
+      "Kraj": "Praha a okolí"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Dačického 12",
     "url": "https://www.bezeckyzavod.cz/dacickeho-12-kutna-hora-2027/",
     "datum": "7.8.2027",
@@ -2574,6 +2862,18 @@
     "info": {
       "Dĺžka trate": "4 km",
       "Kraj": "Pardubický kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "2 míle s úsměvem Zlín - srpen",
+    "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-zlin-2027-8/",
+    "datum": "7.8.2027",
+    "mesto": "Zlín",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "3.2 km",
+      "Kraj": "Zlínský kraj"
     }
   },
   {
@@ -3488,18 +3788,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Olympijský běh – Kunice",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kunice-2027/",
-    "datum": "23.6.2027",
-    "mesto": "Kunice",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "10 km",
-      "Kraj": "Středočeský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Olympijský běh – Kolín",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kolin-2027/",
     "datum": "23.6.2027",
@@ -3507,6 +3795,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "3 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Kunice",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kunice-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Kunice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "10 km",
       "Kraj": "Středočeský kraj"
     }
   },
@@ -5570,6 +5870,22 @@
     "popis": ""
   },
   {
+    "datum": "2027-05-15",
+    "url": "https://beh.sk/pretek/beh-ganom-12/",
+    "nazov": "Beh Gáňom",
+    "mesto": "Gáň, okr. Galanta",
+    "info": {
+      "Dĺžka trate": "8 880 m",
+      "Povrch": "asfalt",
+      "Štart": "9:00 hod. detské kat., 9:45 hod. beh zdravia, 10:45 hod. hlavný beh",
+      "Miesto": "Gáň, okr. Galanta, pred Kultúrnym domom",
+      "Organizátor": "obec Gáň",
+      "Informácie": "Tomáš Mrva, tel.: 0903 930 545, e-mail: tomas_mrva@yahoo.co.uk"
+    },
+    "zdroj": "beh.sk",
+    "popis": ""
+  },
+  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Praha - Prčice",
     "url": "https://www.bezeckyzavod.cz/praha-prcice-2027/",
@@ -6354,6 +6670,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "DogKutnáTrekk \"Světem havířů\"",
+    "url": "https://www.bezeckyzavod.cz/dogkutnatrekk-svetem-kutna-hora-2027/",
+    "datum": "26.4.2027",
+    "mesto": "Kutná Hora",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "25 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Nymburský půlmaraton",
     "url": "https://www.bezeckyzavod.cz/nymbursky-pulmaraton-nymburk-2-2027/",
     "datum": "25.4.2027",
@@ -6648,6 +6976,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "11 km",
+      "Kraj": "Zlínský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Valašský trhák",
+    "url": "https://www.bezeckyzavod.cz/valassky-trhak-roznov-pod-radhostem-2027/",
+    "datum": "24.4.2027",
+    "mesto": "Rožnov pod Radhoštěm",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "21 km",
       "Kraj": "Zlínský kraj"
     }
   },
@@ -9917,6 +10257,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Trhaňák Winter Edition",
+    "url": "https://www.bezeckyzavod.cz/trhanak-winter-edition-trhanov-2027/",
+    "datum": "9.1.2027",
+    "mesto": "Trhanov",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "9 km",
+      "Kraj": "Plzeňský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Desítka v Bezručáku",
     "url": "https://www.bezeckyzavod.cz/desitka-v-bezrucaku-chomutov-2027/",
     "datum": "9.1.2027",
@@ -11212,52 +11564,6 @@
       "Miesto": "Trebišov, pri Mestskom kultúrnom stredisku",
       "Organizátor": "Ing. Michal Majcher",
       "Informácie": "Ing. Michal Majcher, tel: 0915 895 860, e-mailom: spoznajtvbehom@centrum.sk"
-    },
-    "zdroj": "beh.sk",
-    "popis": ""
-  },
-  {
-    "datum": "2026-12-20",
-    "url": "https://beh.sk/pretek/zimny-beh-v-puchove-7/",
-    "nazov": "Zimný beh v Púchove",
-    "mesto": "Púchov",
-    "info": {
-      "Dĺžka trate": "6 km",
-      "Povrch": "Asfalt 70 %, terán 30%",
-      "Štart": "11:00 hod.",
-      "Miesto": "Púchov, Čerpacia stanica Orlen pri Váhu oproti firme Continental v Púchove",
-      "Organizátor": "KBPŚ Púchov",
-      "Informácie": "Peter Deneš, tel.: 0902 134 871, e-mail: pumappd@azet.sk  Darina Denešová tel.: 0949 191 699"
-    },
-    "zdroj": "beh.sk",
-    "popis": ""
-  },
-  {
-    "datum": "2026-12-20",
-    "url": "https://beh.sk/pretek/christmas-run-bratislava/",
-    "nazov": "Christmas Run Bratislava",
-    "mesto": "Bratislava",
-    "info": {
-      "Dĺžka trate": "5,5 km",
-      "Povrch": "čiastočne asfaltový",
-      "Štart": "9:45 hod. detské behy, 11:00 hod. 5 km",
-      "Miesto": "Bratislava, Eurovea, Pribinova 8",
-      "Organizátor": "Rozbehaj sa, Big-agency Slovakia s.r.o.,   o.z. Pre detský život",
-      "Informácie": "📧 christmasrun@rozbehajsa.sk"
-    },
-    "zdroj": "beh.sk",
-    "popis": ""
-  },
-  {
-    "datum": "2026-12-20",
-    "url": "https://beh.sk/pretek/k500-sarisske-bohdanovce/",
-    "nazov": "K500 – Šarišské Bohdanovce",
-    "mesto": "Šarišské Bohdanovce",
-    "info": {
-      "Dĺžka trate": "8 km, 4 km",
-      "Povrch": "asfalt",
-      "Štart": "12:00 hod.",
-      "Miesto": "Šarišské Bohdanovce,"
     },
     "zdroj": "beh.sk",
     "popis": ""
@@ -21422,27 +21728,6 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
-    "nazov": "Vianočný charitatívny beh",
-    "url": "https://vsetkybehy.sk/podujatie/vianocny-charitativny-beh-4-rocnik-2026",
-    "datum": "",
-    "mesto": "Nové Zámky",
-    "popis": "",
-    "info": {
-      "Miesto": "Nové Zámky – Hlavné námestie",
-      "Dĺžka trate": "",
-      "Štart": "",
-      "kraj": "nitriansky",
-      "gps": "47.9856280,18.1629050",
-      "seria": "",
-      "disciplíny": [],
-      "registracia": "",
-      "web": "",
-      "propozicie": "",
-      "vysledky": ""
-    }
-  },
-  {
-    "zdroj": "vsetkybehy.sk",
     "nazov": "viaNOCný BEH",
     "url": "https://vsetkybehy.sk/podujatie/vianocny-beh-krasno-nad-kysucou-2026",
     "datum": "",
@@ -21479,6 +21764,27 @@
       "disciplíny": [],
       "registracia": "https://www.terminovka.sk/podujatie/adventna-vyzva",
       "web": "",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
+    "nazov": "Štedrodenné pobehovanie",
+    "url": "https://vsetkybehy.sk/podujatie/stedrodenne-pobehovanie-2026",
+    "datum": "",
+    "mesto": "Žilina",
+    "popis": "",
+    "info": {
+      "Miesto": "Žilina",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "zilinsky",
+      "gps": "49.2237000,18.7394000",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "",
+      "web": "https://www.janrun.sk/udalosti/748/stedrodenne_pobehovanie",
       "propozicie": "",
       "vysledky": ""
     }
@@ -21530,10 +21836,10 @@
     "nazov": "Na Štefana pre Štefana",
     "url": "https://vsetkybehy.sk/podujatie/na-stefana-pre-stefana-2026",
     "datum": "",
-    "mesto": "Magurka",
+    "mesto": "Námestovo",
     "popis": "",
     "info": {
-      "Miesto": "Magurka – Parkovisko za odbočkou k vysielaču Magurka",
+      "Miesto": "Námestovo – Parkovisko za odbočkou k vysielaču Magurka",
       "Dĺžka trate": "",
       "Štart": "",
       "kraj": "zilinsky",
@@ -21562,27 +21868,6 @@
       "seria": "",
       "disciplíny": [],
       "registracia": "https://script.google.com/macros/s/AKfycbxx2xR7tTfPY3Xts3JH-pzTU38_fzcKNXyM0PoBIzDncrOidpWVn_z6euoIzUvB5AQJ/exec",
-      "web": "",
-      "propozicie": "",
-      "vysledky": ""
-    }
-  },
-  {
-    "zdroj": "vsetkybehy.sk",
-    "nazov": "Liptovský Štefanský beh",
-    "url": "https://vsetkybehy.sk/podujatie/liptovsky-stefansky-beh-2026",
-    "datum": "",
-    "mesto": "Ružomberok",
-    "popis": "",
-    "info": {
-      "Miesto": "Ružomberok – Pred Hotelom Kultúra, Mostová ulica",
-      "Dĺžka trate": "",
-      "Štart": "",
-      "kraj": "zilinsky",
-      "gps": "49.0763000,19.3046000",
-      "seria": "",
-      "disciplíny": [],
-      "registracia": "https://my.raceresult.com/437862/registration",
       "web": "",
       "propozicie": "",
       "vysledky": ""
@@ -21941,6 +22226,27 @@
       "disciplíny": [],
       "registracia": "https://script.google.com/macros/s/AKfycbxx2xR7tTfPY3Xts3JH-pzTU38_fzcKNXyM0PoBIzDncrOidpWVn_z6euoIzUvB5AQJ/exec",
       "web": "",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
+    "nazov": "Novoročný MŠ Hamburg 79/1",
+    "url": "https://vsetkybehy.sk/podujatie/ms-hamburg-79-2027",
+    "datum": "",
+    "mesto": "Žilina",
+    "popis": "",
+    "info": {
+      "Miesto": "Žilina – Vodné dielo Žilina",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "zilinsky",
+      "gps": "49.2027400,18.8073440",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "",
+      "web": "https://www.janrun.sk/udalosti/868/ms_hamburg_791",
       "propozicie": "",
       "vysledky": ""
     }
@@ -22441,7 +22747,7 @@
       "Štart": "",
       "kraj": "bratislavsky",
       "gps": "48.1486000,17.1077000",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "https://register.hakuapp.com/?event=50977d069eb0ac97ceee",
       "web": "",
@@ -23241,8 +23547,8 @@
       "gps": "48.3043950,18.0878690",
       "seria": "",
       "disciplíny": [],
-      "registracia": "https://www.terminovka.sk/podujatie/polus-tower-run",
-      "web": "",
+      "registracia": "",
+      "web": "https://towerrunningslovakia.sk/podujatia/polus-tower-run-2027",
       "propozicie": "",
       "vysledky": ""
     }
@@ -23407,7 +23713,7 @@
       "Štart": "",
       "kraj": "kosicky",
       "gps": "48.6004520,20.8818770",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "",
       "web": "https://www.cassoviatrailrunners.sk/preteky/ultra-kras-55/",
@@ -23766,8 +24072,8 @@
       "gps": "49.2025130,21.6529800",
       "seria": "",
       "disciplíny": [],
-      "registracia": "https://stropkovska20.sk/podujatia",
-      "web": "",
+      "registracia": "",
+      "web": "https://stropkovska20.sk/podujatie/stropkovska-20/",
       "propozicie": "",
       "vysledky": ""
     }
@@ -23789,6 +24095,27 @@
       "disciplíny": [],
       "registracia": "",
       "web": "https://bratislavamarathon.sk/event/wings-for-life-world-run",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
+    "nazov": "Beh Gáňom",
+    "url": "https://vsetkybehy.sk/podujatie/beh-ganom-2027",
+    "datum": "",
+    "mesto": "Gáň",
+    "popis": "",
+    "info": {
+      "Miesto": "Gáň – Pred Kultúrnym domom",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "trnavsky",
+      "gps": "48.2313560,17.7183490",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "",
+      "web": "https://www.obecgan.sk/udalosti/beh-ganom/",
       "propozicie": "",
       "vysledky": ""
     }
@@ -23830,6 +24157,27 @@
       "seria": "",
       "disciplíny": [],
       "registracia": "https://brusnianskytrail.sk/",
+      "web": "",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
+    "nazov": "Vertical Chopok",
+    "url": "https://vsetkybehy.sk/podujatie/vertical-chopok-2027",
+    "datum": "",
+    "mesto": "Srdiečko",
+    "popis": "",
+    "info": {
+      "Miesto": "Srdiečko – Srdiečko - Krupová - Nízke Tatry Chopok Juh",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "banskobystricky",
+      "gps": "48.9238835,19.6050552",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "https://www.leitnersport.sk/podujatie/vertical-chopok-1552027/registracia",
       "web": "",
       "propozicie": "",
       "vysledky": ""
@@ -23955,8 +24303,8 @@
       "gps": "48.6589444,18.5177264",
       "seria": "",
       "disciplíny": [],
-      "registracia": "",
-      "web": "https://www.dynasport.sk/",
+      "registracia": "https://www.terminovka.sk/podujatie/dynasport-beh-na-vtacnik",
+      "web": "",
       "propozicie": "",
       "vysledky": ""
     }
@@ -24299,6 +24647,27 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
+    "nazov": "Beh Pohanským",
+    "url": "https://vsetkybehy.sk/podujatie/beh-pohanskym-2027",
+    "datum": "",
+    "mesto": "Pohanské",
+    "popis": "",
+    "info": {
+      "Miesto": "Pohanské",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "banskobystricky",
+      "gps": "48.8466070,19.6437150",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "https://www.leitnersport.sk/podujatie/beh-pohanskym-3052027/registracia",
+      "web": "",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
     "nazov": "Vertikal Martinky",
     "url": "https://vsetkybehy.sk/podujatie/vertikal-martinky-2027",
     "datum": "",
@@ -24373,7 +24742,7 @@
       "Štart": "",
       "kraj": "banskobystricky",
       "gps": "48.7307809,19.1374179",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "https://registrujsa.sk/mbb2027",
       "web": "",
@@ -24502,6 +24871,27 @@
       "seria": "",
       "disciplíny": [],
       "registracia": "https://app.therun.sk/register?lang=sk",
+      "web": "",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
+    "nazov": "Ultra Nízke Tatry",
+    "url": "https://vsetkybehy.sk/podujatie/ultra-nizke-tatry-2027",
+    "datum": "",
+    "mesto": "Donovaly",
+    "popis": "",
+    "info": {
+      "Miesto": "Donovaly – Donovalský pivovar (štart) – Srdiečko (cieľ)",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "banskobystricky",
+      "gps": "48.8780870,19.2242110",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "https://www.leitnersport.sk/podujatie/ultra-nizke-tatry-1262027/registracia",
       "web": "",
       "propozicie": "",
       "vysledky": ""
@@ -25391,6 +25781,27 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
+    "nazov": "Z Ľubotína na hrad Plaveč",
+    "url": "https://vsetkybehy.sk/podujatie/z-lubotina-na-hrad-plavec-2027",
+    "datum": "",
+    "mesto": "Ľubotín",
+    "popis": "",
+    "info": {
+      "Miesto": "Ľubotín",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "presovsky",
+      "gps": "49.2612900,20.8762880",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "",
+      "web": "https://pretekaj.sk/lubotinplavec2026",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
     "nazov": "Kokava Trail",
     "url": "https://vsetkybehy.sk/podujatie/kokava-trail-2027",
     "datum": "",
@@ -25412,6 +25823,27 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
+    "nazov": "MARATHON CHOPOK",
+    "url": "https://vsetkybehy.sk/podujatie/marathon-chopok-2027",
+    "datum": "",
+    "mesto": "Horná Lehota",
+    "popis": "",
+    "info": {
+      "Miesto": "Horná Lehota – Srdiečko – Krupová – Nízke Tatry Chopok Juh; cieľ na Chopku",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "banskobystricky",
+      "gps": "48.9238835,19.6050552",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "https://www.leitnersport.sk/podujatie/marathon-chopok-492027/registracia",
+      "web": "",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
     "nazov": "Beh Novoveskou Hutou",
     "url": "https://vsetkybehy.sk/podujatie/beh-novoveskou-hutou-2027",
     "datum": "",
@@ -25427,6 +25859,27 @@
       "disciplíny": [],
       "registracia": "",
       "web": "https://www.oznovoveskahuta.eu/",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
+    "nazov": "Majstrovstvá SR v behu na 10 km na ceste mužov, žien, juniorov, junioriek a veteránov",
+    "url": "https://vsetkybehy.sk/podujatie/majstrovstva-sr-v-behu-na-10-km-na-ceste-muzov-zien-juniorov-junioriek-a-veteranov-2027",
+    "datum": "",
+    "mesto": "Bratislava",
+    "popis": "",
+    "info": {
+      "Miesto": "Bratislava",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "bratislavsky",
+      "gps": "48.1486000,17.1077000",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "",
+      "web": "",
       "propozicie": "",
       "vysledky": ""
     }
@@ -26189,6 +26642,27 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
+    "nazov": "Vianočný charitatívny beh",
+    "url": "https://vsetkybehy.sk/podujatie/vianocny-charitativny-beh-4-rocnik-2026",
+    "datum": "",
+    "mesto": "Nové Zámky",
+    "popis": "",
+    "info": {
+      "Miesto": "Nové Zámky – Hlavné námestie",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "nitriansky",
+      "gps": "47.9856280,18.1629050",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "",
+      "web": "",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
     "nazov": "Christmas Run Bratislava",
     "url": "https://vsetkybehy.sk/podujatie/behcard-christmasrun-gradientpadding-2026",
     "datum": "",
@@ -26226,13 +26700,34 @@
       "registracia": "",
       "web": "",
       "propozicie": "",
-      "vysledky": ""
+      "vysledky": "https://beh.sk/wp-content/uploads/2026/10/261220_zimny_beh_pu_v.ods"
     }
   },
   {
     "zdroj": "vsetkybehy.sk",
     "nazov": "K500",
     "url": "https://vsetkybehy.sk/podujatie/k500-december-2026",
+    "datum": "",
+    "mesto": "Šarišské Bohdanovce",
+    "popis": "",
+    "info": {
+      "Miesto": "Šarišské Bohdanovce – Námestie obce Šarišské Bohdanovce",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "presovsky",
+      "gps": "49.0369000,21.3547000",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "",
+      "web": "",
+      "propozicie": "",
+      "vysledky": "https://zasrun.sk/preteky/k500-december-2026/vysledky"
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
+    "nazov": "K500 – Šarišské Bohdanovce",
+    "url": "https://vsetkybehy.sk/podujatie/k500-sarisske-bohdanovce-2026",
     "datum": "",
     "mesto": "Šarišské Bohdanovce",
     "popis": "",
@@ -26620,7 +27115,7 @@
       "Štart": "",
       "kraj": "kosicky",
       "gps": "48.7164000,21.2611000",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -26662,7 +27157,7 @@
       "Štart": "",
       "kraj": "presovsky",
       "gps": "49.1194445,20.1524781",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -27166,7 +27661,7 @@
       "Štart": "",
       "kraj": "banskobystricky",
       "gps": "48.5995942,18.8412749",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -27586,7 +28081,7 @@
       "Štart": "",
       "kraj": "kosicky",
       "gps": "48.9235046,20.5315592",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -27628,7 +28123,7 @@
       "Štart": "",
       "kraj": "trenciansky",
       "gps": "48.6039906,18.4401923",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -28615,7 +29110,7 @@
       "Štart": "",
       "kraj": "bratislavsky",
       "gps": "48.0808116,17.1333089",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -28993,7 +29488,7 @@
       "Štart": "",
       "kraj": "banskobystricky",
       "gps": "48.2093430,19.3490370",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -29434,7 +29929,7 @@
       "Štart": "",
       "kraj": "kosicky",
       "gps": "48.9048000,20.6713000",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -30358,7 +30853,7 @@
       "Štart": "",
       "kraj": "banskobystricky",
       "gps": "48.7460560,19.3632500",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -32510,27 +33005,6 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
-    "nazov": "Marathon Chopok",
-    "url": "https://vsetkybehy.sk/podujatie/marathon-chopok-2026",
-    "datum": "",
-    "mesto": "Demänovská Dolina",
-    "popis": "",
-    "info": {
-      "Miesto": "Demänovská Dolina – Hotel Srdiečko – Nízke Tatry Juh",
-      "Dĺžka trate": "",
-      "Štart": "",
-      "kraj": "zilinsky",
-      "gps": "48.9238000,19.6032000",
-      "seria": "",
-      "disciplíny": [],
-      "registracia": "",
-      "web": "",
-      "propozicie": "",
-      "vysledky": "https://my.raceresult.com/420354/"
-    }
-  },
-  {
-    "zdroj": "vsetkybehy.sk",
     "nazov": "6 hodinovka pod Šarišským hradom",
     "url": "https://vsetkybehy.sk/podujatie/6-hodinovka-pod-sarisskym-hradom-2026",
     "datum": "",
@@ -33077,27 +33551,6 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
-    "nazov": "Z Ľubotína na hrad Plaveč",
-    "url": "https://vsetkybehy.sk/podujatie/z-lubotina-na-hrad-plavec-2026",
-    "datum": "",
-    "mesto": "Ľubotín",
-    "popis": "",
-    "info": {
-      "Miesto": "Ľubotín – Polyfunkčný dom Ľubotín (budova za obecným úradom)",
-      "Dĺžka trate": "",
-      "Štart": "",
-      "kraj": "presovsky",
-      "gps": "49.2612900,20.8762880",
-      "seria": "",
-      "disciplíny": [],
-      "registracia": "",
-      "web": "",
-      "propozicie": "",
-      "vysledky": "https://pretekaj.sk/sk/vysledky/lubotinplavec2026/3164"
-    }
-  },
-  {
-    "zdroj": "vsetkybehy.sk",
     "nazov": "Nočný beh Kuzmínovom",
     "url": "https://vsetkybehy.sk/podujatie/nocny-beh-kuzminovom-2026",
     "datum": "",
@@ -33613,7 +34066,7 @@
       "Štart": "",
       "kraj": "presovsky",
       "gps": "49.2025128,21.6529804",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -35293,7 +35746,7 @@
       "Štart": "",
       "kraj": "trenciansky",
       "gps": "48.6299047,18.4691658",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -36175,7 +36628,7 @@
       "Štart": "",
       "kraj": "banskobystricky",
       "gps": "48.7395000,19.1530000",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -36553,7 +37006,7 @@
       "Štart": "",
       "kraj": "zilinsky",
       "gps": "49.3864020,19.4371810",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "http://obl.sk/event/jasenicky-strmak-2026/",
@@ -36994,7 +37447,7 @@
       "Štart": "",
       "kraj": "zilinsky",
       "gps": "49.4397380,18.7867160",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -37456,7 +37909,7 @@
       "Štart": "",
       "kraj": "trenciansky",
       "gps": "48.8637927,18.0241067",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -37886,27 +38339,6 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
-    "nazov": "Beh Pohanským",
-    "url": "https://vsetkybehy.sk/podujatie/beh-pohanskym-2026",
-    "datum": "",
-    "mesto": "Mýto pod Ďumbierom",
-    "popis": "",
-    "info": {
-      "Miesto": "Mýto pod Ďumbierom – Pohanské – Dedečkova chata",
-      "Dĺžka trate": "",
-      "Štart": "",
-      "kraj": "banskobystricky",
-      "gps": "48.7524000,19.2018000",
-      "seria": "",
-      "disciplíny": [],
-      "registracia": "",
-      "web": "",
-      "propozicie": "",
-      "vysledky": "https://my.raceresult.com/402532/results"
-    }
-  },
-  {
-    "zdroj": "vsetkybehy.sk",
     "nazov": "Beh na Zniev / Beh okolo Vädžera",
     "url": "https://vsetkybehy.sk/podujatie/beh-na-zniev-beh-okolo-vadzera-2026",
     "datum": "",
@@ -37939,7 +38371,7 @@
       "Štart": "",
       "kraj": "zilinsky",
       "gps": "49.3352438,19.5532571",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -39220,7 +39652,7 @@
       "Štart": "",
       "kraj": "trenciansky",
       "gps": "48.8301432,17.7261276",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -39310,27 +39742,6 @@
       "web": "",
       "propozicie": "",
       "vysledky": "https://www.blosnv.sk/wp-content/uploads/2026-vysledky-plejsy.pdf"
-    }
-  },
-  {
-    "zdroj": "vsetkybehy.sk",
-    "nazov": "Beh Gáňom",
-    "url": "https://vsetkybehy.sk/podujatie/beh-ganom-2026",
-    "datum": "",
-    "mesto": "Gáň",
-    "popis": "",
-    "info": {
-      "Miesto": "Gáň – Kultúrny dom",
-      "Dĺžka trate": "",
-      "Štart": "",
-      "kraj": "nitriansky",
-      "gps": "48.2313560,17.7183490",
-      "seria": "",
-      "disciplíny": [],
-      "registracia": "",
-      "web": "",
-      "propozicie": "",
-      "vysledky": "https://www.kril.sk/vysledky/gan2026"
     }
   },
   {
@@ -39835,27 +40246,6 @@
       "web": "",
       "propozicie": "",
       "vysledky": "https://vysledky.sportsoft.cz/race/979"
-    }
-  },
-  {
-    "zdroj": "vsetkybehy.sk",
-    "nazov": "Vertical Chopok",
-    "url": "https://vsetkybehy.sk/podujatie/vertical-chopok-mem-v-plulika-2026",
-    "datum": "",
-    "mesto": "Horná Lehota",
-    "popis": "",
-    "info": {
-      "Miesto": "Horná Lehota – Srdiečko – Krupová, Nízke Tatry Chopok Juh",
-      "Dĺžka trate": "",
-      "Štart": "",
-      "kraj": "banskobystricky",
-      "gps": "48.7524000,19.2018000",
-      "seria": "",
-      "disciplíny": [],
-      "registracia": "",
-      "web": "",
-      "propozicie": "",
-      "vysledky": "https://casomierapt.com/2026/05/vertical-chopok-2026-vysledky/"
     }
   },
   {
@@ -40900,7 +41290,7 @@
       "Štart": "",
       "kraj": "zilinsky",
       "gps": "49.3665670,19.4103480",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -41908,7 +42298,7 @@
       "Štart": "",
       "kraj": "zilinsky",
       "gps": "48.8813550,18.8802170",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "",
       "web": "",
@@ -41950,7 +42340,7 @@
       "Štart": "",
       "kraj": "nitriansky",
       "gps": "48.5594350,18.1754390",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "",
       "web": "",
