@@ -54,6 +54,24 @@
     "popis": ""
   },
   {
+    "nazov": "Silvestrovský běh Hrabovou - Finále roku",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/silvestrovsky-beh-hrabovou-hrabova-ostrava-2027/",
+    "datum": "2027-12-31",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Hrabová, Ostrava",
+    "kraj": "Moravskoslezský kraj",
+    "dlzka": "9.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Silvestrovský běh ulicemi města Soběslavi",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/silvestrovsky-beh-ulicemi-sobeslav-2027/",
@@ -81,6 +99,24 @@
     "mesto": "Prachatice",
     "kraj": "Jihočeský kraj",
     "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Vánoční maraton, půlmaraton a běh na 10,5 km",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/vanocni-maraton-pulmaraton-plzen-2027/",
+    "datum": "2027-12-26",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Plzeň",
+    "kraj": "Plzeňský kraj",
+    "dlzka": "10.5 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -123,6 +159,24 @@
     "tagy": [
       "ultra",
       "teren"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Prosincový běh Smetanovými sady",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/prosincovy-beh-smetanovymi-olomouc-2027/",
+    "datum": "2027-12-09",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Olomouc",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "6.55 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
     ],
     "popis": ""
   },
@@ -218,6 +272,24 @@
     "popis": ""
   },
   {
+    "nazov": "Gladiator Race Taxis",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/gladiator-race-taxis-pardubice-2027/",
+    "datum": "2027-12-04",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Pardubice",
+    "kraj": "Pardubický kraj",
+    "dlzka": "6 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Podzimní běh lyžařů",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/podzimni-beh-lyzaru-senohraby-2027/",
@@ -245,6 +317,43 @@
     "mesto": "Braník, Praha",
     "kraj": "Praha a okolí",
     "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Čertovskej wintertrail",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/certovskej-wintertrail-hamr-na-jezere-2027/",
+    "datum": "2027-11-27",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Hamr na Jezeře",
+    "kraj": "Liberecký kraj",
+    "dlzka": "33.3 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "ultra",
+      "teren"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Plzeňská třicítka, dvacítka a maraton na dráze",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/plzenska-tricitka--2027/",
+    "datum": "2027-11-21",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Plzeň",
+    "kraj": "Plzeňský kraj",
+    "dlzka": "30 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -463,6 +572,60 @@
     "mesto": "Dolany",
     "kraj": "Plzeňský kraj",
     "dlzka": "5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Běh Dlouhými záhony",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/beh-dlouhymi-zahony-upice-2027/",
+    "datum": "2027-11-13",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Úpice",
+    "kraj": "Královéhradecký kraj",
+    "dlzka": "6.8 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Běh okolo náměšťského zámku",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/beh-okolo-namestskeho-namest-na-hane-2027/",
+    "datum": "2027-11-13",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Náměšť na Hané",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "9.8 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Listopadový běh Smetanovými sady",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/listopadovy-beh-smetanovymi-olomouc-2027/",
+    "datum": "2027-11-11",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Olomouc",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "6.5 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -3168,24 +3331,6 @@
     "popis": ""
   },
   {
-    "nazov": "Excalibur Race KIDS I. Dolní Kounice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/excalibur-race-kids-i--dolni-kounice-2027/",
-    "datum": "2027-08-29",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Dolní Kounice",
-    "kraj": "Jihomoravský kraj",
-    "dlzka": "1 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Excalibur Race KIDS II. Dolní Kounice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/excalibur-race-kids-ii--dolni-kounice-2027/",
@@ -3195,6 +3340,24 @@
     "mesto": "Dolní Kounice",
     "kraj": "Jihomoravský kraj",
     "dlzka": "2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Excalibur Race KIDS I. Dolní Kounice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/excalibur-race-kids-i--dolni-kounice-2027/",
+    "datum": "2027-08-29",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Dolní Kounice",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "1 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -3313,9 +3476,9 @@
     "popis": ""
   },
   {
-    "nazov": "Excalibur Race SKY Dolní Kounice",
+    "nazov": "Excalibur Race HELL Dolní Kounice",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/excalibur-race-sky-dolni-dolni-kounice-2027/",
+    "url": "https://www.bezeckyzavod.cz/excalibur-race-hell-dolni-dolni-kounice-2027/",
     "datum": "2027-08-28",
     "datum_do": "",
     "krajina": "Česká republika",
@@ -3331,9 +3494,9 @@
     "popis": ""
   },
   {
-    "nazov": "Excalibur Race HELL Dolní Kounice",
+    "nazov": "Excalibur Race SKY Dolní Kounice",
     "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/excalibur-race-hell-dolni-dolni-kounice-2027/",
+    "url": "https://www.bezeckyzavod.cz/excalibur-race-sky-dolni-dolni-kounice-2027/",
     "datum": "2027-08-28",
     "datum_do": "",
     "krajina": "Česká republika",
@@ -5520,24 +5683,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Kolín",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kolin-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Kolín",
-    "kraj": "Středočeský kraj",
-    "dlzka": "3 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Kunice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kunice-2027/",
@@ -5547,6 +5692,24 @@
     "mesto": "Kunice",
     "kraj": "Středočeský kraj",
     "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Kolín",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kolin-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Kolín",
+    "kraj": "Středočeský kraj",
+    "dlzka": "3 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -7178,6 +7341,24 @@
     "popis": ""
   },
   {
+    "nazov": "Tvrďák – Bratislava",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/tvrdak-bratislava-11/",
+    "datum": "2027-06-06",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Bratislava",
+    "kraj": "",
+    "dlzka": "5+ km 20 + prekážok, Kids: do 1 km, 8+ prekážok",
+    "povrch": "rôzny",
+    "start_cas": "10:00 hod. –  Tvrďák Kids, od 11:00 hod dospelí  štartuje sa vo vlnách",
+    "organizator": "Hojta OZ",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Mnichovická běhna",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/mnichovicka-behna-mnichovice-2027/",
@@ -7232,6 +7413,24 @@
     "popis": ""
   },
   {
+    "nazov": "Bolfánek třikrát jinak",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/bolfanek-trikrat-jinak-chudenice-2027/",
+    "datum": "2027-06-06",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Chudenice",
+    "kraj": "Plzeňský kraj",
+    "dlzka": "1.1 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "2 míle s úsměvem Olomouc - červen",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-olomouc-2027-6/",
@@ -7264,6 +7463,24 @@
     "organizator": "Marathon Banska Bystrica s.r.o., ON POINT, občianske združenie",
     "tagy": [
       "maraton"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Extreme Race",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/extreme-race-2/",
+    "datum": "2027-06-05",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Trenčín",
+    "kraj": "",
+    "dlzka": "5 km, 20 prekážok",
+    "povrch": "",
+    "start_cas": "10:00 hod. (prvá vlna)",
+    "organizator": "Sportkemp, o.z., MOVIQ o.z.",
+    "tagy": [
+      "beh"
     ],
     "popis": ""
   },
@@ -7626,6 +7843,24 @@
     "povrch": "turistický chodník",
     "start_cas": "8:00 hod.",
     "organizator": "Fatra Outdoor Team",
+    "tagy": [
+      "maraton"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Salibský polmaratón, Hornosalibská desiatka, Hornosalibská trojka",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/salibsky-polmaraton-hornosalibska-desiatka-12/",
+    "datum": "2027-05-29",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Horné Saliby okr. Galanta",
+    "kraj": "",
+    "dlzka": "21 km, 10 km, 3 km",
+    "povrch": "asfalt",
+    "start_cas": "10:00 hod. - 21,1 km; 10:05 hod. - 10 km; 10:10 hod. - 3 km. od 9:00 hod. - detský beh",
+    "organizator": "Obce Horné Saliby a Dolné Saliby, RoniRun Club",
     "tagy": [
       "maraton"
     ],
@@ -8024,6 +8259,24 @@
     "povrch": "poľná cesta",
     "start_cas": "15:00 hod.",
     "organizator": "Dobrovoľníci z obce Zeleneč, Obecný úrad Zeleneč, Vinársky spolok vinárov a vinohradníkov Zeleneč, DHZ Zeleneč, Zdravotnícka služba Zeleneč",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "KERAMING Night Run Trenčín",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/night-run-trencin-12/",
+    "datum": "2027-05-22",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Trenčín",
+    "kraj": "",
+    "dlzka": "8,3 km",
+    "povrch": "asfalt",
+    "start_cas": "21:00 hod.",
+    "organizator": "Mesto Trenčín, Sportkemp, o.z.",
     "tagy": [
       "beh"
     ],
@@ -8901,6 +9154,24 @@
     "popis": ""
   },
   {
+    "nazov": "Benefičný beh PRO AUTIS",
+    "zdroj": "beh.sk",
+    "url": "https://beh.sk/pretek/beneficny-beh-pro-autis-14/",
+    "datum": "2027-05-09",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Soblahov, Trenčín",
+    "kraj": "",
+    "dlzka": "13,3 km 10 km 5 km",
+    "povrch": "asfalt a povrch (beží sa lesnými cestami)",
+    "start_cas": "10:00 hod. – Detské behy,10:50 hod. – Beh na 13,3 km, 11:00 hod. – Beh na 10 km, 5 km",
+    "organizator": "AUTIS o.z.",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Wings for Life - Prague",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/wings-for-life--holesovice-2027/",
@@ -8982,6 +9253,24 @@
     "mesto": "Brno",
     "kraj": "Jihomoravský kraj",
     "dlzka": "80 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Běh kolem Babího lomu",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/beh-kolem-babiho-lomu-kurim-2027/",
+    "datum": "2027-05-09",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Kuřim",
+    "kraj": "Jihomoravský kraj",
+    "dlzka": "8.7 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -9616,6 +9905,24 @@
     "mesto": "Lukov",
     "kraj": "Jihomoravský kraj",
     "dlzka": "9 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "PSG Otrokovická stovka",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/psg-otrokovicka-stovka-otrokovice-2027/",
+    "datum": "2027-05-01",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Otrokovice",
+    "kraj": "Zlínský kraj",
+    "dlzka": "108 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -10831,6 +11138,24 @@
     "povrch": "lesný terén, asfalt",
     "start_cas": "10:05 hod. žiactvo, 11:40 hod. dospelí - podľa propozícií",
     "organizator": "Obecný úrad Likavka, ZŠ s MŠ Likavka",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Modřany Ravine run!",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/modrany-ravine-run--libus-praha-2027/",
+    "datum": "2027-04-11",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Libuš, Praha",
+    "kraj": "Praha a okolí",
+    "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
     "tagy": [
       "beh"
     ],
