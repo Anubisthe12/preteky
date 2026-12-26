@@ -60,6 +60,26 @@
   },
   {
     "zdroj": "pretekaj.sk",
+    "nazov": "Valentínsky beh 2027 – Bežme spolu",
+    "url": "https://pretekaj.sk/valentin",
+    "datum": "13.02.2027",
+    "mesto": "Sídlisko III, Prešov",
+    "popis": "Zanechaj stopu, nie čas v tabuľke. 3. ročník Valentínskeho behu v Prešove ponúka 4,2 km večernej trate po cyklochodníku pri Toryse bez čipového merania – pre dvojice aj jednotlivcov. Pripravené sú aj detské behy, unikátna medaila, tombola a teplé občerstvenie v cieli."
+  },
+  {
+    "zdroj": "pretekaj.sk",
+    "nazov": "Skyrun, Skyshort & Skyultra Kubínska 2027",
+    "url": "https://pretekaj.sk/skyrunkubinska2027",
+    "datum": "24.04.2027",
+    "mesto": "Kubínska hoľa, Dolný Kubín",
+    "popis": "SKYSHORT / SKYRUN / SKYULTRA KUBÍNSKA 2027 Memoriál Barnabáša Uvegeša Organizátor: Bežecký klub Dolný Kubín, o.z. Termín: sobota 24. 4. 2027 Miesto: Kubínska hoľa (ďalej KH), Dolný Kubín Prezentácia, štart a cieľ: v blízkosti ticket portálov KH Trasy SKYSHORT KUBÍNSKA: 9,8 km, prevýšenie 700 m+ ( link trasy ) SKYRUN KUBÍNSKA: 23 km, prevýšenie 1330 m+ ( link trasy ) SKYULTRA KUBÍNSKA: 52 km+, prevýšenie 2150 m+ ( link trasy ) Program – piatok 23. 4. 2027 14:00 – 19:00 Prezentácia pretekárov SKYULTRA (ticket portál KH) Program – sobota 24. 4. 2027 06:30 Oficiálne otvorenie podujatia (VIP prezentácia SKYULTRA) 06:55 Výklad trate SKYULTRA 07:00 Štart SKYULTRA 09:30 – 10:45 Prezentácia pretekárov SKYSHORT a SKYRUN (ticket portál KH) 10:55 Výklad trate SKYRUN 11:00 Štart SKYRUN 11:55 Výklad trate SKYSHORT 12:00 Štart SKYSHORT od 13:00 Obed a nápoj v reštaurácii u Kramerov, KH 14:00 Vyhlásenie výsledkov SKYSHORT, SKYRUN a SKYULTRA KUBÍNSKA Registrácia a štartovné Registrácia je možná iba cez webovú stránku pretekaj.sk . SKYSHORT: 15 € do 12. 3. 2027 vrátane, 25 € od 13. 3. do 9. 4. 2027 SKYRUN: 35 € do 12. 3. 2027 vrátane, 45 € od 13. 3. do 9. 4. 2027 SKYULTRA: 35 € do 12. 3. 2027 vrátane, 55 € od 13. 3. do 9. 4. 2027 Zaplatené štartovné bohužiaľ nevraciame, vieme ho však zmeniť na iného pretekára. Obmedzený počet účastníkov je 200 . V cene štartovného je zahrnuté: občerstvenie na trati, obed a nápoj u Kramerov (najlepší guľáš na Orave / bezkonkurenčné bezmäsité jedlo), darčekový predmet podujatia (short – šiltovka, run – tričko, ultra – mikina). Prezentácia Pretekári SKYSHORT a SKYRUN si štartovací balíček prevezmú po odprezentovaní v deň konania preteku pod chatou u Kramerov, KH. Pretekári SKYULTRA si môžu štartovací balíček vyzdvihnúť deň vopred. Ak po uvedení dôvodu na e-mail organizátora nemôžu prísť deň vopred, môžu tak urobiť aj v deň konania preteku (VIP). Všetci pretekári sú povinní pripevniť si štartovacie číslo spredu na viditeľné miesto a mať ho počas celej do",
+    "info": {
+      "propozicie": "https://pretekaj.sk/sk/podujatia/skyrunkubinska2027/info/propozicie",
+      "Organizátor": "Bežecký klub Dolný Kubín"
+    }
+  },
+  {
+    "zdroj": "pretekaj.sk",
     "nazov": "Beh na Chatu pri Zelenom plese",
     "url": "https://pretekaj.sk/zelenepleso",
     "datum": "12.06.2027",
@@ -10459,8 +10479,8 @@
       "gps": "48.3303890,19.6634150",
       "seria": "",
       "disciplíny": [],
-      "registracia": "https://registrujsa.sk/lc2026",
-      "web": "",
+      "registracia": "",
+      "web": "https://marathonbbtour.sk/",
       "propozicie": "",
       "vysledky": ""
     }
@@ -10480,7 +10500,7 @@
       "gps": "49.2966000,21.2760000",
       "seria": "",
       "disciplíny": [],
-      "registracia": "https://docs.google.com/forms/d/e/1FAIpQLSeglcex-F3jegx3QA-3nslsVjl14y7ljOEpf1SwwN0qkSgsZQ/viewform",
+      "registracia": "",
       "web": "",
       "propozicie": "",
       "vysledky": ""
@@ -10502,9 +10522,9 @@
       "seria": "",
       "disciplíny": [],
       "registracia": "",
-      "web": "https://my.raceresult.com/440117",
+      "web": "",
       "propozicie": "",
-      "vysledky": ""
+      "vysledky": "https://my.raceresult.com/440117/results"
     }
   },
   {
@@ -10522,8 +10542,8 @@
       "gps": "48.3774000,17.5856000",
       "seria": "",
       "disciplíny": [],
-      "registracia": "https://script.google.com/macros/s/AKfycbxx2xR7tTfPY3Xts3JH-pzTU38_fzcKNXyM0PoBIzDncrOidpWVn_z6euoIzUvB5AQJ/exec",
-      "web": "",
+      "registracia": "",
+      "web": "https://asktt.sk/",
       "propozicie": "",
       "vysledky": ""
     }
@@ -10543,10 +10563,10 @@
       "gps": "48.8438576,21.2806016",
       "seria": "",
       "disciplíny": [],
-      "registracia": "https://forms.gle/6ufGofHbW9Z5gEWL6",
+      "registracia": "",
       "web": "",
       "propozicie": "",
-      "vysledky": ""
+      "vysledky": "https://zasrun.sk/preteky/lemesanska-bezecka-liga-2026-zimne-kolo/vysledky"
     }
   },
   {
@@ -13165,7 +13185,7 @@
       "Dĺžka trate": "",
       "Štart": "",
       "kraj": "bratislavsky",
-      "gps": "48.1486000,17.1077000",
+      "gps": "48.2141335,17.1458464",
       "seria": "",
       "disciplíny": [],
       "registracia": "https://buy.stripe.com/4gM9AT5i8dm17d45ol0Ba08",
@@ -32343,6 +32363,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Bigman Run",
+    "url": "https://www.bezeckyzavod.cz/bigman-run-praha-2027/",
+    "datum": "27.8.2027",
+    "mesto": "Praha",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "21 km",
+      "Kraj": "Praha a okolí"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Neon Run Praha Bohnice",
     "url": "https://www.bezeckyzavod.cz/neon-run-praha-bohnice-2027/",
     "datum": "28.8.2027",
@@ -32350,6 +32382,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "5 km",
+      "Kraj": "Praha a okolí"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "MČR pedagogů",
+    "url": "https://www.bezeckyzavod.cz/mcr-pedagogu-praha-2027/",
+    "datum": "28.8.2027",
+    "mesto": "Praha",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "11 km",
       "Kraj": "Praha a okolí"
     }
   },
@@ -33627,18 +33671,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Olympijský běh – Kolín",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kolin-2027/",
-    "datum": "23.6.2027",
-    "mesto": "Kolín",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "3 km",
-      "Kraj": "Středočeský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Olympijský běh – Neratovice",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-neratovice-2027/",
     "datum": "23.6.2027",
@@ -33646,6 +33678,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "6 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Kolín",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kolin-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Kolín",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "3 km",
       "Kraj": "Středočeský kraj"
     }
   },
@@ -33831,6 +33875,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Brdský půlmaraton",
+    "url": "https://www.bezeckyzavod.cz/brdsky-pulmaraton-kytin-2027/",
+    "datum": "21.8.2027",
+    "mesto": "Kytín",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "21 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Kácovský běh",
     "url": "https://www.bezeckyzavod.cz/kacovsky-beh-2027/",
     "datum": "28.8.2027",
@@ -33843,18 +33899,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Běh Bezděkovem",
-    "url": "https://www.bezeckyzavod.cz/beh-bezdekovem-bezdekov-pod-tremsinem-2027/",
-    "datum": "29.8.2027",
-    "mesto": "Bezděkov pod Třemšínem",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "9 km",
-      "Kraj": "Středočeský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Sázava - Lázek",
     "url": "https://www.bezeckyzavod.cz/sazava-lazek-2027/",
     "datum": "29.8.2027",
@@ -33862,6 +33906,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "7.3 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Běh Bezděkovem",
+    "url": "https://www.bezeckyzavod.cz/beh-bezdekovem-bezdekov-pod-tremsinem-2027/",
+    "datum": "29.8.2027",
+    "mesto": "Bezděkov pod Třemšínem",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "9 km",
       "Kraj": "Středočeský kraj"
     }
   },
@@ -35343,6 +35399,30 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Tachov",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-tachov-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Tachov",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "5 km",
+      "Kraj": "Plzeňský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Město Touškov",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-mesto-mesto-touskov-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Město Touškov",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "6 km",
+      "Kraj": "Plzeňský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Krkavec třikrát jinak",
     "url": "https://www.bezeckyzavod.cz/krkavec-trikrat-jinak-plzen-2027/",
     "datum": "26.6.2027",
@@ -35871,18 +35951,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Z Klínů do Klínů",
-    "url": "https://www.bezeckyzavod.cz/z-klinu-do-klinu-kliny-2027/",
-    "datum": "23.1.2027",
-    "mesto": "Klíny",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "18 km",
-      "Kraj": "Ústecký kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "VokoBer(g)",
     "url": "https://www.bezeckyzavod.cz/vokober-g--teplice-2027/",
     "datum": "23.1.2027",
@@ -35890,6 +35958,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "24 h",
+      "Kraj": "Ústecký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Z Klínů do Klínů",
+    "url": "https://www.bezeckyzavod.cz/z-klinu-do-klinu-kliny-2027/",
+    "datum": "23.1.2027",
+    "mesto": "Klíny",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "18 km",
       "Kraj": "Ústecký kraj"
     }
   },
@@ -36303,18 +36383,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Olympijský běh – Tlučeň",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-tlucen-2027/",
-    "datum": "23.6.2027",
-    "mesto": "Tlučeň",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "7 km",
-      "Kraj": "Ústecký kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Olympijský běh – Kadaň",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-kadan-2027/",
     "datum": "23.6.2027",
@@ -36322,6 +36390,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "5 km",
+      "Kraj": "Ústecký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Tlučeň",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-tlucen-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Tlučeň",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "7 km",
       "Kraj": "Ústecký kraj"
     }
   },
@@ -36898,6 +36978,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "8.5 km",
+      "Kraj": "Liberecký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Liberec Sprint/Super/Kids",
+    "url": "https://www.bezeckyzavod.cz/liberec-sprint-super-kids-2027/",
+    "datum": "17.7.2027",
+    "mesto": "Liberec",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "5 km",
       "Kraj": "Liberecký kraj"
     }
   },
@@ -37611,6 +37703,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Rychnov nad Kněžnou",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-rychnov-rychnov-nad-kneznou-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Rychnov nad Kněžnou",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "5 km",
+      "Kraj": "Královéhradecký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Běh lužanskými hvozdy",
     "url": "https://www.bezeckyzavod.cz/beh-luzanskymi-hvozdy-luzany-2027/",
     "datum": "26.6.2027",
@@ -38127,6 +38231,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Pardubice",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-pardubice-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Pardubice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "4 km",
+      "Kraj": "Pardubický kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Jablomann",
     "url": "https://www.bezeckyzavod.cz/jablomann-jablonne-nad-orlici-2027/",
     "datum": "3.7.2027",
@@ -38194,6 +38310,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "8 km",
+      "Kraj": "Pardubický kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Prorunevolution Race",
+    "url": "https://www.bezeckyzavod.cz/prorunevolution-race-dritec-2027/",
+    "datum": "21.8.2027",
+    "mesto": "Dříteč",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "5 km",
       "Kraj": "Pardubický kraj"
     }
   },
@@ -38583,6 +38711,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Měřínský kros",
+    "url": "https://www.bezeckyzavod.cz/merinsky-kros-2027/",
+    "datum": "7.8.2027",
+    "mesto": "Měřín",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "13 km",
+      "Kraj": "Kraj Vysočina"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Jihlavský půlmaraton",
     "url": "https://www.bezeckyzavod.cz/jihlavsky-pulmaraton-jihlava-2027/",
     "datum": "5.9.2027",
@@ -38631,6 +38771,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "LMSR Vysočina 2027",
+    "url": "https://www.bezeckyzavod.cz/lmsr-vysocina-2027-zeliv-2027/",
+    "datum": "4.12.2027",
+    "mesto": "Želiv",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "30 h",
+      "Kraj": "Kraj Vysočina"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Rozběháme Jaroměřice",
     "url": "https://www.bezeckyzavod.cz/rozbehame-jaromerice-fotbalove-hriste-ul-lucni-2029/",
     "datum": "16.5.2029",
@@ -38639,18 +38791,6 @@
     "info": {
       "Dĺžka trate": "11 km",
       "Kraj": "Kraj Vysočina"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
-    "nazov": "Vánoční běh Elektrokov Znojmo",
-    "url": "https://www.bezeckyzavod.cz/vanocni-beh-elektrokov-znojmo-2026/",
-    "datum": "25.12.2026",
-    "mesto": "Znojmo",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "10.58 km",
-      "Kraj": "Jihomoravský kraj"
     }
   },
   {
@@ -39411,6 +39551,30 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Valtice",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-valtice-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Valtice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "6 km",
+      "Kraj": "Jihomoravský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Vnorovy",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-vnorovy-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Vnorovy",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "7 km",
+      "Kraj": "Jihomoravský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "MUM - Moravský Ultramaraton / Lomnická etapa",
     "url": "https://www.bezeckyzavod.cz/mum-moravsky-ultramaraton-lomnice-2027/",
     "datum": "4.7.2027",
@@ -39723,18 +39887,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Tříkrálová desítka",
-    "url": "https://www.bezeckyzavod.cz/trikralova-desitka-sumperk-2027/",
-    "datum": "3.1.2027",
-    "mesto": "Šumperk",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "10.2 km",
-      "Kraj": "Olomoucký kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "2 míle s úsměvem Olomouc - leden",
     "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-olomouc-2027-1/",
     "datum": "3.1.2027",
@@ -39742,6 +39894,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "3.2 km",
+      "Kraj": "Olomoucký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Tříkrálová desítka",
+    "url": "https://www.bezeckyzavod.cz/trikralova-desitka-sumperk-2027/",
+    "datum": "3.1.2027",
+    "mesto": "Šumperk",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "10.2 km",
       "Kraj": "Olomoucký kraj"
     }
   },
@@ -40234,6 +40398,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "3 km",
+      "Kraj": "Olomoucký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Geroy Přerov",
+    "url": "https://www.bezeckyzavod.cz/geroy-prerov-2027/",
+    "datum": "26.6.2027",
+    "mesto": "Přerov",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "6 km",
       "Kraj": "Olomoucký kraj"
     }
   },
@@ -40831,6 +41007,18 @@
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-bystrice-bystrice-pod-hostynem-2027/",
     "datum": "23.6.2027",
     "mesto": "Bystřice pod Hostýnem",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "5 km",
+      "Kraj": "Zlínský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh - Zlín",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-zlin-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Zlín",
     "popis": "",
     "info": {
       "Dĺžka trate": "5 km",
@@ -41715,6 +41903,30 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Ostrava - Komenského sady",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-ostrava-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Ostrava",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "10 km",
+      "Kraj": "Moravskoslezský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Opava - Suché Lazce",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-opava-suche-lazce-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Suché Lazce",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "5 km",
+      "Kraj": "Moravskoslezský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Záblatská osmička",
     "url": "https://www.bezeckyzavod.cz/zablatska-osmicka-zablati-2027/",
     "datum": "26.6.2027",
@@ -41770,6 +41982,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "86 km",
+      "Kraj": "Moravskoslezský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Horská časovka 3xTOP.cz Lysá hora",
+    "url": "https://www.bezeckyzavod.cz/horska-casovka-3xtop-cz-krasna-2027/",
+    "datum": "8.8.2027",
+    "mesto": "Krásná",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "9 km",
       "Kraj": "Moravskoslezský kraj"
     }
   },
