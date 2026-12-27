@@ -1293,6 +1293,20 @@
     }
   },
   {
+    "datum": "2027-01-01",
+    "url": "https://beh.sk/pretek/novorocny-beh-jazero-3/",
+    "nazov": "Novoročný beh Jazero",
+    "mesto": "Košice",
+    "info": {
+      "Dĺžka trate": "5 km a podľa chuti...",
+      "Povrch": "asfalt",
+      "Štart": "11:00 hod.",
+      "Miesto": "Košice, sídlisko Nad Jazerom splav Jazero 0-tý km /Jenisejská ul./Košice",
+      "Organizátor": "Peter Polák, Peter Buc, Peter Gombita",
+      "Informácie": "Peter Buc, tel.: 0905 299 189, e-mail: peter.buc59@gmail.com"
+    }
+  },
+  {
     "datum": "2026-12-31",
     "url": "https://beh.sk/pretek/horovska-desiatka-17/",
     "nazov": "Horovská desiatka",
@@ -1541,19 +1555,6 @@
       "Miesto": "Námestovo, Útulňa pod Magurkou",
       "Organizátor": "Marek Voška, OZ Útulňa pod Magurkou, v spolupráci s Námestovský Klub slovenských turistov",
       "Informácie": "Marek Voška, tel.: 0944 261 129, e-mail: markucio@gmail.com"
-    }
-  },
-  {
-    "datum": "2026-12-24",
-    "url": "https://beh.sk/pretek/vianocny-beh-prechadzka-7/",
-    "nazov": "Vianočný beh – Spoznaj Trebišov behom",
-    "mesto": "Trebišov",
-    "info": {
-      "Dĺžka trate": "Celá trať vedie historickým parkom a nie je presne určená ! Dĺžku si stanovíte sami !",
-      "Štart": "9:05 hod. - deti, 9:10 hod. hl. kat.",
-      "Miesto": "Trebišov, pri Mestskom kultúrnom stredisku",
-      "Organizátor": "Ing. Michal Majcher",
-      "Informácie": "Ing. Michal Majcher, tel: 0915 895 860, e-mailom: spoznajtvbehom@centrum.sk"
     }
   }
 ]
