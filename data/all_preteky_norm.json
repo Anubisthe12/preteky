@@ -3314,24 +3314,6 @@
     "popis": ""
   },
   {
-    "nazov": "Běh Bezděkovem",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/beh-bezdekovem-bezdekov-pod-tremsinem-2027/",
-    "datum": "2027-08-29",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Bezděkov pod Třemšínem",
-    "kraj": "Středočeský kraj",
-    "dlzka": "9 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Sázava - Lázek",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/sazava-lazek-2027/",
@@ -3341,6 +3323,24 @@
     "mesto": "Sázava",
     "kraj": "Středočeský kraj",
     "dlzka": "7.3 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Běh Bezděkovem",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/beh-bezdekovem-bezdekov-pod-tremsinem-2027/",
+    "datum": "2027-08-29",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Bezděkov pod Třemšínem",
+    "kraj": "Středočeský kraj",
+    "dlzka": "9 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -5595,6 +5595,24 @@
     "popis": ""
   },
   {
+    "nazov": "Běh historickým Vítkovem",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/beh-historickym-vitkovem-praha-3-2027/",
+    "datum": "2027-06-26",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Praha 3",
+    "kraj": "Praha a okolí",
+    "dlzka": "3.7 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Krkavec třikrát jinak",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/krkavec-trikrat-jinak-plzen-2027/",
@@ -5903,24 +5921,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Čelákovice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Čelákovice",
-    "kraj": "Středočeský kraj",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Neratovice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-neratovice-2027/",
@@ -5930,6 +5930,24 @@
     "mesto": "Neratovice",
     "kraj": "Středočeský kraj",
     "dlzka": "6 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Čelákovice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Čelákovice",
+    "kraj": "Středočeský kraj",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -14571,6 +14589,25 @@
     "popis": "Zanechaj stopu, nie čas v tabuľke. 3. ročník Valentínskeho behu v Prešove ponúka 4,2 km večernej trate po cyklochodníku pri Toryse bez čipového merania – pre dvojice aj jednotlivcov. Pripravené sú aj detské behy, unikátna medaila, tombola a teplé obč"
   },
   {
+    "nazov": "SPP Slovenský pohár v behu na lyžiach 2027 - Levoča Nordic Centrum",
+    "zdroj": "pretekaj.sk",
+    "url": "https://pretekaj.sk/2027lnc2",
+    "datum": "2027-02-13",
+    "datum_do": "2027-02-13",
+    "krajina": "Slovensko",
+    "mesto": "Levoča Nordic Centrum",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": "V sobotu 13. 02. 2027 sa v Areáli bežeckého lyžovania Levoča Nordic Centrum uskutoční SPP Slovenský pohár v behu na lyžiach. Na štart sa postavia pretekári všetkých vekových kategórií od najmladších žiakov do 10 rokov až po veteránov! Pozývame Vás po"
+  },
+  {
     "nazov": "Valentýnský běh",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/valentynsky-beh-praha-2027/",
@@ -15171,6 +15208,24 @@
     "popis": ""
   },
   {
+    "nazov": "Rybakros",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/rybakros-praha-krc-2027/",
+    "datum": "2027-01-30",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Praha - Krč",
+    "kraj": "Praha a okolí",
+    "dlzka": "10 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "kros"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Zimní krosový půlmaraton - Bezděkov - Třemšín - Bezděkov",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/zimni-krosovy-pulmaraton-bezdekov-pod-tremsinem-2027/",
@@ -15664,24 +15719,6 @@
     "popis": ""
   },
   {
-    "nazov": "Okolo Malínského vrchu",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/okolo-malinskeho-vrchu-kralec-2027/",
-    "datum": "2027-01-17",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Králec",
-    "kraj": "Olomoucký kraj",
-    "dlzka": "6.2 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "North Cross",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/north-cross-nova-ves-2027/",
@@ -15691,6 +15728,24 @@
     "mesto": "Nová Ves",
     "kraj": "Olomoucký kraj",
     "dlzka": "9.9 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Okolo Malínského vrchu",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/okolo-malinskeho-vrchu-kralec-2027/",
+    "datum": "2027-01-17",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Králec",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "6.2 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -15752,6 +15807,25 @@
       "beh"
     ],
     "popis": ""
+  },
+  {
+    "nazov": "SPP Slovenský pohár v behu na lyžiach 2027 - Levoča Nordic Centrum",
+    "zdroj": "pretekaj.sk",
+    "url": "https://pretekaj.sk/2027lnc1",
+    "datum": "2027-01-16",
+    "datum_do": "2027-01-16",
+    "krajina": "Slovensko",
+    "mesto": "Levoča Nordic Centrum",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": "V sobotu 16. 01. 2027 sa v Areáli bežeckého lyžovania Levoča Nordic Centrum uskutoční SPP Slovenský pohár v behu na lyžiach. Na štart sa postavia pretekári všetkých vekových kategórií od najmladších žiakov do 10 rokov až po veteránov! Pozývame Vás po"
   },
   {
     "nazov": "Zimní běh na Blaník",
@@ -16548,24 +16622,6 @@
     "popis": ""
   },
   {
-    "nazov": "Tříkrálová desítka",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/trikralova-desitka-sumperk-2027/",
-    "datum": "2027-01-03",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Šumperk",
-    "kraj": "Olomoucký kraj",
-    "dlzka": "10.2 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "2 míle s úsměvem Olomouc - leden",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-olomouc-2027-1/",
@@ -16575,6 +16631,24 @@
     "mesto": "Olomouc",
     "kraj": "Olomoucký kraj",
     "dlzka": "3.2 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Tříkrálová desítka",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/trikralova-desitka-sumperk-2027/",
+    "datum": "2027-01-03",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Šumperk",
+    "kraj": "Olomoucký kraj",
+    "dlzka": "10.2 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -17769,150 +17843,6 @@
     "povrch": "",
     "start_cas": "",
     "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Krčský kolečkový maratoneček 108/9",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/krcsky-koleckovy-maratonecek-praha-2026-12/",
-    "datum": "2026-12-27",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Praha",
-    "kraj": "Praha a okolí",
-    "dlzka": "42.2 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "(Před)Silvestrovský běh Lysá nad Labem",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/-pred-silvestrovsky-lysa-nad-labem-2026/",
-    "datum": "2026-12-27",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Lysá nad Labem",
-    "kraj": "Středočeský kraj",
-    "dlzka": "6.2 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Hraběnčino běhání - memoriál Jaroslava Parmy",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/hrabencino-behani-petrovice-2026/",
-    "datum": "2026-12-27",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Petrovice",
-    "kraj": "Jihomoravský kraj",
-    "dlzka": "5 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Vianočný beh mesta Lučenec",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/vianocny-beh-mesta-lucenec-17/",
-    "datum": "2026-12-26",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Lučenec",
-    "kraj": "",
-    "dlzka": "20 km, 10 km, 5 km, 1,5 km, 0,20 km deti",
-    "povrch": "asfalt",
-    "start_cas": "9:30 hod. deti, 10:00 hod. hromadný štart pretekov na 20 km, 10 km, 10:05 hod. Minibeh a Nordic Walking, 10:20 hod. Beh Vladimíra Findru na 5 km",
-    "organizator": "Mesto Lučenec, OZ Novohrad Lučenec, Marathon Banska Bystrica, s.r.o",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Lemešanská bežecká liga 4. zimné kolo",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/lemesanska-bezecka-liga-4-zimne-kolo-3/",
-    "datum": "2026-12-26",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Lemešany",
-    "kraj": "",
-    "dlzka": "9 km, 4,5 km",
-    "povrch": "asfalt",
-    "start_cas": "16:00 hod.",
-    "organizator": "Obec Lemešany, Športová komisia obce Lemešany, Záhrada pohybu",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Štefanský beh",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/stefansky-beh-11/",
-    "datum": "2026-12-26",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Bardejov",
-    "kraj": "",
-    "dlzka": "10 km, 3 km",
-    "povrch": "asfalt",
-    "start_cas": "10:00 hod.",
-    "organizator": "BarRan Team",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Zimný beh zdravia – Trnava",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/zimny-beh-zdravia-trnava-16/",
-    "datum": "2026-12-26",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Trnava",
-    "kraj": "",
-    "dlzka": "10 km, (3,9 km)",
-    "povrch": "asfalt + tráva",
-    "start_cas": "10:30 hod. deti, 11:00 hod. 10 km a 3,9 km",
-    "organizator": "Mesto Trnava, AK AŠK Slávia Trnava, Asociácia Stellantis Trnavské Rádio, Trnavský hlas",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Na Štefana pre Štefana",
-    "zdroj": "beh.sk",
-    "url": "https://beh.sk/pretek/na-stefana-2/",
-    "datum": "2026-12-26",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Námestovo",
-    "kraj": "",
-    "dlzka": "7,2 km",
-    "povrch": "Miesto štartu je na začiatku asfaltovej cesty ku vysielaču na Magurke v Námestove (616 m.n.m). Cieľ pretekov je pri Útulni pod Magurkou (1084 m.n.m.).",
-    "start_cas": "11:00 hod.  štart na začiatku asfaltovej cesty za odbočkou na Magurku",
-    "organizator": "Marek Voška, OZ Útulňa pod Magurkou, v spolupráci s Námestovský Klub slovenských turistov",
     "tagy": [
       "beh"
     ],
@@ -36084,25 +36014,6 @@
     "popis": ""
   },
   {
-    "nazov": "Biela Stopa Frička",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/23-rocnik-biela-stopa-fricka-2027",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Frička",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Aupark Tower Run",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/aupark-tower-run-2027",
@@ -36655,25 +36566,6 @@
     "popis": ""
   },
   {
-    "nazov": "Dudinská päťdesiatka - World Race Walking Tour Gold",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/46-dudinska-patdesiatka-world-race-walking-tour-gold-2027",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Dudince",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Run for life",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/run-for-life-2027",
@@ -37109,6 +37001,25 @@
     "popis": ""
   },
   {
+    "nazov": "Ultra Kras",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/ultra-kras-2027",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "Turňa nad Bodvou",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "ultra"
+    ],
+    "popis": ""
+  },
+  {
     "nazov": "Demänovský Štvanec",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/demanovsky-stvanec-2027",
@@ -37163,25 +37074,6 @@
     "tagy": [
       "neznama_dlzka",
       "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Ultra Kras",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/ultra-kras-2027",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Turňa nad Bodvou",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "ultra"
     ],
     "popis": ""
   },

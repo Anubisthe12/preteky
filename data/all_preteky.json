@@ -2255,18 +2255,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Běh Bezděkovem",
-    "url": "https://www.bezeckyzavod.cz/beh-bezdekovem-bezdekov-pod-tremsinem-2027/",
-    "datum": "29.8.2027",
-    "mesto": "Bezděkov pod Třemšínem",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "9 km",
-      "Kraj": "Středočeský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Sázava - Lázek",
     "url": "https://www.bezeckyzavod.cz/sazava-lazek-2027/",
     "datum": "29.8.2027",
@@ -2274,6 +2262,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "7.3 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Běh Bezděkovem",
+    "url": "https://www.bezeckyzavod.cz/beh-bezdekovem-bezdekov-pod-tremsinem-2027/",
+    "datum": "29.8.2027",
+    "mesto": "Bezděkov pod Třemšínem",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "9 km",
       "Kraj": "Středočeský kraj"
     }
   },
@@ -3812,6 +3812,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Běh historickým Vítkovem",
+    "url": "https://www.bezeckyzavod.cz/beh-historickym-vitkovem-praha-3-2027/",
+    "datum": "26.6.2027",
+    "mesto": "Praha 3",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "3.7 km",
+      "Kraj": "Praha a okolí"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Krkavec třikrát jinak",
     "url": "https://www.bezeckyzavod.cz/krkavec-trikrat-jinak-plzen-2027/",
     "datum": "26.6.2027",
@@ -4016,18 +4028,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Olympijský běh – Čelákovice",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
-    "datum": "23.6.2027",
-    "mesto": "Čelákovice",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "10 km",
-      "Kraj": "Středočeský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Olympijský běh – Neratovice",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-neratovice-2027/",
     "datum": "23.6.2027",
@@ -4035,6 +4035,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "6 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Čelákovice",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Čelákovice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "10 km",
       "Kraj": "Středočeský kraj"
     }
   },
@@ -9918,6 +9930,14 @@
     "popis": "Zanechaj stopu, nie čas v tabuľke. 3. ročník Valentínskeho behu v Prešove ponúka 4,2 km večernej trate po cyklochodníku pri Toryse bez čipového merania – pre dvojice aj jednotlivcov. Pripravené sú aj detské behy, unikátna medaila, tombola a teplé občerstvenie v cieli."
   },
   {
+    "zdroj": "pretekaj.sk",
+    "nazov": "SPP Slovenský pohár v behu na lyžiach 2027 - Levoča Nordic Centrum",
+    "url": "https://pretekaj.sk/2027lnc2",
+    "datum": "13.02.2027 - 13.02.2027",
+    "mesto": "Levoča Nordic Centrum",
+    "popis": "V sobotu 13. 02. 2027 sa v Areáli bežeckého lyžovania Levoča Nordic Centrum uskutoční SPP Slovenský pohár v behu na lyžiach. Na štart sa postavia pretekári všetkých vekových kategórií od najmladších žiakov do 10 rokov až po veteránov! Pozývame Vás povzbudiť pretekárov alebo sa zapojiť do pretekov! Tešíme sa na Vás!"
+  },
+  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Valentýnský běh",
     "url": "https://www.bezeckyzavod.cz/valentynsky-beh-praha-2027/",
@@ -10317,6 +10337,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Rybakros",
+    "url": "https://www.bezeckyzavod.cz/rybakros-praha-krc-2027/",
+    "datum": "30.1.2027",
+    "mesto": "Praha - Krč",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "10 km",
+      "Kraj": "Praha a okolí"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Zimní krosový půlmaraton - Bezděkov - Třemšín - Bezděkov",
     "url": "https://www.bezeckyzavod.cz/zimni-krosovy-pulmaraton-bezdekov-pod-tremsinem-2027/",
     "datum": "30.1.2027",
@@ -10634,18 +10666,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Okolo Malínského vrchu",
-    "url": "https://www.bezeckyzavod.cz/okolo-malinskeho-vrchu-kralec-2027/",
-    "datum": "17.1.2027",
-    "mesto": "Králec",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "6.2 km",
-      "Kraj": "Olomoucký kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "North Cross",
     "url": "https://www.bezeckyzavod.cz/north-cross-nova-ves-2027/",
     "datum": "17.1.2027",
@@ -10653,6 +10673,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "9.9 km",
+      "Kraj": "Olomoucký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Okolo Malínského vrchu",
+    "url": "https://www.bezeckyzavod.cz/okolo-malinskeho-vrchu-kralec-2027/",
+    "datum": "17.1.2027",
+    "mesto": "Králec",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "6.2 km",
       "Kraj": "Olomoucký kraj"
     }
   },
@@ -10699,6 +10731,14 @@
     },
     "zdroj": "beh.sk",
     "popis": ""
+  },
+  {
+    "zdroj": "pretekaj.sk",
+    "nazov": "SPP Slovenský pohár v behu na lyžiach 2027 - Levoča Nordic Centrum",
+    "url": "https://pretekaj.sk/2027lnc1",
+    "datum": "16.01.2027 - 16.01.2027",
+    "mesto": "Levoča Nordic Centrum",
+    "popis": "V sobotu 16. 01. 2027 sa v Areáli bežeckého lyžovania Levoča Nordic Centrum uskutoční SPP Slovenský pohár v behu na lyžiach. Na štart sa postavia pretekári všetkých vekových kategórií od najmladších žiakov do 10 rokov až po veteránov! Pozývame Vás povzbudiť pretekárov alebo sa zapojiť do pretekov! Tešíme sa na Vás!"
   },
   {
     "zdroj": "bezeckyzavod.cz",
@@ -11276,18 +11316,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Tříkrálová desítka",
-    "url": "https://www.bezeckyzavod.cz/trikralova-desitka-sumperk-2027/",
-    "datum": "3.1.2027",
-    "mesto": "Šumperk",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "10.2 km",
-      "Kraj": "Olomoucký kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "2 míle s úsměvem Olomouc - leden",
     "url": "https://www.bezeckyzavod.cz/2-mile-s-usmevem-olomouc-2027-1/",
     "datum": "3.1.2027",
@@ -11295,6 +11323,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "3.2 km",
+      "Kraj": "Olomoucký kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Tříkrálová desítka",
+    "url": "https://www.bezeckyzavod.cz/trikralova-desitka-sumperk-2027/",
+    "datum": "3.1.2027",
+    "mesto": "Šumperk",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "10.2 km",
       "Kraj": "Olomoucký kraj"
     }
   },
@@ -12135,122 +12175,6 @@
       "Dĺžka trate": "7.7 km",
       "Kraj": "Středočeský kraj"
     }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
-    "nazov": "Krčský kolečkový maratoneček 108/9",
-    "url": "https://www.bezeckyzavod.cz/krcsky-koleckovy-maratonecek-praha-2026-12/",
-    "datum": "27.12.2026",
-    "mesto": "Praha",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "42.2 km",
-      "Kraj": "Praha a okolí"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
-    "nazov": "(Před)Silvestrovský běh Lysá nad Labem",
-    "url": "https://www.bezeckyzavod.cz/-pred-silvestrovsky-lysa-nad-labem-2026/",
-    "datum": "27.12.2026",
-    "mesto": "Lysá nad Labem",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "6.2 km",
-      "Kraj": "Středočeský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
-    "nazov": "Hraběnčino běhání - memoriál Jaroslava Parmy",
-    "url": "https://www.bezeckyzavod.cz/hrabencino-behani-petrovice-2026/",
-    "datum": "27.12.2026",
-    "mesto": "Petrovice",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "5 km",
-      "Kraj": "Jihomoravský kraj"
-    }
-  },
-  {
-    "datum": "2026-12-26",
-    "url": "https://beh.sk/pretek/vianocny-beh-mesta-lucenec-17/",
-    "nazov": "Vianočný beh mesta Lučenec",
-    "mesto": "Lučenec",
-    "info": {
-      "Dĺžka trate": "20 km, 10 km, 5 km, 1,5 km, 200 m deti",
-      "Povrch": "asfalt",
-      "Štart": "9:30 hod. deti, 10:00 hod. hromadný štart pretekov na 20 km, 10 km, 10:05 hod. Minibeh a Nordic Walking, 10:20 hod. Beh Vladimíra Findru na 5 km",
-      "Miesto": "Lučenec, Námestie Republiky (pred OC Galéria LC)",
-      "Organizátor": "Mesto Lučenec, OZ Novohrad Lučenec, Marathon Banska Bystrica, s.r.o",
-      "Informácie": "e-mail: info@marathonbb.com"
-    },
-    "zdroj": "beh.sk",
-    "popis": ""
-  },
-  {
-    "datum": "2026-12-26",
-    "url": "https://beh.sk/pretek/lemesanska-bezecka-liga-4-zimne-kolo-3/",
-    "nazov": "Lemešanská bežecká liga 4. zimné kolo",
-    "mesto": "Lemešany",
-    "info": {
-      "Dĺžka trate": "9 km, 4,5 km",
-      "Povrch": "asfalt",
-      "Štart": "16:00 hod.",
-      "Miesto": "Lemešany, Obecný úrad",
-      "Organizátor": "Obec Lemešany, Športová komisia obce Lemešany, Záhrada pohybu",
-      "Informácie": "Mária Sabolová, predseda združenia, tel.: 0905 856 745, e-mail: msabolova11@gmail.com"
-    },
-    "zdroj": "beh.sk",
-    "popis": ""
-  },
-  {
-    "datum": "2026-12-26",
-    "url": "https://beh.sk/pretek/stefansky-beh-11/",
-    "nazov": "Štefanský beh",
-    "mesto": "Bardejov",
-    "info": {
-      "Dĺžka trate": "10 km, 3 km",
-      "Povrch": "asfalt",
-      "Štart": "10:00 hod.",
-      "Miesto": "Bardejov, CSS Toplianska (oproti tenisovým kurtom)",
-      "Organizátor": "BarRan Team",
-      "Informácie": "e-mail: team.barran@gmail.com"
-    },
-    "zdroj": "beh.sk",
-    "popis": ""
-  },
-  {
-    "datum": "2026-12-26",
-    "url": "https://beh.sk/pretek/zimny-beh-zdravia-trnava-16/",
-    "nazov": "Zimný beh zdravia – Trnava",
-    "mesto": "Trnava",
-    "info": {
-      "Dĺžka trate": "10 km, (3,9 km)",
-      "Povrch": "asfalt + tráva",
-      "Štart": "10:30 hod. deti, 11:00 hod. 10 km a 3,9 km",
-      "Miesto": "Trnava, Športový areál AŠK Slávia Trnava",
-      "Organizátor": "Mesto Trnava, AK AŠK Slávia Trnava, Asociácia Stellantis Trnavské Rádio, Trnavský hlas",
-      "Informácie": "e-mail: asktt@asktt.sk"
-    },
-    "zdroj": "beh.sk",
-    "popis": ""
-  },
-  {
-    "datum": "2026-12-26",
-    "url": "https://beh.sk/pretek/na-stefana-2/",
-    "nazov": "Na Štefana pre Štefana",
-    "mesto": "Námestovo",
-    "info": {
-      "Dĺžka trate": "7,2 km",
-      "Povrch": "Miesto štartu je na začiatku asfaltovej cesty ku vysielaču na Magurke v Námestove (616 m.n.m). Cieľ pretekov je pri Útulni pod Magurkou (1084 m.n.m.).",
-      "Štart": "11:00 hod.  štart na začiatku asfaltovej cesty za odbočkou na Magurku",
-      "Miesto": "Námestovo, Útulňa pod Magurkou",
-      "Organizátor": "Marek Voška, OZ Útulňa pod Magurkou, v spolupráci s Námestovský Klub slovenských turistov",
-      "Informácie": "Marek Voška, tel.: 0944 261 129, e-mail: markucio@gmail.com"
-    },
-    "zdroj": "beh.sk",
-    "popis": ""
   },
   {
     "zdroj": "hrdosport.sk",
@@ -22698,7 +22622,7 @@
       "gps": "48.2660661,17.4188909",
       "seria": "",
       "disciplíny": [],
-      "registracia": "https://www.racemeter.sk/prihlasovanie-silvestrovsky-beh-blatne-2026",
+      "registracia": "https://www.racemeter.sk/prihlasovanie-silvestrovsky-beh-blatne-2026/",
       "web": "",
       "propozicie": "",
       "vysledky": ""
@@ -23105,27 +23029,6 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
-    "nazov": "Biela Stopa Frička",
-    "url": "https://vsetkybehy.sk/podujatie/23-rocnik-biela-stopa-fricka-2027",
-    "datum": "",
-    "mesto": "Frička",
-    "popis": "",
-    "info": {
-      "Miesto": "Frička – Štartová zóna, Frička č. 19",
-      "Dĺžka trate": "",
-      "Štart": "",
-      "kraj": "presovsky",
-      "gps": "49.4007969,21.0909450",
-      "seria": "",
-      "disciplíny": [],
-      "registracia": "https://racetime.sk/reg/biela-stopa-2027",
-      "web": "",
-      "propozicie": "",
-      "vysledky": ""
-    }
-  },
-  {
-    "zdroj": "vsetkybehy.sk",
     "nazov": "Aupark Tower Run",
     "url": "https://vsetkybehy.sk/podujatie/aupark-tower-run-2027",
     "datum": "",
@@ -23431,7 +23334,7 @@
       "Štart": "",
       "kraj": "trenciansky",
       "gps": "48.8943000,18.0446000",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "https://www.vysledkovyservis.sk/letecka/letecka-stovka",
       "web": "",
@@ -23452,7 +23355,7 @@
       "Štart": "",
       "kraj": "bratislavsky",
       "gps": "48.1486000,17.1077000",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "https://register.hakuapp.com/?event=50977d069eb0ac97ceee",
       "web": "",
@@ -23735,27 +23638,6 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
-    "nazov": "Dudinská päťdesiatka - World Race Walking Tour Gold",
-    "url": "https://vsetkybehy.sk/podujatie/46-dudinska-patdesiatka-world-race-walking-tour-gold-2027",
-    "datum": "",
-    "mesto": "Dudince",
-    "popis": "",
-    "info": {
-      "Miesto": "Dudince",
-      "Dĺžka trate": "",
-      "Štart": "",
-      "kraj": "banskobystricky",
-      "gps": "48.1691898,18.8823161",
-      "seria": "",
-      "disciplíny": [],
-      "registracia": "",
-      "web": "https://dudinska50.sk/",
-      "propozicie": "",
-      "vysledky": ""
-    }
-  },
-  {
-    "zdroj": "vsetkybehy.sk",
     "nazov": "Run for life",
     "url": "https://vsetkybehy.sk/podujatie/run-for-life-2027",
     "datum": "",
@@ -23956,7 +23838,7 @@
       "Štart": "",
       "kraj": "banskobystricky",
       "gps": "48.4496400,19.5352780",
-      "seria": "",
+      "seria": " ",
       "disciplíny": [],
       "registracia": "https://www.vysledkovyservis.sk/timravine-ostrozky-trail-prihlaska",
       "web": "",
@@ -24239,6 +24121,27 @@
   },
   {
     "zdroj": "vsetkybehy.sk",
+    "nazov": "Ultra Kras",
+    "url": "https://vsetkybehy.sk/podujatie/ultra-kras-2027",
+    "datum": "",
+    "mesto": "Turňa nad Bodvou",
+    "popis": "",
+    "info": {
+      "Miesto": "Turňa nad Bodvou – Parkovisko vedľa kina Hviezda",
+      "Dĺžka trate": "",
+      "Štart": "",
+      "kraj": "kosicky",
+      "gps": "48.6004520,20.8818770",
+      "seria": "",
+      "disciplíny": [],
+      "registracia": "",
+      "web": "https://www.cassoviatrailrunners.sk/preteky/ultra-kras-55/",
+      "propozicie": "",
+      "vysledky": ""
+    }
+  },
+  {
+    "zdroj": "vsetkybehy.sk",
     "nazov": "Demänovský Štvanec",
     "url": "https://vsetkybehy.sk/podujatie/demanovsky-stvanec-2027",
     "datum": "",
@@ -24296,27 +24199,6 @@
       "disciplíny": [],
       "registracia": "",
       "web": "https://www.hrdosport.sk/Online/1086",
-      "propozicie": "",
-      "vysledky": ""
-    }
-  },
-  {
-    "zdroj": "vsetkybehy.sk",
-    "nazov": "Ultra Kras",
-    "url": "https://vsetkybehy.sk/podujatie/ultra-kras-2027",
-    "datum": "",
-    "mesto": "Turňa nad Bodvou",
-    "popis": "",
-    "info": {
-      "Miesto": "Turňa nad Bodvou",
-      "Dĺžka trate": "",
-      "Štart": "",
-      "kraj": "kosicky",
-      "gps": "48.6004520,20.8818770",
-      "seria": "",
-      "disciplíny": [],
-      "registracia": "https://www.vysledkovyservis.sk/ultra-kras-prihlaska",
-      "web": "",
       "propozicie": "",
       "vysledky": ""
     }
@@ -24943,7 +24825,7 @@
       "Štart": "",
       "kraj": "zilinsky",
       "gps": "49.5172910,18.8508520",
-      "seria": " ",
+      "seria": "",
       "disciplíny": [],
       "registracia": "https://www.terminovka.sk/podujatie/beh-s-vlkmi-pre-zivot",
       "web": "",
@@ -27004,7 +26886,7 @@
       "seria": "",
       "disciplíny": [],
       "registracia": "",
-      "web": "https://www.trencianskypolmaraton.sk/bezecke-podujatia/beh-od-hradu-k-hradu/",
+      "web": "https://sportkemp.sk/bezecke-podujatia/beh-od-hradu-k-hradu",
       "propozicie": "",
       "vysledky": ""
     }
