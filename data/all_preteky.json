@@ -486,6 +486,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Běh na Babí lom",
+    "url": "https://www.bezeckyzavod.cz/beh-na-babi-lom-kurim-podlesi-2027/",
+    "datum": "7.11.2027",
+    "mesto": "Kuřim-Podlesí",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "4 km",
+      "Kraj": "Jihomoravský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Labský půlmaraton",
     "url": "https://www.bezeckyzavod.cz/labsky-pulmaraton-lysa-nad-labem-2027/",
     "datum": "6.11.2027",
@@ -2231,6 +2243,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Coleman Valašský krpál",
+    "url": "https://www.bezeckyzavod.cz/coleman-valassky-krpal-vsetin-2027/",
+    "datum": "3.9.2027",
+    "mesto": "Vsetín",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "12.7 km",
+      "Kraj": "Zlínský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Nemilanská osmička",
     "url": "https://www.bezeckyzavod.cz/nemilanska-osmicka-nemilany-olomouc-2027/",
     "datum": "2.9.2027",
@@ -2255,18 +2279,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Sázava - Lázek",
-    "url": "https://www.bezeckyzavod.cz/sazava-lazek-2027/",
-    "datum": "29.8.2027",
-    "mesto": "Sázava",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "7.3 km",
-      "Kraj": "Středočeský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Běh Bezděkovem",
     "url": "https://www.bezeckyzavod.cz/beh-bezdekovem-bezdekov-pod-tremsinem-2027/",
     "datum": "29.8.2027",
@@ -2274,6 +2286,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "9 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Sázava - Lázek",
+    "url": "https://www.bezeckyzavod.cz/sazava-lazek-2027/",
+    "datum": "29.8.2027",
+    "mesto": "Sázava",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "7.3 km",
       "Kraj": "Středočeský kraj"
     }
   },
@@ -4028,18 +4052,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Olympijský běh – Neratovice",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-neratovice-2027/",
-    "datum": "23.6.2027",
-    "mesto": "Neratovice",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "6 km",
-      "Kraj": "Středočeský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Olympijský běh – Čelákovice",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-celakovice-2027/",
     "datum": "23.6.2027",
@@ -4047,6 +4059,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "10 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Neratovice",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-neratovice-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Neratovice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "6 km",
       "Kraj": "Středočeský kraj"
     }
   },
@@ -4148,18 +4172,6 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
-    "nazov": "Olympijský běh – Dačice",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-dacice-2027/",
-    "datum": "23.6.2027",
-    "mesto": "Dačice",
-    "popis": "",
-    "info": {
-      "Dĺžka trate": "7 km",
-      "Kraj": "Jihočeský kraj"
-    }
-  },
-  {
-    "zdroj": "bezeckyzavod.cz",
     "nazov": "Olympijský běh – Strakonice",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-strakonice-2027/",
     "datum": "23.6.2027",
@@ -4167,6 +4179,18 @@
     "popis": "",
     "info": {
       "Dĺžka trate": "4 km",
+      "Kraj": "Jihočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
+    "nazov": "Olympijský běh – Dačice",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-dacice-2027/",
+    "datum": "23.6.2027",
+    "mesto": "Dačice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "7 km",
       "Kraj": "Jihočeský kraj"
     }
   },
@@ -9361,6 +9385,18 @@
   },
   {
     "zdroj": "bezeckyzavod.cz",
+    "nazov": "Maraton okolo Orlíku",
+    "url": "https://www.bezeckyzavod.cz/maraton-okolo-orliku-klucenice-2027/",
+    "datum": "7.3.2027",
+    "mesto": "Klučenice",
+    "popis": "",
+    "info": {
+      "Dĺžka trate": "42.2 km",
+      "Kraj": "Středočeský kraj"
+    }
+  },
+  {
+    "zdroj": "bezeckyzavod.cz",
     "nazov": "Úpická desítka",
     "url": "https://www.bezeckyzavod.cz/upicka-desitka-upice-2027/",
     "datum": "7.3.2027",
@@ -10892,6 +10928,14 @@
     "popis": ""
   },
   {
+    "zdroj": "pretekaj.sk",
+    "nazov": "VSLL 2027",
+    "url": "https://pretekaj.sk/vsll-2027",
+    "datum": "10.01.2027 - 06.03.2027",
+    "mesto": "Východné Slovensko",
+    "popis": "Východoslovenská liga v zjazdovom lyžovaní je dlhodobá súťaž jednotlivcov vo všetkých kategóriách pre sezónu 2027."
+  },
+  {
     "zdroj": "bezeckyzavod.cz",
     "nazov": "Tříkrálový běh",
     "url": "https://www.bezeckyzavod.cz/trikralovy-beh-kadan-2027/",
@@ -12151,17 +12195,6 @@
     "info": {
       "Dĺžka trate": "27.5 km",
       "Kraj": "Jihočeský kraj"
-    }
-  },
-  {
-    "zdroj": "hrdosport.sk",
-    "nazov": "1. kolo TIPOS pohár v biatlone 2026/2027",
-    "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=12",
-    "datum": "29.12.2026 - 30.12.2026",
-    "mesto": "Nové Město na Moravě",
-    "info": {
-      "propozicie": "",
-      "vysledky": ""
     }
   },
   {
