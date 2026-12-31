@@ -6137,24 +6137,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Dačice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-dacice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Dačice",
-    "kraj": "Jihočeský kraj",
-    "dlzka": "7 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Strakonice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-strakonice-2027/",
@@ -6164,6 +6146,24 @@
     "mesto": "Strakonice",
     "kraj": "Jihočeský kraj",
     "dlzka": "4 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Dačice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-dacice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Dačice",
+    "kraj": "Jihočeský kraj",
+    "dlzka": "7 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -7019,24 +7019,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Ostrava - Komenského sady",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-ostrava-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Ostrava",
-    "kraj": "Moravskoslezský kraj",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Opava - Suché Lazce",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-opava-suche-lazce-2027/",
@@ -7046,6 +7028,24 @@
     "mesto": "Suché Lazce",
     "kraj": "Moravskoslezský kraj",
     "dlzka": "5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Ostrava - Komenského sady",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-ostrava-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Ostrava",
+    "kraj": "Moravskoslezský kraj",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -17869,37 +17869,20 @@
     "popis": ""
   },
   {
-    "nazov": "Silvestrovský běh ulicemi města Soběslavi",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/silvestrovsky-beh-ulicemi-sobeslav-2026/",
-    "datum": "2026-12-30",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Soběslav",
-    "kraj": "Jihočeský kraj",
-    "dlzka": "2.026 km",
+    "nazov": "1. kolo TIPOS pohár v biatlone 2026/2027",
+    "zdroj": "hrdosport.sk",
+    "url": "https://www.hrdosport.sk/Events?SelectedYear=2026&SelectedMonth=12",
+    "datum": "2026-12-29",
+    "datum_do": "2026-12-30",
+    "krajina": "Slovensko",
+    "mesto": "Nové Město na Moravě",
+    "kraj": "",
+    "dlzka": "",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
     "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "KleKluLi",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/klekluli-cesky-krumlov-2026/",
-    "datum": "2026-12-30",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Český Krumlov",
-    "kraj": "Jihočeský kraj",
-    "dlzka": "27.5 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
+      "neznama_dlzka",
       "beh"
     ],
     "popis": ""
@@ -35444,63 +35427,6 @@
     "popis": ""
   },
   {
-    "nazov": "Silvestrovský beh na tartane – Memoriál Pavla Rajca",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/silvestrovsky-beh-na-tartane-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Dubnica nad Váhom",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Silvestrovský beh Piešťany",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/silvestrovsky-beh-piestany-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Piešťany",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Silvestrovský beh ZŠ Šmeralova",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/silvestrovsky-beh-zs-smeralova-2026",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Prešov",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Silvestrovský beh Michalová – Memoriál Stanislava Bobáka",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/silvestrovsky-beh-michalova-memorial-stanislava-bobaka-2026",
@@ -35789,25 +35715,6 @@
     "nazov": "Beh 2 míle Košice",
     "zdroj": "vsetkybehy.sk",
     "url": "https://vsetkybehy.sk/podujatie/beh-2-mile-kosice-2027",
-    "datum": "",
-    "datum_do": "",
-    "krajina": "Slovensko",
-    "mesto": "Košice",
-    "kraj": "",
-    "dlzka": "",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "neznama_dlzka",
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Beh na 2 míle Košice 2027 1.kolo",
-    "zdroj": "vsetkybehy.sk",
-    "url": "https://vsetkybehy.sk/podujatie/beh-na-2-mile-kosice-2027",
     "datum": "",
     "datum_do": "",
     "krajina": "Slovensko",
@@ -36228,7 +36135,7 @@
     "datum": "",
     "datum_do": "",
     "krajina": "Slovensko",
-    "mesto": "",
+    "mesto": "Zemplínska Široká",
     "kraj": "",
     "dlzka": "",
     "povrch": "",
@@ -39895,6 +39802,63 @@
     "datum_do": "",
     "krajina": "Slovensko",
     "mesto": "Bytča",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Silvestrovský beh na tartane – Memoriál Pavla Rajca",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/silvestrovsky-beh-na-tartane-2026",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Silvestrovský beh Piešťany",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/silvestrovsky-beh-piestany-2026",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "",
+    "kraj": "",
+    "dlzka": "",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "neznama_dlzka",
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Silvestrovský beh ZŠ Šmeralova",
+    "zdroj": "vsetkybehy.sk",
+    "url": "https://vsetkybehy.sk/podujatie/silvestrovsky-beh-zs-smeralova-2026",
+    "datum": "",
+    "datum_do": "",
+    "krajina": "Slovensko",
+    "mesto": "",
     "kraj": "",
     "dlzka": "",
     "povrch": "",

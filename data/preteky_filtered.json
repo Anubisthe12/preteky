@@ -6098,24 +6098,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Dačice",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-dacice-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Dačice",
-    "kraj": "Jihočeský kraj",
-    "dlzka": "7 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Strakonice",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-strakonice-2027/",
@@ -6125,6 +6107,24 @@
     "mesto": "Strakonice",
     "kraj": "Jihočeský kraj",
     "dlzka": "4 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Dačice",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-dacice-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Dačice",
+    "kraj": "Jihočeský kraj",
+    "dlzka": "7 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -6980,24 +6980,6 @@
     "popis": ""
   },
   {
-    "nazov": "Olympijský běh – Ostrava - Komenského sady",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-ostrava-2027/",
-    "datum": "2027-06-23",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Ostrava",
-    "kraj": "Moravskoslezský kraj",
-    "dlzka": "10 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
     "nazov": "Olympijský běh – Opava - Suché Lazce",
     "zdroj": "bezeckyzavod.cz",
     "url": "https://www.bezeckyzavod.cz/olympijsky-beh-opava-suche-lazce-2027/",
@@ -7007,6 +6989,24 @@
     "mesto": "Suché Lazce",
     "kraj": "Moravskoslezský kraj",
     "dlzka": "5 km",
+    "povrch": "",
+    "start_cas": "",
+    "organizator": "",
+    "tagy": [
+      "beh"
+    ],
+    "popis": ""
+  },
+  {
+    "nazov": "Olympijský běh – Ostrava - Komenského sady",
+    "zdroj": "bezeckyzavod.cz",
+    "url": "https://www.bezeckyzavod.cz/olympijsky-beh-ostrava-2027/",
+    "datum": "2027-06-23",
+    "datum_do": "",
+    "krajina": "Česká republika",
+    "mesto": "Ostrava",
+    "kraj": "Moravskoslezský kraj",
+    "dlzka": "10 km",
     "povrch": "",
     "start_cas": "",
     "organizator": "",
@@ -17366,42 +17366,6 @@
     "povrch": "asfalt",
     "start_cas": "od 14:00 hod. deti, 16:00 hod. - 5 km, 17:15 hod. 10 km",
     "organizator": "Atletický oddiel TJ Družba Piešťany",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "Silvestrovský běh ulicemi města Soběslavi",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/silvestrovsky-beh-ulicemi-sobeslav-2026/",
-    "datum": "2026-12-30",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Soběslav",
-    "kraj": "Jihočeský kraj",
-    "dlzka": "2.026 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
-    "tagy": [
-      "beh"
-    ],
-    "popis": ""
-  },
-  {
-    "nazov": "KleKluLi",
-    "zdroj": "bezeckyzavod.cz",
-    "url": "https://www.bezeckyzavod.cz/klekluli-cesky-krumlov-2026/",
-    "datum": "2026-12-30",
-    "datum_do": "",
-    "krajina": "Česká republika",
-    "mesto": "Český Krumlov",
-    "kraj": "Jihočeský kraj",
-    "dlzka": "27.5 km",
-    "povrch": "",
-    "start_cas": "",
-    "organizator": "",
     "tagy": [
       "beh"
     ],
